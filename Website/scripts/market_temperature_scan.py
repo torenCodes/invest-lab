@@ -32,6 +32,7 @@ Invoked by GitHub Actions twice each weekday morning, ~9:50am and ~10:50am ET. R
 """
 
 import json
+import math
 import os
 import time
 from bisect import bisect_left
@@ -39,6 +40,17 @@ from datetime import datetime, timezone, timedelta
 
 import requests
 from bs4 import BeautifulSoup
+
+
+def _json_safe(obj):
+    """Non-finite floats -> None (see the write at the end of main)."""
+    if isinstance(obj, float):
+        return obj if math.isfinite(obj) else None
+    if isinstance(obj, dict):
+        return {k: _json_safe(v) for k, v in obj.items()}
+    if isinstance(obj, (list, tuple)):
+        return [_json_safe(v) for v in obj]
+    return obj
 
 # ── Config ───────────────────────────────────────────────────────────────────
 
@@ -673,8 +685,11 @@ def run():
     }
 
     os.makedirs(os.path.dirname(OUTPUT_FILE), exist_ok=True)
+    # Strict JSON: a bare NaN would hide the homepage Macro Temperature card,
+    # since browsers' JSON.parse rejects it. Serialize first, then write.
+    text = json.dumps(_json_safe(output), indent=2, allow_nan=False)
     with open(OUTPUT_FILE, "w") as f:
-        json.dump(output, f, indent=2)
+        f.write(text)
 
     elapsed = (datetime.now(timezone.utc) - start).seconds
     print(f"[market-temp] Done in {elapsed}s — composite {composite_score} ({composite_label}), "

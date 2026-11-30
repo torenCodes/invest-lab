@@ -14,11 +14,23 @@ Run locally: python scripts/newsstand_scan.py
 """
 
 import json
+import math
 import os
 import time
 from datetime import datetime, timezone
 
 import requests
+
+
+def _json_safe(obj):
+    """Non-finite floats -> None (see the write at the end of main)."""
+    if isinstance(obj, float):
+        return obj if math.isfinite(obj) else None
+    if isinstance(obj, dict):
+        return {k: _json_safe(v) for k, v in obj.items()}
+    if isinstance(obj, (list, tuple)):
+        return [_json_safe(v) for v in obj]
+    return obj
 
 # ── Config ───────────────────────────────────────────────────────────────────
 
@@ -589,8 +601,11 @@ def run():
     }
 
     os.makedirs(os.path.dirname(OUTPUT_FILE), exist_ok=True)
+    # Strict JSON: a bare NaN would blank the homepage Trading Conditions card,
+    # since browsers' JSON.parse rejects it. Serialize first, then write.
+    text = json.dumps(_json_safe(output), indent=2, allow_nan=False)
     with open(OUTPUT_FILE, "w") as f:
-        json.dump(output, f, indent=2)
+        f.write(text)
 
     tc = trading_conditions["verdict"] if trading_conditions else "n/a"
     elapsed = (datetime.now(timezone.utc) - start).seconds

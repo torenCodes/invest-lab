@@ -1013,7 +1013,9 @@
   }
 
   fetch(ARCHIVE_URL + '?t=' + Date.now())
-    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+    // A bare NaN from Python's json.dump would otherwise blank this whole section (Nov 2026).
+    .then(function (txt) { return JSON.parse(txt.replace(/\bNaN\b/g, 'null').replace(/-?\bInfinity\b/g, 'null')); })
     .then(function (data) {
       var all = (data.nominees || []).filter(function (n) { return n.source_key !== 'chatter'; });
       renderScorecard(all);

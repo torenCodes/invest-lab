@@ -15,6 +15,7 @@ already archived within the last DEDUP_DAYS days.
 """
 import argparse
 import json
+import math
 import os
 import sys
 from datetime import datetime, timezone, timedelta
@@ -47,10 +48,24 @@ def load_archive():
     return {'nominees': []}
 
 
+def _json_safe(obj):
+    """Non-finite floats -> None: a bare NaN in this file blanks the homepage
+    Track Record, since browsers' JSON.parse rejects it."""
+    if isinstance(obj, float):
+        return obj if math.isfinite(obj) else None
+    if isinstance(obj, dict):
+        return {k: _json_safe(v) for k, v in obj.items()}
+    if isinstance(obj, list):
+        return [_json_safe(v) for v in obj]
+    return obj
+
+
 def save_archive(data):
     os.makedirs(os.path.dirname(ARCHIVE_PATH), exist_ok=True)
+    # Serialize first, so a failure can't truncate the last good file.
+    text = json.dumps(_json_safe(data), indent=2, allow_nan=False)
     with open(ARCHIVE_PATH, 'w') as f:
-        json.dump(data, f, indent=2)
+        f.write(text)
 
 
 def is_duplicate(archive, source_key, ticker):
@@ -279,8 +294,13 @@ def main():
         print(f'[archive] No nominee found in {results_path} — skipping')
         sys.exit(0)
 
-    if nominee.get('entry_price') is None:
-        print(f'[archive] No entry price for {nominee["ticker"]} — skipping')
+    try:
+        entry_ok = math.isfinite(float(nominee.get('entry_price'))) and float(nominee['entry_price']) > 0
+    except (TypeError, ValueError):
+        entry_ok = False
+    if not entry_ok:
+        print(f'[archive] No usable entry price for {nominee["ticker"]} '
+              f'({nominee.get("entry_price")!r}) — skipping')
         sys.exit(0)
 
     archive = load_archive()

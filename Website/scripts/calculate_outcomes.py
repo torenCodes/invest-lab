@@ -22,6 +22,7 @@ with the S&P 500 over the same sessions. This is what the homepage Track Record
 publishes. See BOARD_CLOCKS.
 """
 import json
+import math
 import os
 import sys
 from datetime import datetime, timezone, timedelta
@@ -78,13 +79,43 @@ BOARD_CLOCKS = {'movers': 1, 'patterns': 20, 'chatter': 20,
 MAX_GRADE_MISSES = 3
 
 
+def _finite(x):
+    return isinstance(x, (int, float)) and math.isfinite(x)
+
+
+def json_safe(obj):
+    """Non-finite floats -> None. json.dump writes them as bare NaN, which every
+    browser's JSON.parse rejects, so one bad value blanks the homepage Track
+    Record (Nov 24 2026: ten NaN outcomes did exactly that for six days)."""
+    if isinstance(obj, float):
+        return obj if math.isfinite(obj) else None
+    if isinstance(obj, dict):
+        return {k: json_safe(v) for k, v in obj.items()}
+    if isinstance(obj, list):
+        return [json_safe(v) for v in obj]
+    return obj
+
+
+def write_archive(archive):
+    # Serialize first, so a failure can't truncate the last good file.
+    text = json.dumps(json_safe(archive), indent=2, allow_nan=False)
+    with open(ARCHIVE_PATH, 'w') as f:
+        f.write(text)
+
+
 def fetch_price(ticker):
-    """Return the most recent closing price for a ticker, or None on failure."""
+    """Return the most recent closing price for a ticker, or None on failure.
+
+    The job runs mid-session, and Yahoo's last row can be an empty bar for the
+    session in progress (Nov 24 2026). Empty rows are dropped, and a price that
+    still isn't a positive number counts as a failed fetch, not a result."""
     try:
-        hist = yf.Ticker(ticker).history(period='2d')
-        if hist.empty:
+        hist = yf.Ticker(ticker).history(period='5d')
+        closes = hist['Close'].dropna() if not hist.empty else hist
+        if len(closes) == 0:
             return None
-        return round(float(hist['Close'].iloc[-1]), 2)
+        price = float(closes.iloc[-1])
+        return round(price, 2) if math.isfinite(price) and price > 0 else None
     except Exception as e:
         print(f'[outcomes] Could not fetch price for {ticker}: {e}')
         return None
@@ -333,6 +364,17 @@ def main():
     cutoff  = today - timedelta(days=OUTCOME_DAYS)
     updated = 0
 
+    # A non-finite outcome is a failed fetch that got written down (Nov 24
+    # 2026). Clear it so the pick is retried like any unresolved one.
+    healed = 0
+    for nominee in archive['nominees']:
+        if nominee.get('outcome_price') is not None and not (
+                _finite(nominee['outcome_price']) and _finite(nominee.get('outcome_pct'))):
+            nominee['outcome_price'] = nominee['outcome_pct'] = nominee['outcome_date'] = None
+            healed += 1
+    if healed:
+        print(f'[outcomes] Cleared {healed} non-finite 30-day outcome(s) for a retry')
+
     for nominee in archive['nominees']:
         # Skip already resolved, and picks the graded pass has written off after
         # MAX_GRADE_MISSES runs (bad tickers from the Aug 2026 Finviz parsing
@@ -369,9 +411,8 @@ def main():
     short_filled = fill_short_horizons(archive['nominees'], today)
     graded, touched = fill_graded(archive['nominees'], today)
 
-    if updated or short_filled or graded or touched:
-        with open(ARCHIVE_PATH, 'w') as f:
-            json.dump(archive, f, indent=2)
+    if updated or short_filled or graded or touched or healed:
+        write_archive(archive)
         print(f'[outcomes] Done — resolved {updated} 30-day outcome(s), '
               f'{short_filled} short-horizon value(s), {graded} graded on their clock')
     else:
