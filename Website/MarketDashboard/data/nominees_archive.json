@@ -27286,9 +27286,27 @@
       "outcome_price": null,
       "outcome_pct": null,
       "outcome_date": null,
-      "short": {},
+      "short": {
+        "t0": {
+          "date": "2026-11-27",
+          "price": 85.36,
+          "pct": 8.78
+        },
+        "t1": {
+          "date": "2026-11-30",
+          "price": 89.83,
+          "pct": 14.48
+        }
+      },
       "short_split_safe": true,
-      "graded_misses": 2
+      "graded": {
+        "sessions": 1,
+        "from": "2026-11-25",
+        "date": "2026-11-27",
+        "price": 85.36,
+        "pct": 8.78,
+        "spy_pct": 1.62
+      }
     },
     {
       "id": "chatter-PS-2026-11-27",
@@ -27389,7 +27407,9 @@
       "reason": "Day Trade \u2014 Top gainer (+18.3%); High volume",
       "outcome_price": null,
       "outcome_pct": null,
-      "outcome_date": null
+      "outcome_date": null,
+      "short": {},
+      "short_split_safe": true
     },
     {
       "id": "chatter-GOOG-2026-12-01",
