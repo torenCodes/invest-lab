@@ -1,11 +1,11 @@
 {
-  "scan_time": "2026-12-01T07:47:29.127096+00:00",
+  "scan_time": "2026-12-01T08:55:45.030961+00:00",
   "next_scan_info": "Weekdays 9:35am, 11:30am & 1:30pm ET",
   "total_scanned": 61,
   "universe_source": "Yahoo screener (custom): gainers + most active",
   "social_sources": {
     "apewisdom": 100,
-    "stocktwits_trending": 25
+    "stocktwits_trending": 28
   },
   "day_trades": [
     {
@@ -135,7 +135,7 @@
       "signals": [
         "High volume",
         "Good move (+3.2%)",
-        "Reddit chatter (#9, 79 mentions)",
+        "Reddit chatter (#9, 78 mentions)",
         "Closing strong",
         "Sector leader (Telecommunication)"
       ],
@@ -234,8 +234,50 @@
   "buzz_source": "news",
   "reddit_cards": [
     {
+      "ticker": "NVDA",
+      "mentions": 8,
+      "name": "NVIDIA Corporation",
+      "sector": "Semiconductors",
+      "current_price": 152.55,
+      "change_pct": 1.3689,
+      "high": 153.467,
+      "low": 146.875,
+      "open": 147.32,
+      "prev_close": 150.49,
+      "market_cap": 3676455134197.1675,
+      "score": 0,
+      "signals": [
+        "News buzz (8 mentions)"
+      ],
+      "reddit_mentions": 8,
+      "is_gainer": false,
+      "is_active": false,
+      "yahoo_trending_rank": null,
+      "social": {
+        "trend_pct": 199,
+        "reddit": 517,
+        "st_bull": 89,
+        "st_msgs": 30,
+        "sources": [
+          "Reddit",
+          "StockTwits"
+        ]
+      },
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 2.22,
+          "estimate": 2.14,
+          "beat": true,
+          "surprise_pct": 3.8
+        }
+      },
+      "score_normalized": 0
+    },
+    {
       "ticker": "GOOG",
-      "mentions": 9,
+      "mentions": 8,
       "name": "Alphabet Inc.",
       "sector": "Media",
       "current_price": 291.78,
@@ -247,15 +289,15 @@
       "market_cap": 3628697040000.0005,
       "score": 0,
       "signals": [
-        "News buzz (9 mentions)"
+        "News buzz (8 mentions)"
       ],
-      "reddit_mentions": 9,
+      "reddit_mentions": 8,
       "is_gainer": false,
       "is_active": false,
       "yahoo_trending_rank": null,
       "social": {
-        "trend_pct": 988,
-        "reddit": 87,
+        "trend_pct": 1186,
+        "reddit": 90,
         "st_bull": 76,
         "st_msgs": 30,
         "sources": [
@@ -277,7 +319,7 @@
     },
     {
       "ticker": "GOOGL",
-      "mentions": 9,
+      "mentions": 8,
       "name": "Alphabet Inc.",
       "sector": "Media",
       "current_price": 295.16,
@@ -289,16 +331,16 @@
       "market_cap": 3628697040000.0005,
       "score": 0,
       "signals": [
-        "News buzz (9 mentions)"
+        "News buzz (8 mentions)"
       ],
-      "reddit_mentions": 9,
+      "reddit_mentions": 8,
       "is_gainer": false,
       "is_active": false,
       "yahoo_trending_rank": null,
       "social": {
-        "trend_pct": 2633,
+        "trend_pct": 1950,
         "reddit": 82,
-        "st_bull": 50,
+        "st_bull": 55,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -313,82 +355,6 @@
           "estimate": 3.11,
           "beat": false,
           "surprise_pct": -14.1
-        }
-      },
-      "score_normalized": 0
-    },
-    {
-      "ticker": "GOOGM",
-      "mentions": 9,
-      "name": "Alphabet Inc.",
-      "sector": "Media",
-      "current_price": 42.9,
-      "change_pct": 5.1213,
-      "high": 43.03,
-      "low": 41.35,
-      "open": 41.39,
-      "prev_close": 40.81,
-      "market_cap": 3628697040000.0005,
-      "score": 0,
-      "signals": [
-        "News buzz (9 mentions)"
-      ],
-      "reddit_mentions": 9,
-      "is_gainer": false,
-      "is_active": false,
-      "yahoo_trending_rank": null,
-      "social": {
-        "reddit": 9,
-        "st_bull": 100,
-        "st_msgs": 3,
-        "sources": [
-          "Reddit",
-          "StockTwits"
-        ]
-      },
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 2.67,
-          "estimate": 3.11,
-          "beat": false,
-          "surprise_pct": -14.1
-        }
-      },
-      "score_normalized": 0
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corporation",
-      "sector": "Semiconductors",
-      "current_price": 152.55,
-      "change_pct": 1.3689,
-      "market_cap": 3676455134197.1675,
-      "score": 0,
-      "signals": [],
-      "reddit_mentions": 0,
-      "is_gainer": false,
-      "is_active": false,
-      "mentions": 513,
-      "social": {
-        "trend_pct": 205,
-        "reddit": 513,
-        "st_bull": 92,
-        "st_msgs": 30,
-        "sources": [
-          "Reddit",
-          "StockTwits"
-        ]
-      },
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 2.22,
-          "estimate": 2.14,
-          "beat": true,
-          "surprise_pct": 3.8
         }
       },
       "score_normalized": 0
@@ -409,8 +375,11 @@
       "social": {
         "trend_pct": 179,
         "reddit": 109,
+        "st_bull": 84,
+        "st_msgs": 30,
         "sources": [
-          "Reddit"
+          "Reddit",
+          "StockTwits"
         ]
       },
       "earnings_info": {
@@ -439,7 +408,7 @@
       "is_active": false,
       "mentions": 87,
       "social": {
-        "trend_pct": 107,
+        "trend_pct": 102,
         "reddit": 87,
         "sources": [
           "Reddit"
@@ -456,6 +425,38 @@
         }
       },
       "score_normalized": 0
+    },
+    {
+      "ticker": "BE",
+      "name": "Bloom Energy Corporation",
+      "sector": "Electrical Equipment",
+      "current_price": 192.42,
+      "change_pct": 18.0346,
+      "market_cap": 56890259326.87375,
+      "score": 0,
+      "signals": [],
+      "reddit_mentions": 0,
+      "is_gainer": false,
+      "is_active": false,
+      "mentions": 79,
+      "social": {
+        "trend_pct": 7800,
+        "reddit": 79,
+        "sources": [
+          "Reddit"
+        ]
+      },
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 0.94,
+          "estimate": 0.7,
+          "beat": true,
+          "surprise_pct": 34.0
+        }
+      },
+      "score_normalized": 0
     }
   ],
   "chatter_emerging": [
@@ -463,9 +464,9 @@
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
       "sector": "Semiconductors",
-      "mentions": 513,
-      "prev": 168,
-      "trend_pct": 205,
+      "mentions": 517,
+      "prev": 173,
+      "trend_pct": 199,
       "current_price": 152.55,
       "change_pct": 1.3689,
       "market_cap": 3676455134197.1675
@@ -474,9 +475,9 @@
       "ticker": "GOOG",
       "name": "Alphabet Inc.",
       "sector": "Media",
-      "mentions": 87,
-      "prev": 8,
-      "trend_pct": 988,
+      "mentions": 90,
+      "prev": 7,
+      "trend_pct": 1186,
       "current_price": 291.78,
       "change_pct": 7.0988,
       "market_cap": 3628697040000.0005
@@ -486,8 +487,8 @@
       "name": "Alphabet Inc.",
       "sector": "Media",
       "mentions": 82,
-      "prev": 3,
-      "trend_pct": 2633,
+      "prev": 4,
+      "trend_pct": 1950,
       "current_price": 295.16,
       "change_pct": 7.3465,
       "market_cap": 3628697040000.0005
@@ -1198,6 +1199,75 @@
   },
   "reddit_feed": [
     {
+      "id": "dca43fe6bcbe173e60076dfc0ad28cc80a2b2fc92f40548c1a6cc0fff67e30d5",
+      "title": "TOSLA Appoints Sergej \u0160u\u0161tar as CEO",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "TSLA"
+      ],
+      "hours_ago": 0.9,
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412628/0/en/tosla-appoints-sergej-%C5%A1u%C5%A1tar-as-ceo.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "id": "58ba7be9946d5437fc63600880eddbc7845fb0cb222adba4bc0fcb4aedc1b8f5",
+      "title": "TOSLA mianuje Sergeja \u0160u\u0161tara na stanowisko dyrektora generalnego",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "TSLA"
+      ],
+      "hours_ago": 0.9,
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412625/0/pl/tosla-mianuje-sergeja-%C5%A1u%C5%A1tara-na-stanowisko-dyrektora-generalnego.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "id": "57c8cedda34bfeb28d6ed50ee90e8e370468857806fe69e3f6aa9d48870fdaab",
+      "title": "This Wall Street Bank Just Declared an End to the Stock Market Correction, and It Expects a New Record Before the End of",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "NVDA",
+        "MS",
+        "MSpA",
+        "MSpE",
+        "MSpF"
+      ],
+      "hours_ago": 1.4,
+      "url": "https://www.fool.com/investing/2026/12/01/this-wall-street-bank-just-declared-an-end-to-the-stock-market-correction-and-it-expects-a-new-record-before-the-end-of-the-year/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "6ad166ad123b44d45aec96257a30be15be123c924393c4d89d67748456957555",
+      "title": "Warren Buffett\u2019s Successor, Greg Abel, Has 37% of Berkshire Hathaway\u2019s $304 Billion Portfolio Invested in These 2 Artifi",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "AAPL",
+        "GOOG",
+        "GOOGL",
+        "GOOGM",
+        "GOOGN"
+      ],
+      "hours_ago": 1.6,
+      "url": "https://www.fool.com/investing/2026/12/01/warren-buffett-s-successor-greg-abel-has-37-of-berkshire-hathaway-s-usd304-billion-portfolio-invested-in-these-2-artificial-intelligence-ai-stocks/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "GOOG",
+        "GOOGL"
+      ]
+    },
+    {
       "id": "73221dfddf3cfdc1c58560a4b468005f7afb8fd22cf2fd8658b7e21fa66623b3",
       "title": "Should You Buy Micron Stock Before Dec. 9?",
       "subreddit": "The Motley Fool",
@@ -1205,7 +1275,7 @@
       "tickers": [
         "MU"
       ],
-      "hours_ago": 1.3,
+      "hours_ago": 2.4,
       "url": "https://www.fool.com/investing/2026/12/01/should-you-buy-micron-stock-before-dec-9/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1224,7 +1294,7 @@
         "MSpA",
         "MSpE"
       ],
-      "hours_ago": 2.3,
+      "hours_ago": 3.4,
       "url": "https://www.fool.com/investing/2026/12/01/move-over-nvidia-this-top-wall-street-bank-thinks-this-is-the-best-ai-stock-to-buy-now/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1243,14 +1313,13 @@
         "GOOGL",
         "GOOGM"
       ],
-      "hours_ago": 12.8,
+      "hours_ago": 13.9,
       "url": "https://www.fool.com/investing/2026/11/30/is-nvidia-a-bargain-buy-for-less-than-usd150-here-s-my-honest-take/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
         "NVDA",
         "GOOG",
-        "GOOGL",
-        "GOOGM"
+        "GOOGL"
       ]
     },
     {
@@ -1262,7 +1331,7 @@
         "FIX",
         "NVDA"
       ],
-      "hours_ago": 13.0,
+      "hours_ago": 14.2,
       "url": "https://www.fool.com/investing/2026/11/30/not-anthropic-not-nvidia-the-usd1-100-industrial-stock-that-builds-the-data-centers-both-of-them-can-t-live-without/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1281,7 +1350,7 @@
         "GOOG",
         "GOOGL"
       ],
-      "hours_ago": 13.8,
+      "hours_ago": 14.9,
       "url": "https://www.fool.com/investing/2026/11/30/2-ai-stocks-down-more-than-25-to-buy-instead-of-rushing-into-nvidia/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1302,7 +1371,7 @@
         "GOOG",
         "GOOGL"
       ],
-      "hours_ago": 13.8,
+      "hours_ago": 14.9,
       "url": "https://www.globenewswire.com/news-release/2026/11/30/3412368/1020/en/kaplan-fox-alerts-investors-of-a-securities-class-action-against-yiren-digital-ltd-nyse-yrd-deadline-is-december-28-2026.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1322,112 +1391,14 @@
         "GOOGL",
         "GOOGM"
       ],
-      "hours_ago": 13.8,
+      "hours_ago": 14.9,
       "url": "https://www.fool.com/investing/2026/11/30/if-you-d-put-usd10-000-into-micron-on-jan-1-here-s-what-you-d-have-now/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
         "MU",
         "NVDA",
         "GOOG",
-        "GOOGL",
-        "GOOGM"
-      ]
-    },
-    {
-      "id": "4713bc478f97b30db9a688c2cfa34709ed3840b501dbcee528873c0da85c0038",
-      "title": "SpaceX Stock Is Falling and a Merger With Tesla Is on the Horizon. Is Now the Time to Buy?",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "SPCX",
-        "TSLA"
-      ],
-      "hours_ago": 13.8,
-      "url": "https://www.fool.com/investing/2026/11/30/spacex-stock-is-falling-and-a-merger-with-tesla-is-on-the-horizon-is-now-the-time-to-buy/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "TSLA"
-      ]
-    },
-    {
-      "id": "ba1e44633b70ce9b52738397d4f919e620467cb40fb70ffa1b62ad220995d1b9",
-      "title": "Why Broadcom Stock Popped Today",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "AVGO",
-        "NVDA",
-        "GOOG",
-        "GOOGL",
-        "GOOGM"
-      ],
-      "hours_ago": 13.9,
-      "url": "https://www.fool.com/investing/2026/11/30/why-broadcom-stock-popped-today/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "NVDA",
-        "GOOG",
-        "GOOGL",
-        "GOOGM"
-      ]
-    },
-    {
-      "id": "5a03577f1ed1c472db83b5f7eb980d4735b9dbc86601d00c3728ed4a8cf73d39",
-      "title": "Why Micron Stock Is Gaining Today",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "MU",
-        "SKHY"
-      ],
-      "hours_ago": 14.0,
-      "url": "https://www.fool.com/investing/2026/11/30/why-micron-stock-is-gaining-today/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "MU"
-      ]
-    },
-    {
-      "id": "c25b5fd930edce40406455c70de5ecadb927f4a587a2ae012481e71c6390a982",
-      "title": "Is The Trade Desk Stock a Buy After a 13% Jump in a Month?",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "TTD",
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN"
-      ],
-      "hours_ago": 14.1,
-      "url": "https://www.fool.com/investing/2026/11/30/is-the-trade-desk-stock-a-buy-after-a-13-jump-in-a-month/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "GOOG",
-        "GOOGL",
-        "GOOGM"
-      ]
-    },
-    {
-      "id": "f847d1fde776b215531f86d1f72754a5c0d20a3aa9dad8f50d722a2dd48e2986",
-      "title": "Jensen Huang Returns to Nvidia. Here\u2019s 1 Stock Bound to Benefit (Hint: It\u2019s Not Nvidia).",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "NVDA",
-        "AVGO",
-        "GOOG",
-        "GOOGL",
-        "GOOGM"
-      ],
-      "hours_ago": 14.3,
-      "url": "https://www.fool.com/investing/2026/11/30/jensen-huang-return-nvidia-stock-bound-benefit-hint-broadcom/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "NVDA",
-        "GOOG",
-        "GOOGL",
-        "GOOGM"
+        "GOOGL"
       ]
     }
   ]
