@@ -1,7 +1,7 @@
 {
-  "scan_time": "2026-12-02T10:08:08.202431",
-  "total_transactions": 1008,
-  "date_range": "2026-11-01 \u2013 2026-11-27",
+  "scan_time": "2026-12-02T11:28:54.411083",
+  "total_transactions": 1009,
+  "date_range": "2026-11-01 \u2013 2026-11-30",
   "min_value": 25000,
   "nominees": [
     {
@@ -3419,6 +3419,61 @@
       "story": "ANGX: Sarowitz Steven I (Dir) bought, $4.6M total."
     },
     {
+      "ticker": "BZUN",
+      "insider": "Wu Junhua",
+      "title": "Chief Strategy Officer",
+      "date": "2026-11-27",
+      "price": 2.76,
+      "qty": 41500,
+      "value": 117170.0,
+      "txn_count": 2,
+      "insider_count": 2,
+      "is_csuite": true,
+      "company": "Baozun Inc.",
+      "sector": "Consumer Cyclical",
+      "current_price": 2.94,
+      "change_pct": 3.16,
+      "market_cap": 170349696,
+      "week52_high": 3.92,
+      "week52_low": 2.07,
+      "insider_avg_cost": 2.82,
+      "vs_insider_pct": 4.3,
+      "max_delta_own": 10.0,
+      "insiders": [
+        {
+          "name": "Wu Junhua",
+          "title": "Chief Strategy Officer",
+          "date": "2026-11-27",
+          "price": 2.76,
+          "qty": 28000,
+          "value": 77280.0,
+          "is_csuite": true,
+          "owned": 309170,
+          "delta_own": 10.0
+        },
+        {
+          "name": "Qiu Wenbin",
+          "title": "CEO",
+          "date": "2026-11-30",
+          "price": 2.95,
+          "qty": 13500,
+          "value": 39890.0,
+          "is_csuite": true,
+          "owned": 1709272,
+          "delta_own": 1.0
+        }
+      ],
+      "conviction_score": 56.0,
+      "tier": "B",
+      "signals": [
+        "2 insiders buying, but the stock is well off its highs",
+        "Chief Strategy Officer bought",
+        "Position up 10%",
+        "Bought in the last 2 days"
+      ],
+      "story": "BZUN: Two insiders bought including the Chief Strategy Officer, $117K total."
+    },
+    {
       "ticker": "BFC",
       "insider": "Kantamneni Sriraj",
       "title": "Dir",
@@ -4094,49 +4149,6 @@
         "Still below insider cost"
       ],
       "story": "EPSN: The CEO bought, $179K total."
-    },
-    {
-      "ticker": "BZUN",
-      "insider": "Wu Junhua",
-      "title": "Chief Strategy Officer",
-      "date": "2026-11-27",
-      "price": 2.76,
-      "qty": 28000,
-      "value": 77280.0,
-      "txn_count": 1,
-      "insider_count": 1,
-      "is_csuite": true,
-      "company": "Baozun Inc.",
-      "sector": "Consumer Cyclical",
-      "current_price": 2.94,
-      "change_pct": 3.16,
-      "market_cap": 170349696,
-      "week52_high": 3.92,
-      "week52_low": 2.07,
-      "insider_avg_cost": 2.76,
-      "vs_insider_pct": 6.5,
-      "max_delta_own": 10.0,
-      "insiders": [
-        {
-          "name": "Wu Junhua",
-          "title": "Chief Strategy Officer",
-          "date": "2026-11-27",
-          "price": 2.76,
-          "qty": 28000,
-          "value": 77280.0,
-          "is_csuite": true,
-          "owned": 309170,
-          "delta_own": 10.0
-        }
-      ],
-      "conviction_score": 53.0,
-      "tier": "B",
-      "signals": [
-        "Chief Strategy Officer bought",
-        "Position up 10%",
-        "Bought this week"
-      ],
-      "story": "BZUN: The Chief Strategy Officer bought."
     },
     {
       "ticker": "XBIT",
@@ -24413,6 +24425,20 @@
   },
   "recent_feed": [
     {
+      "ticker": "BZUN",
+      "company": "Baozun Inc.",
+      "insider": "Qiu Wenbin",
+      "title": "CEO",
+      "date": "2026-11-30",
+      "price": 2.95,
+      "qty": 13500,
+      "owned": 1709272,
+      "delta_own": 1.0,
+      "value": 39890.0,
+      "filing": "2026-12-02",
+      "is_csuite": true
+    },
+    {
       "ticker": "EONR",
       "company": "Eon Resources Inc.",
       "insider": "Salvucci Joseph V Sr",
@@ -24955,20 +24981,6 @@
       "owned": 130664,
       "delta_own": 5.0,
       "value": 25090.0,
-      "filing": "2026-11-30",
-      "is_csuite": false
-    },
-    {
-      "ticker": "FEMY",
-      "company": "Femasys Inc",
-      "insider": "Moorhead John Hunnewell Jr",
-      "title": "Dir",
-      "date": "2026-11-25",
-      "price": 1.16,
-      "qty": 25152,
-      "owned": 25152,
-      "delta_own": 999.0,
-      "value": 29288.0,
       "filing": "2026-11-30",
       "is_csuite": false
     }
