@@ -1,15 +1,15 @@
 {
-  "scan_time": "2026-12-02T21:30:36.532723+00:00",
+  "scan_time": "2026-12-03T15:30:33.443891+00:00",
   "next_scan_info": "Weekdays at 10:30am, 1pm, 4pm ET",
   "trading_conditions": {
-    "verdict": "Favorable",
-    "score": 5,
-    "headline": "Most of the inputs are positive and they agree, with trend and momentum leaning the same way. Volume is running above its 50-day norm, so there is real participation behind these moves rather than a thin-tape drift.",
+    "verdict": "Mixed",
+    "score": 4,
+    "headline": "The tape is sending mixed signals: some inputs lean positive, others negative, and none clearly leads.",
     "signals": [
       {
         "label": "Today's tape",
         "sub": "Session move + breadth",
-        "value": "-0.03%",
+        "value": "-0.37%",
         "read": "Flat",
         "tone": "neutral"
       },
@@ -23,49 +23,49 @@
       {
         "label": "5-day momentum",
         "sub": "SPY one-week change",
-        "value": "+2.8%",
+        "value": "+2.7%",
         "read": "Strong",
         "tone": "good"
       },
       {
         "label": "Participation",
         "sub": "Volume vs 50-day norm",
-        "value": "+11%",
-        "read": "Heavy",
-        "tone": "good"
+        "value": "-1%",
+        "read": "Normal",
+        "tone": "neutral"
       },
       {
         "label": "Volatility (VIX)",
         "sub": "Implied S&P volatility",
-        "value": "18.4",
+        "value": "19.9",
         "read": "Calm",
         "tone": "good"
       },
       {
         "label": "10-year yield",
         "sub": "Rate pressure on growth",
-        "value": "5.08%",
+        "value": "5.06%",
         "read": "Stable",
         "tone": "neutral"
       }
     ],
-    "updated": "2026-12-02T21:30:38.518355+00:00",
+    "updated": "2026-12-03T15:30:35.469902+00:00",
     "session": {
-      "change_pct": -0.03,
-      "from_open_pct": 0.12,
-      "range_pos": 0.461,
-      "sectors_green": 7,
+      "change_pct": -0.37,
+      "from_open_pct": 0.41,
+      "range_pos": 0.896,
+      "sectors_green": 5,
       "sectors_total": 11,
       "live": true,
-      "detail": "-0.03% vs prior close \u00b7 mid-range (46% of range) \u00b7 7/11 sectors green"
+      "detail": "-0.37% vs prior close \u00b7 at the highs (90% of range) \u00b7 5/11 sectors green"
     },
     "participation": {
-      "ratio": 1.112,
+      "ratio": 0.993,
       "expected": 0.897,
-      "adjusted": 1.24,
+      "adjusted": 1.107,
       "direction": "fading",
-      "drift_pct": -36.4,
-      "detail": "56M vs 50M avg \u00b7 busier than this week normally runs"
+      "drift_pct": -42.2,
+      "detail": "50M vs 50M avg"
     }
   }
 }
