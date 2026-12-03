@@ -1,17 +1,17 @@
 {
-  "scan_time": "2026-12-03T19:30:26.254009+00:00",
+  "scan_time": "2026-12-03T21:12:06.216675+00:00",
   "next_scan_info": "Weekdays at 10:30am, 1pm, 4pm ET",
   "trading_conditions": {
-    "verdict": "Mixed",
-    "score": 4,
-    "headline": "The tape is sending mixed signals: some inputs lean positive, others negative, and none clearly leads.",
+    "verdict": "Favorable",
+    "score": 5,
+    "headline": "Most of the inputs are positive and they agree, with trend and momentum leaning the same way.",
     "signals": [
       {
         "label": "Today's tape",
         "sub": "Session move + breadth",
-        "value": "-0.13%",
-        "read": "Flat",
-        "tone": "neutral"
+        "value": "+0.06%",
+        "read": "Firm",
+        "tone": "good"
       },
       {
         "label": "Market trend",
@@ -23,7 +23,7 @@
       {
         "label": "5-day momentum",
         "sub": "SPY one-week change",
-        "value": "+3.0%",
+        "value": "+3.1%",
         "read": "Strong",
         "tone": "good"
       },
@@ -37,32 +37,32 @@
       {
         "label": "Volatility (VIX)",
         "sub": "Implied S&P volatility",
-        "value": "18.8",
+        "value": "18.5",
         "read": "Calm",
         "tone": "good"
       },
       {
         "label": "10-year yield",
         "sub": "Rate pressure on growth",
-        "value": "5.07%",
+        "value": "5.08%",
         "read": "Stable",
         "tone": "neutral"
       }
     ],
-    "updated": "2026-12-03T19:30:28.056176+00:00",
+    "updated": "2026-12-03T21:12:08.305886+00:00",
     "session": {
-      "change_pct": -0.13,
-      "from_open_pct": 0.66,
-      "range_pos": 0.637,
-      "sectors_green": 5,
+      "change_pct": 0.06,
+      "from_open_pct": 0.84,
+      "range_pos": 0.811,
+      "sectors_green": 6,
       "sectors_total": 11,
       "live": true,
-      "detail": "-0.13% vs prior close \u00b7 mid-range (64% of range) \u00b7 5/11 sectors green"
+      "detail": "+0.06% vs prior close \u00b7 at the highs (81% of range) \u00b7 6/11 sectors green"
     },
     "participation": {
-      "ratio": 0.993,
+      "ratio": 0.994,
       "expected": 0.897,
-      "adjusted": 1.107,
+      "adjusted": 1.108,
       "direction": "fading",
       "drift_pct": -42.2,
       "detail": "50M vs 50M avg"
