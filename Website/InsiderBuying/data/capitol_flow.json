@@ -1,9 +1,9 @@
 {
- "scan_time": "2026-12-04T19:57:35.578076+00:00",
+ "scan_time": "2026-12-08T23:04:45.873705+00:00",
  "source": "US House Clerk (Periodic Transaction Reports)",
- "filings_total": 487,
- "filings_with_trades": 297,
- "transactions": 3573,
+ "filings_total": 495,
+ "filings_with_trades": 301,
+ "transactions": 3586,
  "window_days": 90,
  "median_disclosure_lag_days": 15,
  "caveats": {
@@ -12,17 +12,6 @@
   "coverage": "House of Representatives only. The Senate portal has no bulk download."
  },
  "top_bought": [
-  {
-   "ticker": "AAPL",
-   "trades": 3,
-   "est_amount": 48500,
-   "members": 3,
-   "member_names": [
-    "Cleo Fields",
-    "Ed Case",
-    "Kevin Hern"
-   ]
-  },
   {
    "ticker": "MSFT",
    "trades": 4,
@@ -70,7 +59,7 @@
    "est_amount": 24000,
    "members": 2,
    "member_names": [
-    "David J. Taylor",
+    "Lloyd Doggett",
     "Maria Elvira Salazar"
    ]
   },
@@ -92,6 +81,16 @@
    "member_names": [
     "David J. Taylor",
     "Lloyd Doggett"
+   ]
+  },
+  {
+   "ticker": "LLY",
+   "trades": 2,
+   "est_amount": 16000,
+   "members": 2,
+   "member_names": [
+    "Gilbert Cisneros",
+    "Harriet Hageman"
    ]
   },
   {
@@ -122,16 +121,6 @@
    "member_names": [
     "Cleo Fields",
     "Gilbert Cisneros"
-   ]
-  },
-  {
-   "ticker": "ABT",
-   "trades": 2,
-   "est_amount": 16000,
-   "members": 2,
-   "member_names": [
-    "Gilbert Cisneros",
-    "Harriet Hageman"
    ]
   },
   {
@@ -250,6 +239,15 @@
    "member_names": [
     "Gilbert Cisneros"
    ]
+  },
+  {
+   "ticker": "PEP",
+   "trades": 2,
+   "est_amount": 40500,
+   "members": 1,
+   "member_names": [
+    "Harriet Hageman"
+   ]
   }
  ],
  "top_sold": [
@@ -320,17 +318,6 @@
    ]
   },
   {
-   "ticker": "AAPL",
-   "trades": 5,
-   "est_amount": 574000,
-   "members": 3,
-   "member_names": [
-    "Harriet Hageman",
-    "Kevin Hern",
-    "Pete Sessions"
-   ]
-  },
-  {
    "ticker": "COST",
    "trades": 4,
    "est_amount": 566000,
@@ -397,6 +384,17 @@
    ]
   },
   {
+   "ticker": "MCD",
+   "trades": 4,
+   "est_amount": 56500,
+   "members": 3,
+   "member_names": [
+    "Josh Gottheimer",
+    "Mike Kelly",
+    "Pete Sessions"
+   ]
+  },
+  {
    "ticker": "LOW",
    "trades": 4,
    "est_amount": 56500,
@@ -438,6 +436,16 @@
     "David J. Taylor",
     "Harriet Hageman",
     "Michael Rulli"
+   ]
+  },
+  {
+   "ticker": "AAPL",
+   "trades": 3,
+   "est_amount": 558000,
+   "members": 2,
+   "member_names": [
+    "Harriet Hageman",
+    "Pete Sessions"
    ]
   },
   {
@@ -519,16 +527,6 @@
     "Kevin Hern",
     "Pete Sessions"
    ]
-  },
-  {
-   "ticker": "SBUX",
-   "trades": 2,
-   "est_amount": 65000,
-   "members": 2,
-   "member_names": [
-    "Kevin Hern",
-    "Pete Sessions"
-   ]
   }
  ],
  "most_active": [
@@ -538,7 +536,7 @@
   },
   {
    "member": "Kevin Hern",
-   "trades": 76
+   "trades": 71
   },
   {
    "member": "William R. Keating",
@@ -546,19 +544,19 @@
   },
   {
    "member": "David J. Taylor",
-   "trades": 41
+   "trades": 39
+  },
+  {
+   "member": "Harriet Hageman",
+   "trades": 38
   },
   {
    "member": "Maria Elvira Salazar",
-   "trades": 38
+   "trades": 35
   },
   {
    "member": "Pete Sessions",
    "trades": 34
-  },
-  {
-   "member": "Harriet Hageman",
-   "trades": 30
   },
   {
    "member": "Robert For Onder",
@@ -577,14 +575,14 @@
    "trades": 9
   },
   {
-   "member": "Cleo Fields",
+   "member": "Lisa McClain",
    "trades": 9
   }
  ],
  "asset_mix": [
   {
    "type": "Stock",
-   "trades": 503
+   "trades": 502
   },
   {
    "type": "Other",
@@ -645,6 +643,58 @@
    "doc": "20037919"
   },
   {
+   "ticker": "CSCO",
+   "asset_type": "ST",
+   "code": "S",
+   "trade_date": "2026-11-24",
+   "notify_date": "2026-11-24",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "amount_mid": 8000,
+   "member": "Harriet Hageman",
+   "state": "WY00",
+   "doc": "20037952"
+  },
+  {
+   "ticker": "LYB",
+   "asset_type": "ST",
+   "code": "S",
+   "trade_date": "2026-11-24",
+   "notify_date": "2026-11-24",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "amount_mid": 8000,
+   "member": "Harriet Hageman",
+   "state": "WY00",
+   "doc": "20037952"
+  },
+  {
+   "ticker": "TGT",
+   "asset_type": "ST",
+   "code": "S",
+   "trade_date": "2026-11-24",
+   "notify_date": "2026-11-24",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "amount_mid": 8000,
+   "member": "Harriet Hageman",
+   "state": "WY00",
+   "doc": "20037952"
+  },
+  {
+   "ticker": "UNP",
+   "asset_type": "ST",
+   "code": "S",
+   "trade_date": "2026-11-24",
+   "notify_date": "2026-11-24",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "amount_mid": 8000,
+   "member": "Harriet Hageman",
+   "state": "WY00",
+   "doc": "20037952"
+  },
+  {
    "ticker": "KO",
    "asset_type": "ST",
    "code": "S",
@@ -697,6 +747,32 @@
    "doc": "20036875"
   },
   {
+   "ticker": "LLY",
+   "asset_type": "ST",
+   "code": "P",
+   "trade_date": "2026-11-17",
+   "notify_date": "2026-11-17",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "amount_mid": 8000,
+   "member": "Harriet Hageman",
+   "state": "WY00",
+   "doc": "20037952"
+  },
+  {
+   "ticker": "MRVL",
+   "asset_type": "ST",
+   "code": "S",
+   "trade_date": "2026-11-17",
+   "notify_date": "2026-11-17",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "amount_mid": 8000,
+   "member": "Harriet Hageman",
+   "state": "WY00",
+   "doc": "20037952"
+  },
+  {
    "ticker": "AAPL",
    "asset_type": "ST",
    "code": "P",
@@ -736,6 +812,19 @@
    "doc": "20036875"
   },
   {
+   "ticker": "PG",
+   "asset_type": "ST",
+   "code": "P",
+   "trade_date": "2026-11-16",
+   "notify_date": "2026-12-04",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "amount_mid": 8000,
+   "member": "Lloyd Doggett",
+   "state": "TX37",
+   "doc": "20037960"
+  },
+  {
    "ticker": "COST",
    "asset_type": "ST",
    "code": "S",
@@ -747,6 +836,19 @@
    "member": "Michael Rulli",
    "state": "OH06",
    "doc": "20036855"
+  },
+  {
+   "ticker": "MCD",
+   "asset_type": "ST",
+   "code": "S",
+   "trade_date": "2026-11-12",
+   "notify_date": "2026-12-04",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "amount_mid": 8000,
+   "member": "Mike Kelly",
+   "state": "PA16",
+   "doc": "20037961"
   },
   {
    "ticker": "ACLLY",
@@ -838,6 +940,58 @@
    "member": "Kevin Hern",
    "state": "OK01",
    "doc": "20036875"
+  },
+  {
+   "ticker": "CVS",
+   "asset_type": "ST",
+   "code": "S",
+   "trade_date": "2026-11-09",
+   "notify_date": "2026-11-09",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "amount_mid": 8000,
+   "member": "Harriet Hageman",
+   "state": "WY00",
+   "doc": "20037952"
+  },
+  {
+   "ticker": "CVS",
+   "asset_type": "ST",
+   "code": "S",
+   "trade_date": "2026-11-09",
+   "notify_date": "2026-11-09",
+   "amount_low": 15001,
+   "amount_high": 50000,
+   "amount_mid": 32500,
+   "member": "Harriet Hageman",
+   "state": "WY00",
+   "doc": "20037952"
+  },
+  {
+   "ticker": "PEP",
+   "asset_type": "ST",
+   "code": "P",
+   "trade_date": "2026-11-09",
+   "notify_date": "2026-11-09",
+   "amount_low": 15001,
+   "amount_high": 50000,
+   "amount_mid": 32500,
+   "member": "Harriet Hageman",
+   "state": "WY00",
+   "doc": "20037952"
+  },
+  {
+   "ticker": "PEP",
+   "asset_type": "ST",
+   "code": "P",
+   "trade_date": "2026-11-09",
+   "notify_date": "2026-11-09",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "amount_mid": 8000,
+   "member": "Harriet Hageman",
+   "state": "WY00",
+   "doc": "20037952"
   },
   {
    "ticker": "INTC",
@@ -1995,162 +2149,6 @@
    "member": "Gilbert Cisneros",
    "state": "CA31",
    "doc": "20035788"
-  },
-  {
-   "ticker": "AMP",
-   "asset_type": "ST",
-   "code": "S",
-   "trade_date": "2026-10-29",
-   "notify_date": "2026-10-29",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "amount_mid": 8000,
-   "member": "Robert For Onder",
-   "state": "MO03",
-   "doc": "20036908"
-  },
-  {
-   "ticker": "CMCSA",
-   "asset_type": "ST",
-   "code": "S",
-   "trade_date": "2026-10-29",
-   "notify_date": "2026-10-29",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "amount_mid": 8000,
-   "member": "Robert For Onder",
-   "state": "MO03",
-   "doc": "20036908"
-  },
-  {
-   "ticker": "DUK",
-   "asset_type": "ST",
-   "code": "S",
-   "trade_date": "2026-10-29",
-   "notify_date": "2026-10-29",
-   "amount_low": 15001,
-   "amount_high": 50000,
-   "amount_mid": 32500,
-   "member": "Robert For Onder",
-   "state": "MO03",
-   "doc": "20036908"
-  },
-  {
-   "ticker": "GEHCV",
-   "asset_type": "ST",
-   "code": "S",
-   "trade_date": "2026-10-29",
-   "notify_date": "2026-10-29",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "amount_mid": 8000,
-   "member": "Robert For Onder",
-   "state": "MO03",
-   "doc": "20036908"
-  },
-  {
-   "ticker": "HPQ",
-   "asset_type": "ST",
-   "code": "S",
-   "trade_date": "2026-10-29",
-   "notify_date": "2026-10-29",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "amount_mid": 8000,
-   "member": "Robert For Onder",
-   "state": "MO03",
-   "doc": "20036908"
-  },
-  {
-   "ticker": "MDT",
-   "asset_type": "ST",
-   "code": "S",
-   "trade_date": "2026-10-29",
-   "notify_date": "2026-10-29",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "amount_mid": 8000,
-   "member": "Robert For Onder",
-   "state": "MO03",
-   "doc": "20036908"
-  },
-  {
-   "ticker": "MDLZ",
-   "asset_type": "ST",
-   "code": "S",
-   "trade_date": "2026-10-29",
-   "notify_date": "2026-10-29",
-   "amount_low": 15001,
-   "amount_high": 50000,
-   "amount_mid": 32500,
-   "member": "Robert For Onder",
-   "state": "MO03",
-   "doc": "20036908"
-  },
-  {
-   "ticker": "PEP",
-   "asset_type": "ST",
-   "code": "S",
-   "trade_date": "2026-10-29",
-   "notify_date": "2026-10-29",
-   "amount_low": 15001,
-   "amount_high": 50000,
-   "amount_mid": 32500,
-   "member": "Robert For Onder",
-   "state": "MO03",
-   "doc": "20036908"
-  },
-  {
-   "ticker": "PG",
-   "asset_type": "ST",
-   "code": "S",
-   "trade_date": "2026-10-29",
-   "notify_date": "2026-10-29",
-   "amount_low": 15001,
-   "amount_high": 50000,
-   "amount_mid": 32500,
-   "member": "Robert For Onder",
-   "state": "MO03",
-   "doc": "20036908"
-  },
-  {
-   "ticker": "PG",
-   "asset_type": "ST",
-   "code": "S",
-   "trade_date": "2026-10-29",
-   "notify_date": "2026-10-29",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "amount_mid": 8000,
-   "member": "Robert For Onder",
-   "state": "MO03",
-   "doc": "20036908"
-  },
-  {
-   "ticker": "VZ",
-   "asset_type": "ST",
-   "code": "S",
-   "trade_date": "2026-10-29",
-   "notify_date": "2026-10-29",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "amount_mid": 8000,
-   "member": "Robert For Onder",
-   "state": "MO03",
-   "doc": "20036908"
-  },
-  {
-   "ticker": "DIS",
-   "asset_type": "ST",
-   "code": "S",
-   "trade_date": "2026-10-29",
-   "notify_date": "2026-10-29",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "amount_mid": 8000,
-   "member": "Robert For Onder",
-   "state": "MO03",
-   "doc": "20036908"
   }
  ]
 }
