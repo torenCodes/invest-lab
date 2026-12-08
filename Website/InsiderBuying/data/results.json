@@ -1,7 +1,7 @@
 {
-  "scan_time": "2026-12-08T01:17:14.662953",
-  "total_transactions": 1022,
-  "date_range": "2026-11-05 \u2013 2026-12-04",
+  "scan_time": "2026-12-08T02:43:21.673168",
+  "total_transactions": 1026,
+  "date_range": "2026-11-05 \u2013 2026-12-03",
   "min_value": 25000,
   "nominees": [
     {
@@ -3607,6 +3607,48 @@
       "story": "CMCO: The Pres, CEO bought, $551K total."
     },
     {
+      "ticker": "FSBC",
+      "insider": "Perry-Smith Robert Truxtun",
+      "title": "Dir",
+      "date": "2026-12-07",
+      "price": 39.69,
+      "qty": 5000,
+      "value": 198450.0,
+      "txn_count": 1,
+      "insider_count": 1,
+      "is_csuite": false,
+      "company": "Five Star Bancorp",
+      "sector": "Financial Services",
+      "current_price": 39.51,
+      "change_pct": -2.25,
+      "market_cap": 969459968,
+      "week52_high": 50.26,
+      "week52_low": 34.0,
+      "insider_avg_cost": 39.69,
+      "vs_insider_pct": -0.5,
+      "max_delta_own": 2.0,
+      "insiders": [
+        {
+          "name": "Perry-Smith Robert Truxtun",
+          "title": "Dir",
+          "date": "2026-12-07",
+          "price": 39.69,
+          "qty": 5000,
+          "value": 198450.0,
+          "is_csuite": false,
+          "owned": 264153,
+          "delta_own": 2.0
+        }
+      ],
+      "conviction_score": 53.0,
+      "tier": "B",
+      "signals": [
+        "Bought in the last 2 days",
+        "Still below insider cost"
+      ],
+      "story": "FSBC: Perry-Smith Robert Truxtun (Dir) bought, $198K total."
+    },
+    {
       "ticker": "NBBK",
       "insider": "Campanelli Joseph P",
       "title": "Pres, CEO",
@@ -5338,6 +5380,51 @@
         "Trading near its 52-week high"
       ],
       "story": "MTCH: Schiffman Glenn (Dir) bought."
+    },
+    {
+      "ticker": "GSIT",
+      "insider": "Schirle Douglas M.",
+      "title": "CFO",
+      "date": "2026-12-04",
+      "price": 2.96,
+      "qty": 10000,
+      "value": 29570.0,
+      "txn_count": 1,
+      "insider_count": 1,
+      "is_csuite": true,
+      "company": "GSI Technology, Inc.",
+      "sector": "Technology",
+      "current_price": 2.71,
+      "change_pct": -6.87,
+      "market_cap": 104152328,
+      "week52_high": 13.0,
+      "week52_low": 2.36,
+      "insider_avg_cost": 2.96,
+      "vs_insider_pct": -8.4,
+      "max_delta_own": 14.0,
+      "insiders": [
+        {
+          "name": "Schirle Douglas M.",
+          "title": "CFO",
+          "date": "2026-12-04",
+          "price": 2.96,
+          "qty": 10000,
+          "value": 29570.0,
+          "is_csuite": true,
+          "owned": 80494,
+          "delta_own": 14.0
+        }
+      ],
+      "conviction_score": 47.0,
+      "tier": "B",
+      "signals": [
+        "Down over 50% from its high",
+        "CFO bought",
+        "Position up 14%",
+        "Bought this week",
+        "Trading 8% below insider cost"
+      ],
+      "story": "GSIT: The CFO bought."
     },
     {
       "ticker": "IBCP",
@@ -12008,6 +12095,63 @@
       "story": "EMN: McAlindon Julie A. (SVP, Regions, Chf SupChn Ofcr) bought, $160K total."
     },
     {
+      "ticker": "ABTC",
+      "insider": "Mateen Justin",
+      "title": "Dir",
+      "date": "2026-12-03",
+      "price": 5.05,
+      "qty": 1140000,
+      "value": 6426694.0,
+      "txn_count": 3,
+      "insider_count": 2,
+      "is_csuite": false,
+      "company": "American Bitcoin Corp",
+      "sector": "Financial Services",
+      "current_price": 4.92,
+      "change_pct": 4.02,
+      "market_cap": 358285728,
+      "week52_high": 34.5,
+      "week52_low": 3.3,
+      "insider_avg_cost": 5.64,
+      "vs_insider_pct": -12.8,
+      "max_delta_own": 137.0,
+      "insiders": [
+        {
+          "name": "Mateen Justin",
+          "title": "Dir",
+          "date": "2026-12-03",
+          "price": 5.05,
+          "qty": 1095000,
+          "value": 6157612.0,
+          "is_csuite": false,
+          "owned": 1587297,
+          "delta_own": 137.0
+        },
+        {
+          "name": "Busch Richard",
+          "title": "Dir",
+          "date": "2026-12-02",
+          "price": 5.98,
+          "qty": 45000,
+          "value": 269082.0,
+          "is_csuite": false,
+          "owned": 168264,
+          "delta_own": 37.0
+        }
+      ],
+      "conviction_score": 36.0,
+      "tier": "W",
+      "signals": [
+        "Down over 50% from its high",
+        "2 insiders buying, but the stock is well off its highs",
+        "Insider more than doubled their stake",
+        "Bought this week",
+        "$6.4M total",
+        "Trading 13% below insider cost"
+      ],
+      "story": "ABTC: Two insiders bought, $6.4M total."
+    },
+    {
       "ticker": "OFIX",
       "insider": "Juniper Investment Company, LLC",
       "title": "10%",
@@ -14581,62 +14725,6 @@
         "Trading 19% below insider cost"
       ],
       "story": "OESX: The EVP, CFO, CAO, Treasurer bought."
-    },
-    {
-      "ticker": "ABTC",
-      "insider": "Mateen Justin",
-      "title": "Dir",
-      "date": "2026-12-02",
-      "price": 5.98,
-      "qty": 720000,
-      "value": 4307675.0,
-      "txn_count": 2,
-      "insider_count": 2,
-      "is_csuite": false,
-      "company": "American Bitcoin Corp",
-      "sector": "Financial Services",
-      "current_price": 4.92,
-      "change_pct": 4.02,
-      "market_cap": 358285728,
-      "week52_high": 34.5,
-      "week52_low": 3.3,
-      "insider_avg_cost": 5.98,
-      "vs_insider_pct": -17.7,
-      "max_delta_own": 137.0,
-      "insiders": [
-        {
-          "name": "Mateen Justin",
-          "title": "Dir",
-          "date": "2026-12-02",
-          "price": 5.98,
-          "qty": 675000,
-          "value": 4038593.0,
-          "is_csuite": false,
-          "owned": 1167297,
-          "delta_own": 137.0
-        },
-        {
-          "name": "Busch Richard",
-          "title": "Dir",
-          "date": "2026-12-02",
-          "price": 5.98,
-          "qty": 45000,
-          "value": 269082.0,
-          "is_csuite": false,
-          "owned": 168264,
-          "delta_own": 37.0
-        }
-      ],
-      "conviction_score": 33.0,
-      "tier": "W",
-      "signals": [
-        "Down over 50% from its high",
-        "2 insiders buying, but the stock is well off its highs",
-        "Insider more than doubled their stake",
-        "$4.3M total",
-        "Trading 18% below insider cost"
-      ],
-      "story": "ABTC: Two insiders bought, $4.3M total."
     },
     {
       "ticker": "BMNR",
@@ -18878,6 +18966,50 @@
       "story": "ZVIA: The Pres, CEO bought."
     },
     {
+      "ticker": "LAB",
+      "insider": "Casdin Partners Master Fund, L.P.",
+      "title": "Dir, 10%",
+      "date": "2026-12-03",
+      "price": 20.05,
+      "qty": 5574716,
+      "value": 6178336.0,
+      "txn_count": 4,
+      "insider_count": 1,
+      "is_csuite": false,
+      "company": "Standard BioTools Inc.",
+      "sector": "Healthcare",
+      "current_price": 20.23,
+      "change_pct": -4.17,
+      "market_cap": 228598992,
+      "week52_high": 60.2,
+      "week52_low": 13.65,
+      "insider_avg_cost": 1.11,
+      "vs_insider_pct": 1722.5,
+      "max_delta_own": 100.0,
+      "insiders": [
+        {
+          "name": "Casdin Partners Master Fund, L.P.",
+          "title": "Dir, 10%",
+          "date": "2026-12-03",
+          "price": 20.05,
+          "qty": 5574716,
+          "value": 6178336.0,
+          "is_csuite": false,
+          "owned": 2918912,
+          "delta_own": 100.0
+        }
+      ],
+      "conviction_score": 28.0,
+      "tier": "W",
+      "signals": [
+        "Down over 50% from its high",
+        "Insider more than doubled their stake",
+        "Bought this week",
+        "$6.2M total"
+      ],
+      "story": "LAB: Casdin Partners Master Fund, L.P. (Dir, 10%) bought, $6.2M total."
+    },
+    {
       "ticker": "BBCI",
       "insider": "Loo See Yuen",
       "title": "CEO, 10%",
@@ -21055,49 +21187,6 @@
         "Still below insider cost"
       ],
       "story": "VDTA: Hamble International Inc. (10%) bought, $1000K total."
-    },
-    {
-      "ticker": "LAB",
-      "insider": "Casdin Partners Master Fund, L.P.",
-      "title": "Dir, 10%",
-      "date": "2026-11-30",
-      "price": 22.13,
-      "qty": 5495000,
-      "value": 4580415.0,
-      "txn_count": 3,
-      "insider_count": 1,
-      "is_csuite": false,
-      "company": "Standard BioTools Inc.",
-      "sector": "Healthcare",
-      "current_price": 20.23,
-      "change_pct": -4.17,
-      "market_cap": 228598992,
-      "week52_high": 60.2,
-      "week52_low": 13.65,
-      "insider_avg_cost": 0.83,
-      "vs_insider_pct": 2337.3,
-      "max_delta_own": 100.0,
-      "insiders": [
-        {
-          "name": "Casdin Partners Master Fund, L.P.",
-          "title": "Dir, 10%",
-          "date": "2026-11-30",
-          "price": 22.13,
-          "qty": 5495000,
-          "value": 4580415.0,
-          "is_csuite": false,
-          "owned": 0,
-          "delta_own": 100.0
-        }
-      ],
-      "conviction_score": 25.0,
-      "tier": "W",
-      "signals": [
-        "Down over 50% from its high",
-        "Insider more than doubled their stake",
-        "$4.6M total"
-      ],
-      "story": "LAB: Casdin Partners Master Fund, L.P. (Dir, 10%) bought, $4.6M total."
     },
     {
       "ticker": "AMCI",
@@ -23960,11 +24049,67 @@
   ],
   "tier_counts": {
     "A": 27,
-    "B": 172,
+    "B": 174,
     "W": 286,
-    "total": 485
+    "total": 487
   },
   "recent_feed": [
+    {
+      "ticker": "ABTC",
+      "company": "American Bitcoin Corp.",
+      "insider": "Mateen Justin",
+      "title": "Dir",
+      "date": "2026-12-03",
+      "price": 5.05,
+      "qty": 420000,
+      "owned": 1587297,
+      "delta_own": 36.0,
+      "value": 2119019.0,
+      "filing": "2026-12-07",
+      "is_csuite": false
+    },
+    {
+      "ticker": "GSIT",
+      "company": "Gsi Technology Inc",
+      "insider": "Schirle Douglas M.",
+      "title": "CFO",
+      "date": "2026-12-04",
+      "price": 2.96,
+      "qty": 10000,
+      "owned": 80494,
+      "delta_own": 14.0,
+      "value": 29570.0,
+      "filing": "2026-12-07",
+      "is_csuite": true
+    },
+    {
+      "ticker": "FSBC",
+      "company": "Five Star Bancorp",
+      "insider": "Perry-Smith Robert Truxtun",
+      "title": "Dir",
+      "date": "2026-12-07",
+      "price": 39.69,
+      "qty": 5000,
+      "owned": 264153,
+      "delta_own": 2.0,
+      "value": 198450.0,
+      "filing": "2026-12-07",
+      "is_csuite": false
+    },
+    {
+      "ticker": "LAB",
+      "company": "Standard Biotools Inc.",
+      "insider": "Casdin Partners Master Fund, L.P.",
+      "title": "Dir, 10%",
+      "date": "2026-12-03",
+      "price": 20.05,
+      "qty": 79716,
+      "owned": 2918912,
+      "delta_own": 3.0,
+      "value": 1597921.0,
+      "filing": "2026-12-07",
+      "is_csuite": false
+    },
     {
       "ticker": "AMPX",
       "company": "Amprius Technologies, Inc.",
@@ -24467,62 +24612,6 @@
       "delta_own": 3.0,
       "value": 2844897.0,
       "filing": "2026-12-07",
-      "is_csuite": false
-    },
-    {
-      "ticker": "BBCI",
-      "company": "Bradbury Capital Inc.",
-      "insider": "Loo See Yuen",
-      "title": "CEO, 10%",
-      "date": "2026-12-02",
-      "price": 3.55,
-      "qty": 69489,
-      "owned": 15056784,
-      "delta_own": 0.0,
-      "value": 246839.0,
-      "filing": "2026-12-07",
-      "is_csuite": true
-    },
-    {
-      "ticker": "YSG",
-      "company": "Yatsen Holding Ltd",
-      "insider": "Yang Donghao",
-      "title": "CFO",
-      "date": "2026-12-03",
-      "price": 0.12,
-      "qty": 1148000,
-      "owned": 85808620,
-      "delta_own": 1.0,
-      "value": 142237.0,
-      "filing": "2026-12-07",
-      "is_csuite": true
-    },
-    {
-      "ticker": "NTHI",
-      "company": "Neonc Technologies Holdings, Inc.",
-      "insider": "Heshmatpour Amir F",
-      "title": "CEO, Pres, 10%",
-      "date": "2026-12-04",
-      "price": 2.1,
-      "qty": 50720,
-      "owned": 7947860,
-      "delta_own": 1.0,
-      "value": 106608.0,
-      "filing": "2026-12-04",
-      "is_csuite": true
-    },
-    {
-      "ticker": "SFUNY",
-      "company": "Fang Holdings Ltd",
-      "insider": "Mo Tianquan",
-      "title": "Dir",
-      "date": "2026-12-02",
-      "price": 0.62,
-      "qty": 4608297,
-      "owned": 20519615,
-      "delta_own": 29.0,
-      "value": 2834103.0,
-      "filing": "2026-12-04",
       "is_csuite": false
     }
   ]
