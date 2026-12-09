@@ -1,9 +1,9 @@
 {
-  "scan_time": "2026-12-08T21:30:35.240872+00:00",
+  "scan_time": "2026-12-09T06:11:21.441703+00:00",
   "next_scan_info": "Weekdays at 10:30am, 1pm, 4pm ET",
   "trading_conditions": {
     "verdict": "Cautious",
-    "score": 0,
+    "score": -1,
     "headline": "Today's tape is confirming the trend: SPY +0.45% and closing strong. More of the inputs lean negative than positive, so the backdrop reads as choppy and unsettled. Volume is under its 50-day norm, though that is ordinary for early December. It points to a slow tape rather than a warning sign.",
     "signals": [
       {
@@ -30,8 +30,8 @@
       {
         "label": "Participation",
         "sub": "Volume vs 50-day norm",
-        "value": "-17%",
-        "read": "Light",
+        "value": "-20%",
+        "read": "Thin",
         "tone": "neutral"
       },
       {
@@ -49,23 +49,23 @@
         "tone": "neutral"
       }
     ],
-    "updated": "2026-12-08T21:30:37.616244+00:00",
+    "updated": "2026-12-09T06:11:23.417734+00:00",
     "session": {
       "change_pct": 0.45,
       "from_open_pct": 0.22,
       "range_pos": 0.774,
       "sectors_green": 4,
       "sectors_total": 11,
-      "live": true,
-      "detail": "+0.45% vs prior close \u00b7 at the highs (77% of range) \u00b7 4/11 sectors green"
+      "live": false,
+      "detail": "+0.45% vs prior close \u00b7 at the highs (77% of range) \u00b7 4/11 sectors green \u00b7 last completed session"
     },
     "participation": {
-      "ratio": 0.826,
+      "ratio": 0.795,
       "expected": 0.958,
-      "adjusted": 0.862,
+      "adjusted": 0.83,
       "direction": "fading",
-      "drift_pct": -36.4,
-      "detail": "42M vs 50M avg \u00b7 about normal for this week of the year"
+      "drift_pct": -28.9,
+      "detail": "40M vs 50M avg \u00b7 about normal for this week of the year"
     }
   }
 }
