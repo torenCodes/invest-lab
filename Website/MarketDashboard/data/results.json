@@ -1,13 +1,52 @@
 {
-  "scan_time": "2026-12-09T00:22:50.232698+00:00",
+  "scan_time": "2026-12-09T01:20:23.165827+00:00",
   "next_scan_info": "Weekdays 9:35am, 11:30am & 1:30pm ET",
   "total_scanned": 64,
   "universe_source": "Yahoo screener (custom): gainers + most active",
   "social_sources": {
     "apewisdom": 100,
-    "stocktwits_trending": 29
+    "stocktwits_trending": 28
   },
   "day_trades": [
+    {
+      "ticker": "CMCSA",
+      "name": "Comcast Corporation",
+      "sector": "Telecommunication",
+      "current_price": 27.31,
+      "change_pct": 8.5453,
+      "high": 27.43,
+      "low": 26.12,
+      "open": 26.19,
+      "prev_close": 25.16,
+      "score": 54,
+      "signals": [
+        "Top gainer (+8.5%)",
+        "High volume",
+        "Strong move (+8.5%)",
+        "StockTwits trending (#9)",
+        "Yahoo trending (#19)",
+        "Closing strong",
+        "Sector leader (Telecommunication)"
+      ],
+      "reddit_mentions": 1,
+      "market_cap": 96977983833.14308,
+      "is_gainer": true,
+      "is_active": true,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/CMCSA.png",
+      "weburl": "https://corporate.comcast.com/",
+      "yahoo_trending_rank": 19,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 1.07,
+          "estimate": 1.01,
+          "beat": true,
+          "surprise_pct": 5.7
+        }
+      },
+      "score_normalized": 76
+    },
     {
       "ticker": "BB",
       "name": "BlackBerry Ltd",
@@ -18,12 +57,12 @@
       "low": 10.405,
       "open": 10.46,
       "prev_close": 10.24,
-      "score": 49,
+      "score": 53,
       "signals": [
         "Top gainer (+8.6%)",
         "Strong move (+8.6%)",
         "StockTwits trending (#5)",
-        "Yahoo trending (#14)",
+        "Yahoo trending (#10)",
         "Closing strong",
         "Sector leader (Technology)"
       ],
@@ -33,7 +72,7 @@
       "is_active": false,
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/BB.TO.png",
       "weburl": "https://www.blackberry.com/us/en",
-      "yahoo_trending_rank": 14,
+      "yahoo_trending_rank": 10,
       "earnings_info": {
         "upcoming": null,
         "recent": {
@@ -42,6 +81,44 @@
           "estimate": 0.04,
           "beat": true,
           "surprise_pct": 61.7
+        }
+      },
+      "score_normalized": 75
+    },
+    {
+      "ticker": "SENS",
+      "name": "Senseonics Holdings Inc",
+      "sector": "Health Care",
+      "current_price": 12.08,
+      "change_pct": 27.1579,
+      "high": 12.17,
+      "low": 9.45,
+      "open": 9.54,
+      "prev_close": 9.5,
+      "score": 49,
+      "signals": [
+        "Top gainer (+27.2%)",
+        "Strong move (+27.2%)",
+        "StockTwits trending (#7)",
+        "Yahoo trending (#14)",
+        "Closing strong",
+        "Sector leader (Health Care)"
+      ],
+      "reddit_mentions": 0,
+      "market_cap": 661748513.7515789,
+      "is_gainer": true,
+      "is_active": false,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/SENS.png",
+      "weburl": "https://www.senseonics.com/",
+      "yahoo_trending_rank": 14,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": -0.5,
+          "estimate": -0.53,
+          "beat": true,
+          "surprise_pct": 5.1
         }
       },
       "score_normalized": 69
@@ -60,7 +137,7 @@
       "signals": [
         "Top gainer (+13.9%)",
         "Strong move (+13.9%)",
-        "Yahoo trending (#12)",
+        "Yahoo trending (#11)",
         "Unusual volume (Finviz)",
         "Closing strong",
         "Sector leader (Media)"
@@ -71,7 +148,7 @@
       "is_active": false,
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/MANU.png",
       "weburl": "https://www.manutd.com/",
-      "yahoo_trending_rank": 12,
+      "yahoo_trending_rank": 11,
       "earnings_info": {
         "upcoming": null,
         "recent": {
@@ -98,7 +175,7 @@
       "signals": [
         "Top gainer (+11.1%)",
         "Strong move (+11.1%)",
-        "StockTwits trending (#15)",
+        "StockTwits trending (#23)",
         "Unusual volume (Finviz)",
         "Closing strong"
       ],
@@ -120,43 +197,6 @@
         }
       },
       "score_normalized": 55
-    },
-    {
-      "ticker": "SPCX",
-      "name": "Space Exploration Technologies Corp",
-      "sector": "Telecommunication",
-      "current_price": 135.125,
-      "change_pct": 5.4017,
-      "high": 135.6498,
-      "low": 127.98,
-      "open": 128.465,
-      "prev_close": 128.2,
-      "score": 38,
-      "signals": [
-        "High volume",
-        "Strong move (+5.4%)",
-        "Reddit chatter (#17, 35 mentions)",
-        "Closing strong",
-        "Sector leader (Telecommunication)"
-      ],
-      "reddit_mentions": 4,
-      "market_cap": 1835141162647.5654,
-      "is_gainer": false,
-      "is_active": true,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/SPCX.png",
-      "weburl": "https://www.spacex.com",
-      "yahoo_trending_rank": null,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 0.45,
-          "estimate": 0.14,
-          "beat": true,
-          "surprise_pct": 230.6
-        }
-      },
-      "score_normalized": 54
     },
     {
       "ticker": "CRTO",
@@ -193,49 +233,13 @@
         }
       },
       "score_normalized": 48
-    },
-    {
-      "ticker": "OC",
-      "name": "Owens Corning",
-      "sector": "Building",
-      "current_price": 131.22,
-      "change_pct": 9.5234,
-      "high": 134.01,
-      "low": 116.699,
-      "open": 120.14,
-      "prev_close": 119.81,
-      "score": 34,
-      "signals": [
-        "Top gainer (+9.5%)",
-        "Strong move (+9.5%)",
-        "Unusual volume (Finviz)",
-        "Closing strong"
-      ],
-      "reddit_mentions": 0,
-      "market_cap": 10120724724.660547,
-      "is_gainer": true,
-      "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/OC.png",
-      "weburl": "https://www.owenscorning.com/",
-      "yahoo_trending_rank": null,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 2.44,
-          "estimate": 3.16,
-          "beat": false,
-          "surprise_pct": -22.7
-        }
-      },
-      "score_normalized": 48
     }
   ],
   "buzz_source": "news",
   "reddit_cards": [
     {
       "ticker": "RKLB",
-      "mentions": 8,
+      "mentions": 14,
       "name": "Rocket Lab Corp",
       "sector": "Aerospace & Defense",
       "current_price": 57.14,
@@ -247,15 +251,15 @@
       "market_cap": 36113677341.487976,
       "score": 0,
       "signals": [
-        "News buzz (8 mentions)"
+        "News buzz (14 mentions)"
       ],
-      "reddit_mentions": 8,
+      "reddit_mentions": 14,
       "is_gainer": false,
       "is_active": false,
       "yahoo_trending_rank": null,
       "social": {
-        "trend_pct": -65,
-        "reddit": 8,
+        "trend_pct": -56,
+        "reddit": 14,
         "st_bull": 100,
         "st_msgs": 30,
         "sources": [
@@ -276,76 +280,28 @@
       "score_normalized": 0
     },
     {
-      "ticker": "SPCX",
-      "name": "Space Exploration Technologies Corp",
-      "sector": "Telecommunication",
-      "current_price": 135.125,
-      "change_pct": 5.4017,
-      "high": 135.6498,
-      "low": 127.98,
-      "open": 128.465,
-      "prev_close": 128.2,
-      "score": 38,
-      "signals": [
-        "High volume",
-        "Strong move (+5.4%)",
-        "Reddit chatter (#17, 35 mentions)",
-        "Closing strong",
-        "Sector leader (Telecommunication)"
-      ],
-      "reddit_mentions": 4,
-      "market_cap": 1835141162647.5654,
-      "is_gainer": false,
-      "is_active": true,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/SPCX.png",
-      "weburl": "https://www.spacex.com",
-      "yahoo_trending_rank": null,
-      "mentions": 4,
-      "social": {
-        "trend_pct": -57,
-        "reddit": 35,
-        "st_bull": 55,
-        "st_msgs": 30,
-        "sources": [
-          "Reddit",
-          "StockTwits"
-        ]
-      },
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 0.45,
-          "estimate": 0.14,
-          "beat": true,
-          "surprise_pct": 230.6
-        }
-      },
-      "score_normalized": 54
-    },
-    {
-      "ticker": "OI",
-      "mentions": 3,
-      "name": "O-I Glass, Inc.",
-      "sector": "Packaging",
-      "current_price": 4.12,
-      "change_pct": -14.1667,
-      "high": 4.745,
-      "low": 4.1,
-      "open": 4.74,
-      "prev_close": 4.8,
-      "market_cap": 634244528.2666667,
+      "ticker": "QBTS",
+      "mentions": 5,
+      "name": "D-Wave Quantum Inc.",
+      "sector": "Technology",
+      "current_price": 9.72,
+      "change_pct": -1.4199,
+      "high": 9.95,
+      "low": 9.33,
+      "open": 9.69,
+      "prev_close": 9.86,
+      "market_cap": 3694212210.1582155,
       "score": 0,
       "signals": [
-        "News buzz (3 mentions)"
+        "News buzz (5 mentions)"
       ],
-      "reddit_mentions": 3,
+      "reddit_mentions": 5,
       "is_gainer": false,
       "is_active": false,
       "yahoo_trending_rank": null,
       "social": {
-        "reddit": 3,
-        "st_bull": 78,
+        "reddit": 5,
+        "st_bull": 93,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -356,10 +312,51 @@
         "upcoming": null,
         "recent": {
           "period": "2026-09-30",
-          "actual": -0.09,
-          "estimate": 0.19,
-          "beat": false,
-          "surprise_pct": -147.8
+          "actual": -0.1,
+          "estimate": -0.1,
+          "beat": true,
+          "surprise_pct": 3.2
+        }
+      },
+      "score_normalized": 0
+    },
+    {
+      "ticker": "AZTA",
+      "mentions": 5,
+      "name": "Azenta, Inc.",
+      "sector": "Life Sciences Tools & Services",
+      "current_price": 50.04,
+      "change_pct": 2.6462,
+      "high": 50.46,
+      "low": 48.26,
+      "open": 49.29,
+      "prev_close": 48.75,
+      "market_cap": 2098753695.6996922,
+      "score": 0,
+      "signals": [
+        "News buzz (5 mentions)"
+      ],
+      "reddit_mentions": 5,
+      "is_gainer": false,
+      "is_active": false,
+      "yahoo_trending_rank": null,
+      "social": {
+        "reddit": 5,
+        "st_bull": 100,
+        "st_msgs": 30,
+        "sources": [
+          "Reddit",
+          "StockTwits"
+        ]
+      },
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 0.28,
+          "estimate": 0.11,
+          "beat": true,
+          "surprise_pct": 153.6
         }
       },
       "score_normalized": 0
@@ -376,11 +373,11 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 881,
+      "mentions": 905,
       "social": {
-        "trend_pct": -27,
-        "reddit": 881,
-        "st_bull": 50,
+        "trend_pct": -26,
+        "reddit": 905,
+        "st_bull": 64,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -411,10 +408,10 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 87,
+      "mentions": 90,
       "social": {
-        "trend_pct": 358,
-        "reddit": 87,
+        "trend_pct": 374,
+        "reddit": 90,
         "sources": [
           "Reddit"
         ]
@@ -445,7 +442,7 @@
       "is_active": false,
       "mentions": 79,
       "social": {
-        "trend_pct": -16,
+        "trend_pct": -13,
         "reddit": 79,
         "sources": [
           "Reddit"
@@ -469,9 +466,9 @@
       "ticker": "LULU",
       "name": "lululemon athletica inc.",
       "sector": "Textiles, Apparel & Luxury Goods",
-      "mentions": 87,
+      "mentions": 90,
       "prev": 19,
-      "trend_pct": 358,
+      "trend_pct": 374,
       "current_price": 96.12,
       "change_pct": -0.7947,
       "market_cap": 11133201086.2058
@@ -482,47 +479,47 @@
       {
         "ticker": "XLC",
         "sector": "Comm. Services",
-        "ret_1d": 1.69,
-        "ret_5d": 0.79,
-        "ret_1m": 6.66,
-        "ret_3m": 1.18,
-        "rel_1d": 1.24,
-        "rel_5d": 2.78,
-        "rel_1m": 8.15,
-        "rel_3m": 5.93,
+        "ret_1d": 1.74,
+        "ret_5d": 0.59,
+        "ret_1m": 5.34,
+        "ret_3m": -1.12,
+        "rel_1d": 2.69,
+        "rel_5d": 2.2,
+        "rel_1m": 6.96,
+        "rel_3m": 4.5,
         "rvol": 1.21,
         "rrg": {
-          "x": 102.3,
-          "y": 100.4,
+          "x": 102.06,
+          "y": 100.39,
           "quadrant": "Leading",
           "tail": [
             {
-              "x": 97.0,
-              "y": 98.43
+              "x": 97.23,
+              "y": 98.15
             },
             {
-              "x": 97.66,
-              "y": 100.7
+              "x": 97.21,
+              "y": 100.16
             },
             {
-              "x": 99.86,
-              "y": 101.69
+              "x": 99.82,
+              "y": 102.07
             },
             {
-              "x": 100.28,
+              "x": 100.22,
               "y": 100.29
             },
             {
-              "x": 100.16,
-              "y": 99.93
+              "x": 100.46,
+              "y": 100.16
             },
             {
-              "x": 101.68,
-              "y": 101.17
+              "x": 101.48,
+              "y": 100.82
             },
             {
-              "x": 102.3,
-              "y": 100.4
+              "x": 102.06,
+              "y": 100.39
             }
           ]
         },
@@ -551,47 +548,47 @@
       {
         "ticker": "XLI",
         "sector": "Industrials",
-        "ret_1d": -0.08,
-        "ret_5d": -1.91,
-        "ret_1m": 2.52,
-        "ret_3m": -2.66,
-        "rel_1d": -0.53,
-        "rel_5d": 0.08,
-        "rel_1m": 4.01,
-        "rel_3m": 2.09,
+        "ret_1d": -2.19,
+        "ret_5d": -0.02,
+        "ret_1m": 2.73,
+        "ret_3m": -4.05,
+        "rel_1d": -1.24,
+        "rel_5d": 1.59,
+        "rel_1m": 4.35,
+        "rel_3m": 1.57,
         "rvol": 1.02,
         "rrg": {
-          "x": 101.56,
-          "y": 97.63,
+          "x": 101.9,
+          "y": 99.14,
           "quadrant": "Weakening",
           "tail": [
             {
-              "x": 99.15,
-              "y": 100.53
+              "x": 98.91,
+              "y": 99.71
             },
             {
-              "x": 100.7,
-              "y": 102.62
+              "x": 99.83,
+              "y": 101.6
             },
             {
-              "x": 100.93,
-              "y": 99.95
+              "x": 99.98,
+              "y": 99.82
             },
             {
-              "x": 100.96,
-              "y": 99.26
+              "x": 100.86,
+              "y": 101.23
             },
             {
-              "x": 101.3,
-              "y": 99.98
+              "x": 101.91,
+              "y": 101.62
             },
             {
-              "x": 102.34,
-              "y": 101.51
+              "x": 101.89,
+              "y": 99.11
             },
             {
-              "x": 101.56,
-              "y": 97.63
+              "x": 101.9,
+              "y": 99.14
             }
           ]
         },
@@ -609,102 +606,52 @@
             "price": 16.5
           }
         ],
-        "rotation": -7
-      },
-      {
-        "ticker": "XLP",
-        "sector": "Cons. Staples",
-        "ret_1d": -0.51,
-        "ret_5d": 1.61,
-        "ret_1m": 2.11,
-        "ret_3m": 11.48,
-        "rel_1d": -0.96,
-        "rel_5d": 3.6,
-        "rel_1m": 3.6,
-        "rel_3m": 16.23,
-        "rvol": 0.6,
-        "rrg": {
-          "x": 101.19,
-          "y": 100.05,
-          "quadrant": "Leading",
-          "tail": [
-            {
-              "x": 101.64,
-              "y": 99.59
-            },
-            {
-              "x": 102.79,
-              "y": 100.82
-            },
-            {
-              "x": 101.9,
-              "y": 98.99
-            },
-            {
-              "x": 102.14,
-              "y": 99.98
-            },
-            {
-              "x": 101.53,
-              "y": 99.16
-            },
-            {
-              "x": 100.85,
-              "y": 99.12
-            },
-            {
-              "x": 101.19,
-              "y": 100.05
-            }
-          ]
-        },
-        "top_stocks": [],
-        "rotation": 1
+        "rotation": -4
       },
       {
         "ticker": "XLE",
         "sector": "Energy",
-        "ret_1d": 0.27,
-        "ret_5d": -0.68,
-        "ret_1m": 1.69,
-        "ret_3m": -3.49,
-        "rel_1d": -0.18,
-        "rel_5d": 1.31,
-        "rel_1m": 3.18,
-        "rel_3m": 1.26,
+        "ret_1d": -0.67,
+        "ret_5d": 0.43,
+        "ret_1m": 1.4,
+        "ret_3m": -2.95,
+        "rel_1d": 0.28,
+        "rel_5d": 2.04,
+        "rel_1m": 3.02,
+        "rel_3m": 2.67,
         "rvol": 0.8,
         "rrg": {
-          "x": 100.3,
-          "y": 100.21,
+          "x": 100.38,
+          "y": 100.43,
           "quadrant": "Leading",
           "tail": [
             {
-              "x": 102.43,
-              "y": 100.21
+              "x": 102.71,
+              "y": 100.09
             },
             {
-              "x": 101.42,
-              "y": 98.7
+              "x": 102.47,
+              "y": 99.67
             },
             {
-              "x": 99.19,
-              "y": 97.81
+              "x": 99.66,
+              "y": 97.05
             },
             {
-              "x": 100.33,
-              "y": 101.32
+              "x": 100.36,
+              "y": 100.91
             },
             {
-              "x": 99.34,
-              "y": 99.18
+              "x": 100.81,
+              "y": 100.57
             },
             {
-              "x": 100.07,
-              "y": 100.84
+              "x": 99.96,
+              "y": 99.32
             },
             {
-              "x": 100.3,
-              "y": 100.21
+              "x": 100.38,
+              "y": 100.43
             }
           ]
         },
@@ -725,43 +672,43 @@
         "ret_5d": -0.39,
         "ret_1m": 1.37,
         "ret_3m": 2.57,
-        "rel_1d": -1.45,
-        "rel_5d": 1.6,
-        "rel_1m": 2.86,
-        "rel_3m": 7.32,
+        "rel_1d": -0.05,
+        "rel_5d": 1.22,
+        "rel_1m": 2.99,
+        "rel_3m": 8.19,
         "rvol": 0.82,
         "rrg": {
-          "x": 101.15,
-          "y": 99.52,
+          "x": 101.47,
+          "y": 99.96,
           "quadrant": "Weakening",
           "tail": [
             {
-              "x": 100.69,
-              "y": 101.48
+              "x": 100.89,
+              "y": 100.5
             },
             {
-              "x": 102.11,
-              "y": 102.21
+              "x": 101.88,
+              "y": 101.5
             },
             {
-              "x": 101.76,
-              "y": 98.78
+              "x": 102.09,
+              "y": 99.76
             },
             {
-              "x": 102.02,
-              "y": 99.92
+              "x": 101.59,
+              "y": 98.64
             },
             {
-              "x": 101.63,
-              "y": 98.83
+              "x": 102.39,
+              "y": 100.85
             },
             {
-              "x": 101.1,
-              "y": 98.66
+              "x": 101.16,
+              "y": 97.5
             },
             {
-              "x": 101.15,
-              "y": 99.52
+              "x": 101.47,
+              "y": 99.96
             }
           ]
         },
@@ -779,52 +726,102 @@
             "price": 15.04
           }
         ],
-        "rotation": 0
+        "rotation": -4
+      },
+      {
+        "ticker": "XLP",
+        "sector": "Cons. Staples",
+        "ret_1d": -0.18,
+        "ret_5d": 1.36,
+        "ret_1m": 1.32,
+        "ret_3m": 10.76,
+        "rel_1d": 0.77,
+        "rel_5d": 2.97,
+        "rel_1m": 2.94,
+        "rel_3m": 16.38,
+        "rvol": 0.6,
+        "rrg": {
+          "x": 101.39,
+          "y": 99.97,
+          "quadrant": "Weakening",
+          "tail": [
+            {
+              "x": 102.11,
+              "y": 99.54
+            },
+            {
+              "x": 102.39,
+              "y": 100.05
+            },
+            {
+              "x": 102.38,
+              "y": 99.76
+            },
+            {
+              "x": 101.82,
+              "y": 99.28
+            },
+            {
+              "x": 102.45,
+              "y": 100.28
+            },
+            {
+              "x": 101.14,
+              "y": 98.59
+            },
+            {
+              "x": 101.39,
+              "y": 99.97
+            }
+          ]
+        },
+        "top_stocks": [],
+        "rotation": 4
       },
       {
         "ticker": "XLV",
         "sector": "Health Care",
-        "ret_1d": -0.13,
-        "ret_5d": 2.38,
-        "ret_1m": 0.16,
-        "ret_3m": 11.54,
-        "rel_1d": -0.58,
-        "rel_5d": 4.37,
-        "rel_1m": 1.65,
-        "rel_3m": 16.29,
+        "ret_1d": -0.02,
+        "ret_5d": 1.11,
+        "ret_1m": 0.23,
+        "ret_3m": 11.32,
+        "rel_1d": 0.93,
+        "rel_5d": 2.72,
+        "rel_1m": 1.85,
+        "rel_3m": 16.94,
         "rvol": 0.94,
         "rrg": {
-          "x": 101.18,
-          "y": 100.46,
+          "x": 101.33,
+          "y": 100.21,
           "quadrant": "Leading",
           "tail": [
             {
-              "x": 101.98,
-              "y": 100.0
+              "x": 102.4,
+              "y": 99.82
             },
             {
-              "x": 102.79,
-              "y": 100.64
+              "x": 102.97,
+              "y": 100.41
             },
             {
-              "x": 102.21,
-              "y": 99.38
+              "x": 102.49,
+              "y": 99.49
             },
             {
-              "x": 101.92,
-              "y": 99.67
+              "x": 101.75,
+              "y": 99.27
             },
             {
-              "x": 101.15,
-              "y": 99.12
+              "x": 101.83,
+              "y": 99.92
             },
             {
-              "x": 100.61,
-              "y": 99.41
+              "x": 101.03,
+              "y": 99.15
             },
             {
-              "x": 101.18,
-              "y": 100.46
+              "x": 101.33,
+              "y": 100.21
             }
           ]
         },
@@ -848,52 +845,52 @@
             "price": 17.29
           }
         ],
-        "rotation": 5
+        "rotation": 3
       },
       {
         "ticker": "XLRE",
         "sector": "Real Estate",
-        "ret_1d": -0.27,
-        "ret_5d": 1.17,
-        "ret_1m": 0.16,
-        "ret_3m": 2.37,
-        "rel_1d": -0.72,
-        "rel_5d": 3.16,
-        "rel_1m": 1.65,
-        "rel_3m": 7.12,
+        "ret_1d": -0.38,
+        "ret_5d": 1.14,
+        "ret_1m": -0.25,
+        "ret_3m": 1.51,
+        "rel_1d": 0.57,
+        "rel_5d": 2.75,
+        "rel_1m": 1.37,
+        "rel_3m": 7.13,
         "rvol": 0.98,
         "rrg": {
-          "x": 101.27,
-          "y": 100.12,
+          "x": 101.47,
+          "y": 100.05,
           "quadrant": "Leading",
           "tail": [
             {
-              "x": 100.15,
-              "y": 101.34
+              "x": 100.18,
+              "y": 100.71
+            },
+            {
+              "x": 100.96,
+              "y": 101.18
+            },
+            {
+              "x": 102.33,
+              "y": 101.43
             },
             {
               "x": 101.5,
-              "y": 102.05
+              "y": 98.48
             },
             {
-              "x": 101.97,
-              "y": 100.25
+              "x": 102.22,
+              "y": 100.52
             },
             {
-              "x": 101.87,
-              "y": 99.46
+              "x": 101.13,
+              "y": 98.23
             },
             {
-              "x": 101.3,
-              "y": 98.84
-            },
-            {
-              "x": 100.86,
-              "y": 99.06
-            },
-            {
-              "x": 101.27,
-              "y": 100.12
+              "x": 101.47,
+              "y": 100.05
             }
           ]
         },
@@ -905,52 +902,52 @@
             "price": 5.45
           }
         ],
-        "rotation": 4
+        "rotation": 5
       },
       {
         "ticker": "XLY",
         "sector": "Cons. Discretionary",
-        "ret_1d": -0.12,
-        "ret_5d": -3.48,
-        "ret_1m": -0.33,
-        "ret_3m": 4.44,
-        "rel_1d": -0.57,
-        "rel_5d": -1.49,
-        "rel_1m": 1.16,
-        "rel_3m": 9.19,
+        "ret_1d": -2.18,
+        "ret_5d": -2.46,
+        "ret_1m": -0.26,
+        "ret_3m": 3.16,
+        "rel_1d": -1.23,
+        "rel_5d": -0.85,
+        "rel_1m": 1.36,
+        "rel_3m": 8.78,
         "rvol": 1.09,
         "rrg": {
-          "x": 100.92,
-          "y": 98.88,
+          "x": 101.07,
+          "y": 98.98,
           "quadrant": "Weakening",
           "tail": [
             {
-              "x": 100.43,
-              "y": 100.0
+              "x": 100.28,
+              "y": 100.5
             },
             {
-              "x": 102.58,
-              "y": 102.57
+              "x": 101.44,
+              "y": 101.38
             },
             {
-              "x": 102.55,
-              "y": 99.57
+              "x": 102.56,
+              "y": 100.98
             },
             {
-              "x": 101.75,
-              "y": 98.59
+              "x": 101.73,
+              "y": 98.57
             },
             {
-              "x": 101.59,
-              "y": 99.31
+              "x": 101.83,
+              "y": 99.64
             },
             {
-              "x": 101.48,
-              "y": 99.37
+              "x": 101.54,
+              "y": 99.14
             },
             {
-              "x": 100.92,
-              "y": 98.88
+              "x": 101.07,
+              "y": 98.98
             }
           ]
         },
@@ -977,49 +974,99 @@
         "rotation": -2
       },
       {
-        "ticker": "XLF",
-        "sector": "Financials",
-        "ret_1d": 0.21,
-        "ret_5d": -0.83,
-        "ret_1m": -1.38,
-        "ret_3m": -0.86,
-        "rel_1d": -0.24,
-        "rel_5d": 1.16,
-        "rel_1m": 0.11,
-        "rel_3m": 3.89,
-        "rvol": 0.73,
+        "ticker": "XLB",
+        "sector": "Materials",
+        "ret_1d": -1.65,
+        "ret_5d": -0.23,
+        "ret_1m": -1.17,
+        "ret_3m": 0.03,
+        "rel_1d": -0.7,
+        "rel_5d": 1.38,
+        "rel_1m": 0.45,
+        "rel_3m": 5.65,
+        "rvol": 1.07,
         "rrg": {
-          "x": 100.95,
-          "y": 99.58,
+          "x": 101.36,
+          "y": 99.67,
           "quadrant": "Weakening",
           "tail": [
             {
-              "x": 100.1,
-              "y": 100.76
+              "x": 100.56,
+              "y": 100.4
             },
             {
               "x": 101.65,
-              "y": 101.56
+              "y": 100.98
             },
             {
-              "x": 101.63,
-              "y": 99.88
+              "x": 101.86,
+              "y": 100.12
             },
             {
-              "x": 101.94,
-              "y": 100.16
+              "x": 101.1,
+              "y": 99.0
             },
             {
-              "x": 101.13,
-              "y": 99.04
+              "x": 101.28,
+              "y": 99.97
             },
             {
-              "x": 100.86,
-              "y": 99.3
-            },
-            {
-              "x": 100.95,
+              "x": 101.26,
               "y": 99.58
+            },
+            {
+              "x": 101.36,
+              "y": 99.67
+            }
+          ]
+        },
+        "top_stocks": [],
+        "rotation": 2
+      },
+      {
+        "ticker": "XLF",
+        "sector": "Financials",
+        "ret_1d": -0.35,
+        "ret_5d": -1.09,
+        "ret_1m": -2.17,
+        "ret_3m": -1.49,
+        "rel_1d": 0.6,
+        "rel_5d": 0.52,
+        "rel_1m": -0.55,
+        "rel_3m": 4.13,
+        "rvol": 0.73,
+        "rrg": {
+          "x": 101.04,
+          "y": 99.36,
+          "quadrant": "Weakening",
+          "tail": [
+            {
+              "x": 100.25,
+              "y": 100.53
+            },
+            {
+              "x": 100.88,
+              "y": 100.67
+            },
+            {
+              "x": 101.96,
+              "y": 100.91
+            },
+            {
+              "x": 101.71,
+              "y": 99.64
+            },
+            {
+              "x": 101.84,
+              "y": 99.94
+            },
+            {
+              "x": 101.1,
+              "y": 98.92
+            },
+            {
+              "x": 101.04,
+              "y": 99.36
             }
           ]
         },
@@ -1043,102 +1090,52 @@
             "price": 13.08
           }
         ],
-        "rotation": 2
-      },
-      {
-        "ticker": "XLB",
-        "sector": "Materials",
-        "ret_1d": -1.14,
-        "ret_5d": -1.1,
-        "ret_1m": -1.58,
-        "ret_3m": -0.05,
-        "rel_1d": -1.59,
-        "rel_5d": 0.89,
-        "rel_1m": -0.09,
-        "rel_3m": 4.7,
-        "rvol": 1.07,
-        "rrg": {
-          "x": 100.92,
-          "y": 99.53,
-          "quadrant": "Weakening",
-          "tail": [
-            {
-              "x": 100.38,
-              "y": 100.3
-            },
-            {
-              "x": 102.33,
-              "y": 101.86
-            },
-            {
-              "x": 101.68,
-              "y": 99.18
-            },
-            {
-              "x": 101.21,
-              "y": 99.31
-            },
-            {
-              "x": 100.86,
-              "y": 99.26
-            },
-            {
-              "x": 100.94,
-              "y": 99.67
-            },
-            {
-              "x": 100.92,
-              "y": 99.53
-            }
-          ]
-        },
-        "top_stocks": [],
-        "rotation": 2
+        "rotation": 1
       },
       {
         "ticker": "XLK",
         "sector": "Technology",
-        "ret_1d": 1.48,
-        "ret_5d": -3.62,
-        "ret_1m": -3.15,
-        "ret_3m": -14.98,
-        "rel_1d": 1.03,
-        "rel_5d": -1.63,
-        "rel_1m": -1.66,
-        "rel_3m": -10.23,
+        "ret_1d": -2.23,
+        "ret_5d": -2.85,
+        "ret_1m": -3.17,
+        "ret_3m": -16.21,
+        "rel_1d": -1.28,
+        "rel_5d": -1.24,
+        "rel_1m": -1.55,
+        "rel_3m": -10.59,
         "rvol": 0.79,
         "rrg": {
-          "x": 98.88,
-          "y": 100.33,
+          "x": 98.68,
+          "y": 100.41,
           "quadrant": "Improving",
           "tail": [
             {
-              "x": 99.47,
-              "y": 100.22
-            },
-            {
-              "x": 97.81,
-              "y": 98.47
-            },
-            {
-              "x": 97.94,
-              "y": 100.27
-            },
-            {
-              "x": 98.01,
+              "x": 99.12,
               "y": 100.21
             },
             {
+              "x": 98.57,
+              "y": 99.49
+            },
+            {
+              "x": 97.48,
+              "y": 99.21
+            },
+            {
+              "x": 98.18,
+              "y": 100.75
+            },
+            {
+              "x": 97.89,
+              "y": 99.99
+            },
+            {
               "x": 98.65,
-              "y": 100.82
+              "y": 100.92
             },
             {
-              "x": 98.92,
-              "y": 100.53
-            },
-            {
-              "x": 98.88,
-              "y": 100.33
+              "x": 98.68,
+              "y": 100.41
             }
           ]
         },
@@ -1167,42 +1164,172 @@
     ],
     "posture": {
       "label": "Neutral",
-      "spread": -0.49,
+      "spread": -0.45,
       "leaders": [
         "Comm. Services",
         "Industrials"
       ],
       "laggards": [
-        "Materials",
+        "Financials",
         "Technology"
       ]
     },
     "benchmark": {
       "ticker": "SPY",
-      "ret_1d": 0.45,
-      "ret_5d": -1.99,
-      "ret_1m": -1.49,
-      "ret_3m": -4.75
+      "ret_1d": -0.95,
+      "ret_5d": -1.61,
+      "ret_1m": -1.62,
+      "ret_3m": -5.62
     }
   },
   "reddit_feed": [
     {
-      "id": "8fd7da3017c57787d7f30aa3e504ad0c0875a756cf6edf6342c0e8d0497fdda7",
-      "title": "The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years.",
+      "id": "bbaf3216255481f31f80622314fc165d78d2cf9569483a9f58bb03dd1a2255dd",
+      "title": "QBTS DEADLINE: ROSEN, LEADING INVESTOR COUNSEL, Encourages D-Wave Quantum Inc. Investors to Secure Counsel Before Import",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "QBTS",
+        "AZTA",
+        "KGC",
+        "RKLB"
+      ],
+      "hours_ago": 0.4,
+      "url": "https://www.globenewswire.com/news-release/2026/12/09/3417916/673/en/qbts-deadline-rosen-leading-investor-counsel-encourages-d-wave-quantum-inc-investors-to-secure-counsel-before-important-december-15-deadline-in-securities-class-action-qbts.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "QBTS",
+        "AZTA",
+        "RKLB"
+      ]
+    },
+    {
+      "id": "92189e43e252c42af0991406f5cdafbb8b9675d888cb02bff4e54050039bfa35",
+      "title": "Intermestic Partners Publishes 2027 Border and Trade Agenda Setting Out Five Priorities for Congress",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "RKLB"
+      ],
+      "hours_ago": 0.9,
+      "url": "https://www.globenewswire.com/news-release/2026/12/09/3417914/0/en/intermestic-partners-publishes-2027-border-and-trade-agenda-setting-out-five-priorities-for-congress.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "RKLB"
+      ]
+    },
+    {
+      "id": "97bbd302260b1ec353810803ff60224fd654622ced0065e4740357beb1189e1b",
+      "title": "Azenta, Inc. Investor News: If You Have Suffered Losses in Azenta, Inc., You Are Encouraged to Contact The Rosen Law Fir",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "AZTA",
+        "QBTS",
+        "KGC",
+        "RKLB"
+      ],
+      "hours_ago": 0.9,
+      "url": "https://www.globenewswire.com/news-release/2026/12/09/3417913/673/en/azenta-inc-investor-news-if-you-have-suffered-losses-in-azenta-inc-you-are-encouraged-to-contact-the-rosen-law-firm-about-your-rights.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "AZTA",
+        "QBTS",
+        "RKLB"
+      ]
+    },
+    {
+      "id": "1a0cb62a6b331fd3bfada9e046623510365d1f0f65e34daa0457d7b4ce49bafa",
+      "title": "ROSEN, A LEADING INVESTOR RIGHTS LAW FIRM, Encourages Kinross Gold Corporation Investors to Secure Counsel Before Import",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "KGC",
+        "QBTS",
+        "AZTA",
+        "RKLB"
+      ],
+      "hours_ago": 0.9,
+      "url": "https://www.globenewswire.com/news-release/2026/12/09/3417912/673/en/rosen-a-leading-investor-rights-law-firm-encourages-kinross-gold-corporation-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-kgc.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "QBTS",
+        "AZTA",
+        "RKLB"
+      ]
+    },
+    {
+      "id": "325ec579f1b3c63e55129faeb2630915732eae75b879cb7fa547cc954f7114bd",
+      "title": "ROSEN, LEADING INVESTOR COUNSEL, Encourages NuScale Power Corporation Investors to Secure Counsel Before Important Deadl",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "SMR",
+        "QBTS",
+        "AZTA",
+        "RKLB"
+      ],
+      "hours_ago": 1.1,
+      "url": "https://www.globenewswire.com/news-release/2026/12/09/3417910/673/en/rosen-leading-investor-counsel-encourages-nuscale-power-corporation-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-smr.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "QBTS",
+        "AZTA",
+        "RKLB"
+      ]
+    },
+    {
+      "id": "b3bda77766348c65e73ed8165a5ee8a9cd919a3bf439be3864d59b00dd237a2f",
+      "title": "ROSEN, SKILLED INVESTOR COUNSEL, Encourages EyePoint, Inc. Investors to Secure Counsel Before Important Deadline in Secu",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "EYPT",
+        "QBTS",
+        "AZTA",
+        "RKLB"
+      ],
+      "hours_ago": 1.1,
+      "url": "https://www.globenewswire.com/news-release/2026/12/09/3417909/673/en/rosen-skilled-investor-counsel-encourages-eyepoint-inc-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-lawsuit-eypt.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "QBTS",
+        "AZTA",
+        "RKLB"
+      ]
+    },
+    {
+      "id": "36a203b4a6f03ddc5f2d4d5de0863345f4cc49130e64b1a3f4dc9d96d8601df1",
+      "title": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take",
       "subreddit": "The Motley Fool",
       "ups": 0,
       "tickers": [
-        "ANT",
-        "SPCX",
-        "SKHY",
-        "IBIT",
-        "BLK"
+        "NVDA",
+        "AMD"
       ],
-      "hours_ago": 0.6,
-      "url": "https://www.fool.com/investing/2026/12/08/the-anthropic-ipo-raised-usd81-billion-that-s-more-money-than-spot-bitcoin-etfs-have-accumulated-in-nearly-3-years/?source=iedfolrf0000001",
+      "hours_ago": 1.2,
+      "url": "https://www.fool.com/investing/2026/12/08/is-nvidia-a-buy-at-usd130-with-jensen-huang-back-here-s-my-honest-take/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
-        "SPCX"
+        "NVDA"
+      ]
+    },
+    {
+      "id": "8647da4db82f22d6bb8874d01fcf7579fe10f5cf21c5378d41fbcececd992823",
+      "title": "Amazon Tried to Stop SpaceX's 1 Million AI Satellites. The FCC Said Yes Anyway.",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "SPCX",
+        "AMZN",
+        "VSAT",
+        "NVDA"
+      ],
+      "hours_ago": 1.3,
+      "url": "https://www.fool.com/investing/2026/12/08/amazon-tried-to-stop-spacexs-1-million-ai-satellites-the-fcc-said-yes-anyway/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "NVDA"
       ]
     },
     {
@@ -1216,11 +1343,10 @@
         "MNTN",
         "RKLB"
       ],
-      "hours_ago": 0.6,
+      "hours_ago": 1.5,
       "url": "https://www.globenewswire.com/news-release/2026/12/08/3417906/673/en/rosen-a-ranked-and-leading-law-firm-encourages-o-i-glass-inc-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-oi.html",
       "is_news": true,
       "confirmed_tickers": [
-        "OI",
         "RKLB"
       ]
     },
@@ -1235,11 +1361,10 @@
         "MNTN",
         "RKLB"
       ],
-      "hours_ago": 0.7,
+      "hours_ago": 1.6,
       "url": "https://www.globenewswire.com/news-release/2026/12/08/3417903/673/en/rosen-a-ranked-and-leading-law-firm-encourages-montauk-renewables-inc-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-mntk.html",
       "is_news": true,
       "confirmed_tickers": [
-        "OI",
         "RKLB"
       ]
     },
@@ -1251,28 +1376,11 @@
       "tickers": [
         "NVDA"
       ],
-      "hours_ago": 0.7,
+      "hours_ago": 1.7,
       "url": "https://www.globenewswire.com/news-release/2026/12/08/3417901/1087/en/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-nvidia-corporation-of-class-action-lawsuit-and-upcoming-deadlines-nvda.html",
       "is_news": true,
       "confirmed_tickers": [
         "NVDA"
-      ]
-    },
-    {
-      "id": "47a897529385c0d509193b055f902e8fb2d35547fe11d2deae5cabdb5103a3e4",
-      "title": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in O-I Glass, Inc. of Class Action ",
-      "subreddit": "GlobeNewswire Inc.",
-      "ups": 0,
-      "tickers": [
-        "OI",
-        "RRGB",
-        "AUR"
-      ],
-      "hours_ago": 0.9,
-      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417897/1087/en/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-o-i-glass-inc-of-class-action-lawsuit-and-upcoming-deadlines-oi.html",
-      "is_news": true,
-      "confirmed_tickers": [
-        "OI"
       ]
     },
     {
@@ -1284,7 +1392,7 @@
         "MDLN",
         "RKLB"
       ],
-      "hours_ago": 1.4,
+      "hours_ago": 2.3,
       "url": "https://www.globenewswire.com/news-release/2026/12/08/3417889/937/en/mdln-investors-contact-kirby-mcinerney-llp-about-the-securities-fraud-lawsuit-filed-on-behalf-of-medline-inc-shareholders.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1302,7 +1410,7 @@
         "MDGL",
         "RKLB"
       ],
-      "hours_ago": 1.4,
+      "hours_ago": 2.4,
       "url": "https://www.globenewswire.com/news-release/2026/12/08/3417883/1087/en/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-lightwave-logic-inc-lwlg.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1320,7 +1428,7 @@
         "LWLG",
         "RKLB"
       ],
-      "hours_ago": 1.4,
+      "hours_ago": 2.4,
       "url": "https://www.globenewswire.com/news-release/2026/12/08/3417882/1087/en/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-madrigal-pharmaceuticals-inc-mdgl.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1339,79 +1447,11 @@
         "LWLG",
         "RKLB"
       ],
-      "hours_ago": 1.4,
+      "hours_ago": 2.4,
       "url": "https://www.globenewswire.com/news-release/2026/12/08/3417881/1087/en/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-everest-group-ltd-of-class-action-lawsuit-and-upcoming-deadlines-eg.html",
       "is_news": true,
       "confirmed_tickers": [
         "RKLB"
-      ]
-    },
-    {
-      "id": "61eed2ce66e930a04b58daea577a69416fbdd04ab328a0fbfc489d010ba532ca",
-      "title": "An American Classic With a Greater Purpose: 1973 Scout Headlines New Charity Fundraiser",
-      "subreddit": "GlobeNewswire Inc.",
-      "ups": 0,
-      "tickers": [
-        "RKLB"
-      ],
-      "hours_ago": 1.4,
-      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417880/0/en/an-american-classic-with-a-greater-purpose-1973-scout-headlines-new-charity-fundraiser.html",
-      "is_news": true,
-      "confirmed_tickers": [
-        "RKLB"
-      ]
-    },
-    {
-      "id": "ca850d5e5240a6ae3eb2fb07731127e4753b8fbc8d8d5069c58b931e013e17be",
-      "title": "Why Super Micro Computer Stock Slumped Today",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "SMCI",
-        "SMCIP",
-        "NVDA"
-      ],
-      "hours_ago": 1.8,
-      "url": "https://www.fool.com/investing/2026/12/08/why-super-micro-computer-stock-slumped-today/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "995adeaa84d0f6ee00bf6269ea66db1e15a9b62a7241f99e33976f7f6e3c07df",
-      "title": "Why Shares in SpaceX Popped Higher Today (Hint: It's Tesla Related)",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "SPCX",
-        "TSLA"
-      ],
-      "hours_ago": 1.9,
-      "url": "https://www.fool.com/investing/2026/12/08/why-shares-in-spacex-popped-higher-today-hint-it-s-tesla-related/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "SPCX"
-      ]
-    },
-    {
-      "id": "701abe2c1d98f928c884e1d9cbc306d09fcb981b94f206bed9d8ae184c691a84",
-      "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Go Parabolic After Dec. 17",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "MU",
-        "NVDA",
-        "MSFT",
-        "AMZN",
-        "GOOG"
-      ],
-      "hours_ago": 1.9,
-      "url": "https://www.fool.com/investing/2026/12/08/prediction-this-artificial-intelligence-ai-memory-stock-will-go-parabolic-after-dec-17/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "MU",
-        "NVDA"
       ]
     }
   ]
