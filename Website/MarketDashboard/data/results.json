@@ -1,51 +1,13 @@
 {
-  "scan_time": "2026-12-09T02:47:57.705019+00:00",
+  "scan_time": "2026-12-09T04:05:05.610675+00:00",
   "next_scan_info": "Weekdays 9:35am, 11:30am & 1:30pm ET",
   "total_scanned": 64,
   "universe_source": "Yahoo screener (custom): gainers + most active",
   "social_sources": {
     "apewisdom": 100,
-    "stocktwits_trending": 26
+    "stocktwits_trending": 29
   },
   "day_trades": [
-    {
-      "ticker": "CMCSA",
-      "name": "Comcast Corporation",
-      "sector": "Telecommunication",
-      "current_price": 27.31,
-      "change_pct": 8.5453,
-      "high": 27.43,
-      "low": 26.12,
-      "open": 26.19,
-      "prev_close": 25.16,
-      "score": 44,
-      "signals": [
-        "Top gainer (+8.5%)",
-        "High volume",
-        "Strong move (+8.5%)",
-        "Yahoo trending (#16)",
-        "Closing strong",
-        "Sector leader (Telecommunication)"
-      ],
-      "reddit_mentions": 0,
-      "market_cap": 96977983833.14308,
-      "is_gainer": true,
-      "is_active": true,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/CMCSA.png",
-      "weburl": "https://corporate.comcast.com/",
-      "yahoo_trending_rank": 16,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 1.07,
-          "estimate": 1.01,
-          "beat": true,
-          "surprise_pct": 5.7
-        }
-      },
-      "score_normalized": 62
-    },
     {
       "ticker": "MANU",
       "name": "Manchester United PLC",
@@ -56,11 +18,12 @@
       "low": 21.18,
       "open": 21.4,
       "prev_close": 21.3,
-      "score": 43,
+      "score": 51,
       "signals": [
         "Top gainer (+13.9%)",
         "Strong move (+13.9%)",
-        "Yahoo trending (#10)",
+        "Yahoo trending (#9)",
+        "Unusual volume (Finviz)",
         "Closing strong",
         "Sector leader (Media)"
       ],
@@ -70,7 +33,7 @@
       "is_active": false,
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/MANU.png",
       "weburl": "https://www.manutd.com/",
-      "yahoo_trending_rank": 10,
+      "yahoo_trending_rank": 9,
       "earnings_info": {
         "upcoming": null,
         "recent": {
@@ -81,7 +44,7 @@
           "surprise_pct": -645.2
         }
       },
-      "score_normalized": 61
+      "score_normalized": 72
     },
     {
       "ticker": "BB",
@@ -93,10 +56,11 @@
       "low": 10.405,
       "open": 10.46,
       "prev_close": 10.24,
-      "score": 39,
+      "score": 44,
       "signals": [
         "Top gainer (+8.6%)",
         "Strong move (+8.6%)",
+        "StockTwits trending (#23)",
         "Yahoo trending (#13)",
         "Closing strong",
         "Sector leader (Technology)"
@@ -118,7 +82,76 @@
           "surprise_pct": 61.7
         }
       },
-      "score_normalized": 55
+      "score_normalized": 62
+    },
+    {
+      "ticker": "CMCSA",
+      "name": "Comcast Corporation",
+      "sector": "Telecommunication",
+      "current_price": 27.31,
+      "change_pct": 8.5453,
+      "high": 27.43,
+      "low": 26.12,
+      "open": 26.19,
+      "prev_close": 25.16,
+      "score": 44,
+      "signals": [
+        "Top gainer (+8.5%)",
+        "High volume",
+        "Strong move (+8.5%)",
+        "Yahoo trending (#15)",
+        "Closing strong",
+        "Sector leader (Telecommunication)"
+      ],
+      "reddit_mentions": 0,
+      "market_cap": 96977983833.14308,
+      "is_gainer": true,
+      "is_active": true,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/CMCSA.png",
+      "weburl": "https://corporate.comcast.com/",
+      "yahoo_trending_rank": 15,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 1.07,
+          "estimate": 1.01,
+          "beat": true,
+          "surprise_pct": 5.7
+        }
+      },
+      "score_normalized": 62
+    },
+    {
+      "ticker": "SPWR",
+      "name": "SunPower Inc",
+      "sector": "Electrical Equipment",
+      "current_price": 5.28,
+      "change_pct": 47.486,
+      "high": 5.79,
+      "low": 3.705,
+      "open": 3.705,
+      "prev_close": 3.58,
+      "score": 42,
+      "signals": [
+        "Top gainer (+47.5%)",
+        "Strong move (+47.5%)",
+        "Yahoo trending (#20)",
+        "Unusual volume (Finviz)",
+        "Closing strong"
+      ],
+      "reddit_mentions": 0,
+      "market_cap": 49385025.7877095,
+      "is_gainer": true,
+      "is_active": false,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950866841276.png",
+      "weburl": "https://us.sunpower.com/",
+      "yahoo_trending_rank": 20,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": null
+      },
+      "score_normalized": 59
     },
     {
       "ticker": "SENS",
@@ -134,7 +167,7 @@
       "signals": [
         "Top gainer (+27.2%)",
         "Strong move (+27.2%)",
-        "Yahoo trending (#15)",
+        "Yahoo trending (#14)",
         "Closing strong",
         "Sector leader (Health Care)"
       ],
@@ -144,7 +177,7 @@
       "is_active": false,
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/SENS.png",
       "weburl": "https://www.senseonics.com/",
-      "yahoo_trending_rank": 15,
+      "yahoo_trending_rank": 14,
       "earnings_info": {
         "upcoming": null,
         "recent": {
@@ -158,83 +191,47 @@
       "score_normalized": 55
     },
     {
-      "ticker": "SPCX",
-      "name": "Space Exploration Technologies Corp",
-      "sector": "Telecommunication",
-      "current_price": 135.125,
-      "change_pct": 5.4017,
-      "high": 135.6498,
-      "low": 127.98,
-      "open": 128.465,
-      "prev_close": 128.2,
-      "score": 33,
+      "ticker": "CRTO",
+      "name": "Criteo SA (Pre-Reincorporation)",
+      "sector": "Media",
+      "current_price": 24.3,
+      "change_pct": 8.6762,
+      "high": 24.74,
+      "low": 22.27,
+      "open": 22.3,
+      "prev_close": 22.36,
+      "score": 34,
       "signals": [
-        "High volume",
-        "Strong move (+5.4%)",
-        "Reddit chatter (#19, 31 mentions)",
+        "Top gainer (+8.7%)",
+        "Strong move (+8.7%)",
+        "Unusual volume (Finviz)",
         "Closing strong"
       ],
-      "reddit_mentions": 3,
-      "market_cap": 1835141162647.5654,
-      "is_gainer": false,
-      "is_active": true,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/SPCX.png",
-      "weburl": "https://www.spacex.com",
-      "yahoo_trending_rank": null,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 0.45,
-          "estimate": 0.14,
-          "beat": true,
-          "surprise_pct": 230.6
-        }
-      },
-      "score_normalized": 46
-    },
-    {
-      "ticker": "AVEX",
-      "name": "AEVEX Corp",
-      "sector": "Aerospace & Defense",
-      "current_price": 16.5,
-      "change_pct": 8.5526,
-      "high": 16.5,
-      "low": 15.25,
-      "open": 15.69,
-      "prev_close": 15.2,
-      "score": 31,
-      "signals": [
-        "Top gainer (+8.6%)",
-        "Strong move (+8.6%)",
-        "Closing strong",
-        "Sector leader (Aerospace & Defense)"
-      ],
       "reddit_mentions": 0,
-      "market_cap": 2091688076.644737,
+      "market_cap": 1195910910.0402505,
       "is_gainer": true,
       "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/960000717856.png",
-      "weburl": "https://aevex.com",
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/CRTO.png",
+      "weburl": "https://www.criteo.com/",
       "yahoo_trending_rank": null,
       "earnings_info": {
         "upcoming": null,
         "recent": {
           "period": "2026-09-30",
-          "actual": -0.4,
-          "estimate": 0.08,
+          "actual": 0.43,
+          "estimate": 0.6,
           "beat": false,
-          "surprise_pct": -601.3
+          "surprise_pct": -27.8
         }
       },
-      "score_normalized": 44
+      "score_normalized": 48
     }
   ],
   "buzz_source": "news",
   "reddit_cards": [
     {
       "ticker": "RKLB",
-      "mentions": 12,
+      "mentions": 15,
       "name": "Rocket Lab Corp",
       "sector": "Aerospace & Defense",
       "current_price": 57.14,
@@ -246,15 +243,15 @@
       "market_cap": 36113677341.487976,
       "score": 0,
       "signals": [
-        "News buzz (12 mentions)"
+        "News buzz (15 mentions)"
       ],
-      "reddit_mentions": 12,
+      "reddit_mentions": 15,
       "is_gainer": false,
       "is_active": false,
       "yahoo_trending_rank": null,
       "social": {
-        "trend_pct": -50,
-        "reddit": 12,
+        "trend_pct": -44,
+        "reddit": 15,
         "st_bull": 100,
         "st_msgs": 30,
         "sources": [
@@ -270,6 +267,48 @@
           "estimate": -0.07,
           "beat": false,
           "surprise_pct": -12.0
+        }
+      },
+      "score_normalized": 0
+    },
+    {
+      "ticker": "NVDA",
+      "mentions": 5,
+      "name": "NVIDIA Corporation",
+      "sector": "Semiconductors",
+      "current_price": 129.86,
+      "change_pct": -0.7718,
+      "high": 132.93,
+      "low": 128.75,
+      "open": 130.77,
+      "prev_close": 130.87,
+      "market_cap": 3129625883232.1743,
+      "score": 0,
+      "signals": [
+        "News buzz (5 mentions)"
+      ],
+      "reddit_mentions": 5,
+      "is_gainer": false,
+      "is_active": false,
+      "yahoo_trending_rank": null,
+      "social": {
+        "trend_pct": -25,
+        "reddit": 923,
+        "st_bull": 54,
+        "st_msgs": 30,
+        "sources": [
+          "Reddit",
+          "StockTwits"
+        ]
+      },
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 2.22,
+          "estimate": 2.14,
+          "beat": true,
+          "surprise_pct": 3.8
         }
       },
       "score_normalized": 0
@@ -296,7 +335,7 @@
       "yahoo_trending_rank": null,
       "social": {
         "reddit": 5,
-        "st_bull": 93,
+        "st_bull": 92,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -316,82 +355,6 @@
       "score_normalized": 0
     },
     {
-      "ticker": "AZTA",
-      "mentions": 5,
-      "name": "Azenta, Inc.",
-      "sector": "Life Sciences Tools & Services",
-      "current_price": 50.04,
-      "change_pct": 2.6462,
-      "high": 50.46,
-      "low": 48.26,
-      "open": 49.29,
-      "prev_close": 48.75,
-      "market_cap": 2098753695.6996922,
-      "score": 0,
-      "signals": [
-        "News buzz (5 mentions)"
-      ],
-      "reddit_mentions": 5,
-      "is_gainer": false,
-      "is_active": false,
-      "yahoo_trending_rank": null,
-      "social": {
-        "reddit": 5,
-        "st_bull": 100,
-        "st_msgs": 30,
-        "sources": [
-          "Reddit",
-          "StockTwits"
-        ]
-      },
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 0.28,
-          "estimate": 0.11,
-          "beat": true,
-          "surprise_pct": 153.6
-        }
-      },
-      "score_normalized": 0
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corporation",
-      "sector": "Semiconductors",
-      "current_price": 129.86,
-      "change_pct": -0.7718,
-      "market_cap": 3129625883232.1743,
-      "score": 0,
-      "signals": [],
-      "reddit_mentions": 0,
-      "is_gainer": false,
-      "is_active": false,
-      "mentions": 905,
-      "social": {
-        "trend_pct": -25,
-        "reddit": 905,
-        "st_bull": 20,
-        "st_msgs": 30,
-        "sources": [
-          "Reddit",
-          "StockTwits"
-        ]
-      },
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 2.22,
-          "estimate": 2.14,
-          "beat": true,
-          "surprise_pct": 3.8
-        }
-      },
-      "score_normalized": 0
-    },
-    {
       "ticker": "LULU",
       "name": "lululemon athletica inc.",
       "sector": "Textiles, Apparel & Luxury Goods",
@@ -403,12 +366,15 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 90,
+      "mentions": 92,
       "social": {
-        "trend_pct": 350,
-        "reddit": 90,
+        "trend_pct": 360,
+        "reddit": 92,
+        "st_bull": 15,
+        "st_msgs": 30,
         "sources": [
-          "Reddit"
+          "Reddit",
+          "StockTwits"
         ]
       },
       "earnings_info": {
@@ -435,10 +401,10 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 82,
+      "mentions": 86,
       "social": {
-        "trend_pct": -8,
-        "reddit": 82,
+        "trend_pct": -1,
+        "reddit": 86,
         "sources": [
           "Reddit"
         ]
@@ -454,6 +420,38 @@
         }
       },
       "score_normalized": 0
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "sector": "Semiconductors",
+      "current_price": 418.96,
+      "change_pct": -2.2697,
+      "market_cap": 687130970857.0472,
+      "score": 0,
+      "signals": [],
+      "reddit_mentions": 0,
+      "is_gainer": false,
+      "is_active": false,
+      "mentions": 73,
+      "social": {
+        "trend_pct": 16,
+        "reddit": 73,
+        "sources": [
+          "Reddit"
+        ]
+      },
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 2.09,
+          "estimate": 1.97,
+          "beat": true,
+          "surprise_pct": 6.1
+        }
+      },
+      "score_normalized": 0
     }
   ],
   "chatter_emerging": [
@@ -461,9 +459,9 @@
       "ticker": "LULU",
       "name": "lululemon athletica inc.",
       "sector": "Textiles, Apparel & Luxury Goods",
-      "mentions": 90,
+      "mentions": 92,
       "prev": 20,
-      "trend_pct": 350,
+      "trend_pct": 360,
       "current_price": 96.12,
       "change_pct": -0.7947,
       "market_cap": 11133201086.2058
@@ -1179,6 +1177,168 @@
   },
   "reddit_feed": [
     {
+      "id": "d0eda5725d36051c5881207188d5af8dc3fe750609db13255fa83a3b1859aec2",
+      "title": "Trip.com (TCOM) Investors: Kahn Swick & Foti Alerts Shareholders to Class Action \u2014 Lead Plaintiff Deadline January 29, 2",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "TCOM",
+        "MDLN",
+        "EG",
+        "RKLB"
+      ],
+      "hours_ago": 0.3,
+      "url": "https://www.globenewswire.com/news-release/2026/12/09/3417931/6713/en/trip-com-tcom-investors-kahn-swick-foti-alerts-shareholders-to-class-action-lead-plaintiff-deadline-january-29-2027.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "RKLB"
+      ]
+    },
+    {
+      "id": "b09da1e4c0cbd4ee4c801e89f1d137b35d71198d104c6374f369b2000b6590bb",
+      "title": "Medline (MDLN) Investors: Kahn Swick & Foti Alerts Shareholders to Class Action \u2014 Lead Plaintiff Deadline January 25, 20",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "MDLN",
+        "TCOM",
+        "EG",
+        "RKLB"
+      ],
+      "hours_ago": 0.3,
+      "url": "https://www.globenewswire.com/news-release/2026/12/09/3417932/6713/en/medline-mdln-investors-kahn-swick-foti-alerts-shareholders-to-class-action-lead-plaintiff-deadline-january-25-2027.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "RKLB"
+      ]
+    },
+    {
+      "id": "a2232ca8c82f667ab87a96609347c619c67d664fc7a3a2c96ceff24839eee159",
+      "title": "Fervo Energy (FRVO) IPO Investors: Kahn Swick & Foti Alerts Shareholders to Class Action \u2014 Lead Plaintiff Deadline Janua",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "FRVO",
+        "MDLN",
+        "TCOM",
+        "RKLB"
+      ],
+      "hours_ago": 0.3,
+      "url": "https://www.globenewswire.com/news-release/2026/12/09/3417928/6713/en/fervo-energy-frvo-ipo-investors-kahn-swick-foti-alerts-shareholders-to-class-action-lead-plaintiff-deadline-january-19-2027.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "RKLB"
+      ]
+    },
+    {
+      "id": "971f3bbf71c26783cf56892add87e1883f692acdd3c4d92a3a16583cccfd8b54",
+      "title": "Boeing (BA) Investors: Kahn Swick & Foti Alerts Shareholders to Class Action \u2014 Lead Plaintiff Deadline February 2, 2027",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "BA",
+        "BApA",
+        "MDLN",
+        "TCOM",
+        "RKLB"
+      ],
+      "hours_ago": 0.3,
+      "url": "https://www.globenewswire.com/news-release/2026/12/09/3417927/6713/en/boeing-ba-investors-kahn-swick-foti-alerts-shareholders-to-class-action-lead-plaintiff-deadline-february-2-2027.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "RKLB"
+      ]
+    },
+    {
+      "id": "19ae179b74536bdfcd572b919d6373386bd7f38a7e48432e619b66283b2795bb",
+      "title": "Alibaba Group Holding Limited Notice of January 19, 2027 Application Deadline for Class Action Lawsuit - Contact Lewis K",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "BABA",
+        "NVDA"
+      ],
+      "hours_ago": 0.6,
+      "url": "https://www.globenewswire.com/news-release/2026/12/09/3417925/6713/en/alibaba-group-holding-limited-notice-of-january-19-2027-application-deadline-for-class-action-lawsuit-contact-lewis-kahn-esq-at-kahn-swick-foti-llc-before-application-deadline.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "ef7640d3a9439da0fb93704efa486289242f731b0373626a30bdcfe52427c898",
+      "title": "Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "AAPL",
+        "NVDA",
+        "GOOG",
+        "GOOGL",
+        "GOOGM"
+      ],
+      "hours_ago": 0.7,
+      "url": "https://www.fool.com/investing/2026/12/08/prediction-2-stocks-that-will-be-worth-more-than-apple-by-the-end-of-2027/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "d102a013be5492001f6bfa31660a809ef3ec2f98ac1814e60d9ff80f59ff2554",
+      "title": "ROSEN, SKILLED TRIAL ATTORNEYS, Encourages Intel Corporation Investors to Secure Counsel Before Important Deadline in Se",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "INTC",
+        "RCAT",
+        "FRVO",
+        "RKLB"
+      ],
+      "hours_ago": 0.8,
+      "url": "https://www.globenewswire.com/news-release/2026/12/09/3417924/673/en/rosen-skilled-trial-attorneys-encourages-intel-corporation-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-lawsuit-intc.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "RKLB"
+      ]
+    },
+    {
+      "id": "3dbdd8a3b30dfcd96036b6c7e409b3b9c6d67723f444e255c99a926128585731",
+      "title": "ROSEN, LEADING INVESTOR COUNSEL, Encourages Red Cat Holdings, Inc. Investors to Secure Counsel Before Important Deadline",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "RCAT",
+        "INTC",
+        "FRVO",
+        "RKLB"
+      ],
+      "hours_ago": 0.8,
+      "url": "https://www.globenewswire.com/news-release/2026/12/09/3417923/673/en/rosen-leading-investor-counsel-encourages-red-cat-holdings-inc-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-rcat.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "RKLB"
+      ]
+    },
+    {
+      "id": "831efc927ef78336728eb5634d5e9082fcf39065495d29caf38776433dbade5a",
+      "title": "DEADLINE ALERT for Gildan Activewear Inc. (GIL), Yiren Digital Ltd. (YRD), Lululemon Athletica, Inc (LULU), and Kinross ",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "GIL",
+        "YRD",
+        "LULU",
+        "KGC"
+      ],
+      "hours_ago": 1.4,
+      "url": "https://www.globenewswire.com/news-release/2026/12/09/3417922/3448/en/deadline-alert-for-gildan-activewear-inc-gil-yiren-digital-ltd-yrd-lululemon-athletica-inc-lulu-and-kinross-gold-corporation-kgc-the-law-offices-of-howard-g-smith-reminds-investors.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "LULU"
+      ]
+    },
+    {
       "id": "4ae5f522d89fd3429985edd8a922b9209ea0b8a65aae7e208f98771a3dfa824d",
       "title": "Vanguard's Tech ETF vs. Its Growth ETF: Here's the One I Prefer for 2027",
       "subreddit": "The Motley Fool",
@@ -1190,12 +1350,13 @@
         "MU",
         "AMD"
       ],
-      "hours_ago": 1.2,
+      "hours_ago": 2.5,
       "url": "https://www.fool.com/investing/2026/12/08/vanguard-s-tech-etf-vs-its-growth-etf-here-s-the-one-i-prefer-for-2027/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
         "NVDA",
-        "MU"
+        "MU",
+        "AMD"
       ]
     },
     {
@@ -1209,12 +1370,11 @@
         "KGC",
         "RKLB"
       ],
-      "hours_ago": 1.9,
+      "hours_ago": 3.2,
       "url": "https://www.globenewswire.com/news-release/2026/12/09/3417916/673/en/qbts-deadline-rosen-leading-investor-counsel-encourages-d-wave-quantum-inc-investors-to-secure-counsel-before-important-december-15-deadline-in-securities-class-action-qbts.html",
       "is_news": true,
       "confirmed_tickers": [
         "QBTS",
-        "AZTA",
         "RKLB"
       ]
     },
@@ -1226,7 +1386,7 @@
       "tickers": [
         "RKLB"
       ],
-      "hours_ago": 2.3,
+      "hours_ago": 3.6,
       "url": "https://www.globenewswire.com/news-release/2026/12/09/3417914/0/en/intermestic-partners-publishes-2027-border-and-trade-agenda-setting-out-five-priorities-for-congress.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1244,11 +1404,10 @@
         "KGC",
         "RKLB"
       ],
-      "hours_ago": 2.4,
+      "hours_ago": 3.7,
       "url": "https://www.globenewswire.com/news-release/2026/12/09/3417913/673/en/azenta-inc-investor-news-if-you-have-suffered-losses-in-azenta-inc-you-are-encouraged-to-contact-the-rosen-law-firm-about-your-rights.html",
       "is_news": true,
       "confirmed_tickers": [
-        "AZTA",
         "QBTS",
         "RKLB"
       ]
@@ -1264,12 +1423,11 @@
         "AZTA",
         "RKLB"
       ],
-      "hours_ago": 2.4,
+      "hours_ago": 3.7,
       "url": "https://www.globenewswire.com/news-release/2026/12/09/3417912/673/en/rosen-a-leading-investor-rights-law-firm-encourages-kinross-gold-corporation-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-kgc.html",
       "is_news": true,
       "confirmed_tickers": [
         "QBTS",
-        "AZTA",
         "RKLB"
       ]
     },
@@ -1284,12 +1442,11 @@
         "AZTA",
         "RKLB"
       ],
-      "hours_ago": 2.5,
+      "hours_ago": 3.8,
       "url": "https://www.globenewswire.com/news-release/2026/12/09/3417910/673/en/rosen-leading-investor-counsel-encourages-nuscale-power-corporation-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-smr.html",
       "is_news": true,
       "confirmed_tickers": [
         "QBTS",
-        "AZTA",
         "RKLB"
       ]
     },
@@ -1304,12 +1461,11 @@
         "AZTA",
         "RKLB"
       ],
-      "hours_ago": 2.5,
+      "hours_ago": 3.8,
       "url": "https://www.globenewswire.com/news-release/2026/12/09/3417909/673/en/rosen-skilled-investor-counsel-encourages-eyepoint-inc-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-lawsuit-eypt.html",
       "is_news": true,
       "confirmed_tickers": [
         "QBTS",
-        "AZTA",
         "RKLB"
       ]
     },
@@ -1322,11 +1478,12 @@
         "NVDA",
         "AMD"
       ],
-      "hours_ago": 2.6,
+      "hours_ago": 3.9,
       "url": "https://www.fool.com/investing/2026/12/08/is-nvidia-a-buy-at-usd130-with-jensen-huang-back-here-s-my-honest-take/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
-        "NVDA"
+        "NVDA",
+        "AMD"
       ]
     },
     {
@@ -1340,59 +1497,8 @@
         "VSAT",
         "NVDA"
       ],
-      "hours_ago": 2.7,
+      "hours_ago": 4.0,
       "url": "https://www.fool.com/investing/2026/12/08/amazon-tried-to-stop-spacexs-1-million-ai-satellites-the-fcc-said-yes-anyway/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "fef06985fc71555eaec26e461605a79b701c43ffcb95296eb400083df7a362ed",
-      "title": "ROSEN, A RANKED AND LEADING LAW FIRM, Encourages O-I Glass, Inc. Investors to Secure Counsel Before Important Deadline i",
-      "subreddit": "GlobeNewswire Inc.",
-      "ups": 0,
-      "tickers": [
-        "OI",
-        "MNTK",
-        "MNTN",
-        "RKLB"
-      ],
-      "hours_ago": 3.0,
-      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417906/673/en/rosen-a-ranked-and-leading-law-firm-encourages-o-i-glass-inc-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-oi.html",
-      "is_news": true,
-      "confirmed_tickers": [
-        "RKLB"
-      ]
-    },
-    {
-      "id": "ccced85c096e12e3101895c3786509c387b05507e25d0eb109dad0006514813a",
-      "title": "ROSEN, A RANKED AND LEADING LAW FIRM, Encourages Montauk Renewables, Inc. Investors to Secure Counsel Before Important D",
-      "subreddit": "GlobeNewswire Inc.",
-      "ups": 0,
-      "tickers": [
-        "MNTK",
-        "OI",
-        "MNTN",
-        "RKLB"
-      ],
-      "hours_ago": 3.1,
-      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417903/673/en/rosen-a-ranked-and-leading-law-firm-encourages-montauk-renewables-inc-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-mntk.html",
-      "is_news": true,
-      "confirmed_tickers": [
-        "RKLB"
-      ]
-    },
-    {
-      "id": "2338ff844b84d462049a9a63ff86f8a7ec07a50b4b7a34d5453f1d8dfe83ca24",
-      "title": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in NVIDIA Corporation of Class Acti",
-      "subreddit": "GlobeNewswire Inc.",
-      "ups": 0,
-      "tickers": [
-        "NVDA"
-      ],
-      "hours_ago": 3.1,
-      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417901/1087/en/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-nvidia-corporation-of-class-action-lawsuit-and-upcoming-deadlines-nvda.html",
       "is_news": true,
       "confirmed_tickers": [
         "NVDA"
