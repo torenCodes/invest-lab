@@ -1,17 +1,17 @@
 {
-  "scan_time": "2026-12-09T06:11:21.441703+00:00",
+  "scan_time": "2026-12-09T15:30:33.140457+00:00",
   "next_scan_info": "Weekdays at 10:30am, 1pm, 4pm ET",
   "trading_conditions": {
-    "verdict": "Cautious",
-    "score": -1,
-    "headline": "Today's tape is confirming the trend: SPY +0.45% and closing strong. More of the inputs lean negative than positive, so the backdrop reads as choppy and unsettled. Volume is under its 50-day norm, though that is ordinary for early December. It points to a slow tape rather than a warning sign.",
+    "verdict": "Risk-Off",
+    "score": -3,
+    "headline": "Most of the inputs are negative, and together they show a market working against rising prices. Volume is under its 50-day norm, though that is ordinary for early December. It points to a slow tape rather than a warning sign.",
     "signals": [
       {
         "label": "Today's tape",
         "sub": "Session move + breadth",
-        "value": "+0.45%",
-        "read": "Strong",
-        "tone": "good"
+        "value": "+0.02%",
+        "read": "Flat",
+        "tone": "neutral"
       },
       {
         "label": "Market trend",
@@ -23,7 +23,7 @@
       {
         "label": "5-day momentum",
         "sub": "SPY one-week change",
-        "value": "-2.0%",
+        "value": "-1.9%",
         "read": "Weak",
         "tone": "bad"
       },
@@ -37,27 +37,27 @@
       {
         "label": "Volatility (VIX)",
         "sub": "Implied S&P volatility",
-        "value": "21.8",
+        "value": "20.8",
         "read": "Elevated",
         "tone": "neutral"
       },
       {
         "label": "10-year yield",
         "sub": "Rate pressure on growth",
-        "value": "5.00%",
+        "value": "4.97%",
         "read": "Stable",
         "tone": "neutral"
       }
     ],
-    "updated": "2026-12-09T06:11:23.417734+00:00",
+    "updated": "2026-12-09T15:30:35.861054+00:00",
     "session": {
-      "change_pct": 0.45,
-      "from_open_pct": 0.22,
-      "range_pos": 0.774,
-      "sectors_green": 4,
+      "change_pct": 0.02,
+      "from_open_pct": 0.32,
+      "range_pos": 0.45,
+      "sectors_green": 5,
       "sectors_total": 11,
-      "live": false,
-      "detail": "+0.45% vs prior close \u00b7 at the highs (77% of range) \u00b7 4/11 sectors green \u00b7 last completed session"
+      "live": true,
+      "detail": "+0.02% vs prior close \u00b7 mid-range (45% of range) \u00b7 5/11 sectors green"
     },
     "participation": {
       "ratio": 0.795,
