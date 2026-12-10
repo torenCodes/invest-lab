@@ -1,11 +1,11 @@
 {
-  "scan_time": "2026-12-10T04:28:52.923058+00:00",
+  "scan_time": "2026-12-10T04:43:23.397430+00:00",
   "next_scan_info": "Weekdays 9:35am, 11:30am & 1:30pm ET",
   "total_scanned": 61,
   "universe_source": "Yahoo screener (custom): gainers + most active",
   "social_sources": {
     "apewisdom": 100,
-    "stocktwits_trending": 29
+    "stocktwits_trending": 26
   },
   "day_trades": [
     {
@@ -18,14 +18,13 @@
       "low": 24.4,
       "open": 24.7,
       "prev_close": 20.57,
-      "score": 61,
+      "score": 53,
       "signals": [
         "Top gainer (+28.2%)",
         "High volume",
         "Strong move (+28.2%)",
-        "StockTwits trending (#4)",
+        "StockTwits trending (#3)",
         "Yahoo trending (#4)",
-        "Unusual volume (Finviz)",
         "Closing strong"
       ],
       "reddit_mentions": 0,
@@ -45,45 +44,7 @@
           "surprise_pct": 9.3
         }
       },
-      "score_normalized": 86
-    },
-    {
-      "ticker": "MBX",
-      "name": "MBX Biosciences, Inc.",
-      "sector": "Pharmaceuticals",
-      "current_price": 80.38,
-      "change_pct": 64.0743,
-      "high": 81.49,
-      "low": 63.16,
-      "open": 68.5,
-      "prev_close": 48.99,
-      "score": 51,
-      "signals": [
-        "Top gainer (+64.1%)",
-        "Strong move (+64.1%)",
-        "Yahoo trending (#10)",
-        "Unusual volume (Finviz)",
-        "Closing strong",
-        "Sector leader (Pharmaceuticals)"
-      ],
-      "reddit_mentions": 0,
-      "market_cap": 3991370737.6370683,
-      "is_gainer": true,
-      "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950693997756.png",
-      "weburl": "https://mbxbio.com/",
-      "yahoo_trending_rank": 10,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": -1.29,
-          "estimate": -0.85,
-          "beat": false,
-          "surprise_pct": -52.4
-        }
-      },
-      "score_normalized": 72
+      "score_normalized": 75
     },
     {
       "ticker": "VKTX",
@@ -95,11 +56,11 @@
       "low": 30.665,
       "open": 31.18,
       "prev_close": 30.91,
-      "score": 48,
+      "score": 53,
       "signals": [
         "Top gainer (+13.1%)",
         "Strong move (+13.1%)",
-        "StockTwits trending (#20)",
+        "StockTwits trending (#4)",
         "Yahoo trending (#6)",
         "Closing strong",
         "Sector leader (Biotechnology)"
@@ -121,45 +82,44 @@
           "surprise_pct": -42.6
         }
       },
-      "score_normalized": 68
+      "score_normalized": 75
     },
     {
-      "ticker": "CIFR",
-      "name": "Cipher Digital Inc",
-      "sector": "Technology",
-      "current_price": 7.55,
-      "change_pct": 14.7416,
-      "high": 7.58,
-      "low": 6.55,
-      "open": 6.55,
-      "prev_close": 6.58,
-      "score": 41,
+      "ticker": "MBX",
+      "name": "MBX Biosciences, Inc.",
+      "sector": "Pharmaceuticals",
+      "current_price": 80.38,
+      "change_pct": 64.0743,
+      "high": 81.49,
+      "low": 63.16,
+      "open": 68.5,
+      "prev_close": 48.99,
+      "score": 43,
       "signals": [
-        "Top gainer (+14.7%)",
-        "High volume",
-        "Strong move (+14.7%)",
-        "StockTwits trending (#22)",
+        "Top gainer (+64.1%)",
+        "Strong move (+64.1%)",
+        "Yahoo trending (#10)",
         "Closing strong",
-        "Sector leader (Technology)"
+        "Sector leader (Pharmaceuticals)"
       ],
       "reddit_mentions": 0,
-      "market_cap": 3445556557.7811546,
+      "market_cap": 3991370737.6370683,
       "is_gainer": true,
-      "is_active": true,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950763839516.png",
-      "weburl": "https://cipherdigital.com/",
-      "yahoo_trending_rank": null,
+      "is_active": false,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950693997756.png",
+      "weburl": "https://mbxbio.com/",
+      "yahoo_trending_rank": 10,
       "earnings_info": {
         "upcoming": null,
         "recent": {
           "period": "2026-09-30",
-          "actual": -0.22,
-          "estimate": -0.26,
-          "beat": true,
-          "surprise_pct": 16.2
+          "actual": -1.29,
+          "estimate": -0.85,
+          "beat": false,
+          "surprise_pct": -52.4
         }
       },
-      "score_normalized": 58
+      "score_normalized": 61
     },
     {
       "ticker": "NVDA",
@@ -175,7 +135,7 @@
       "signals": [
         "High volume",
         "Moderate move (+2.3%)",
-        "Reddit chatter (#1, 1192 mentions)",
+        "Reddit chatter (#1, 1185 mentions)",
         "Yahoo trending (#11)",
         "Closing strong",
         "Sector leader (Semiconductors)"
@@ -200,41 +160,78 @@
       "score_normalized": 58
     },
     {
-      "ticker": "AVAV",
-      "name": "AeroVironment, Inc.",
-      "sector": "Aerospace & Defense",
-      "current_price": 140.05,
-      "change_pct": 33.8398,
-      "high": 142.3,
-      "low": 121.05,
-      "open": 123.72,
-      "prev_close": 104.64,
+      "ticker": "BYND",
+      "name": "Beyond Meat, Inc.",
+      "sector": "Food Products",
+      "current_price": 8.76,
+      "change_pct": 23.3803,
+      "high": 8.88,
+      "low": 7,
+      "open": 7.01,
+      "prev_close": 7.1,
       "score": 39,
       "signals": [
-        "Top gainer (+33.8%)",
-        "Strong move (+33.8%)",
-        "Unusual volume (Finviz)",
+        "Top gainer (+23.4%)",
+        "Strong move (+23.4%)",
+        "Yahoo trending (#12)",
         "Closing strong",
-        "Sector leader (Aerospace & Defense)"
+        "Sector leader (Food Products)"
       ],
       "reddit_mentions": 0,
-      "market_cap": 7117439217.022173,
+      "market_cap": 164300223.17746478,
       "is_gainer": true,
       "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/AVAV.png",
-      "weburl": "https://www.avinc.com/",
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/BYND.png",
+      "weburl": "https://www.beyondmeat.com",
+      "yahoo_trending_rank": 12,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": -2.21,
+          "estimate": -2.02,
+          "beat": false,
+          "surprise_pct": -9.2
+        }
+      },
+      "score_normalized": 55
+    },
+    {
+      "ticker": "MSTR",
+      "name": "Strategy Inc",
+      "sector": "Technology",
+      "current_price": 70.1,
+      "change_pct": 8.8509,
+      "high": 71.1,
+      "low": 67.62,
+      "open": 67.63,
+      "prev_close": 64.4,
+      "score": 38,
+      "signals": [
+        "High volume",
+        "Strong move (+8.9%)",
+        "Reddit chatter (#22, 27 mentions)",
+        "Closing strong",
+        "Sector leader (Technology)"
+      ],
+      "reddit_mentions": 0,
+      "market_cap": 29607041020.243782,
+      "is_gainer": false,
+      "is_active": true,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/MSTR.png",
+      "weburl": "https://www.strategy.com/",
       "yahoo_trending_rank": null,
       "earnings_info": {
         "upcoming": null,
         "recent": {
           "period": "2026-09-30",
-          "actual": 0.59,
-          "estimate": 0.25,
+          "actual": 44.75,
+          "estimate": 24.5,
           "beat": true,
-          "surprise_pct": 136.0
+          "surprise_pct": 82.7
         }
       },
-      "score_normalized": 55
+      "score_normalized": 54
     }
   ],
   "buzz_source": "news",
@@ -253,7 +250,7 @@
       "signals": [
         "High volume",
         "Moderate move (+2.3%)",
-        "Reddit chatter (#1, 1192 mentions)",
+        "Reddit chatter (#1, 1185 mentions)",
         "Yahoo trending (#11)",
         "Closing strong",
         "Sector leader (Semiconductors)"
@@ -268,8 +265,8 @@
       "mentions": 4,
       "social": {
         "trend_pct": 29,
-        "reddit": 1192,
-        "st_bull": 87,
+        "reddit": 1185,
+        "st_bull": 75,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -312,7 +309,7 @@
       "social": {
         "trend_pct": 153,
         "reddit": 218,
-        "st_bull": 91,
+        "st_bull": 90,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -352,8 +349,8 @@
       "is_active": false,
       "yahoo_trending_rank": null,
       "social": {
-        "trend_pct": 150,
-        "reddit": 25,
+        "trend_pct": 140,
+        "reddit": 24,
         "st_bull": 69,
         "st_msgs": 29,
         "sources": [
@@ -385,11 +382,11 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 218,
+      "mentions": 220,
       "social": {
-        "trend_pct": 506,
-        "reddit": 218,
-        "st_bull": 88,
+        "trend_pct": 511,
+        "reddit": 220,
+        "st_bull": 86,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -452,10 +449,10 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 65,
+      "mentions": 67,
       "social": {
         "trend_pct": 76,
-        "reddit": 65,
+        "reddit": 67,
         "sources": [
           "Reddit"
         ]
@@ -478,9 +475,9 @@
       "ticker": "AVGO",
       "name": "Broadcom Inc",
       "sector": "Semiconductors",
-      "mentions": 218,
+      "mentions": 220,
       "prev": 36,
-      "trend_pct": 506,
+      "trend_pct": 511,
       "current_price": 316.37,
       "change_pct": 1.3876,
       "market_cap": 1510233327381.6003
@@ -497,15 +494,15 @@
       "market_cap": 946712976535.7891
     },
     {
-      "ticker": "AMZN",
-      "name": "Amazon.com Inc",
-      "sector": "Retail",
-      "mentions": 25,
-      "prev": 10,
-      "trend_pct": 150,
-      "current_price": 257.55,
-      "change_pct": -0.7247,
-      "market_cap": 2784923534803.733
+      "ticker": "IQ",
+      "name": "iQIYI Inc",
+      "sector": "Media",
+      "mentions": 21,
+      "prev": 8,
+      "trend_pct": 162,
+      "current_price": 0.493,
+      "change_pct": 16.9355,
+      "market_cap": 406854442.0
     }
   ],
   "sector_rotation": {
@@ -890,7 +887,14 @@
             }
           ]
         },
-        "top_stocks": [],
+        "top_stocks": [
+          {
+            "ticker": "AGNC",
+            "name": "AGNC Investment Corp.",
+            "change_pct": 1.9659,
+            "price": 7.78
+          }
+        ],
         "rotation": 5
       },
       {
@@ -1262,7 +1266,7 @@
       "tickers": [
         "NVDA"
       ],
-      "hours_ago": 1.2,
+      "hours_ago": 1.5,
       "url": "https://www.fool.com/investing/2026/12/09/here-s-what-usd5-000-invested-in-nvidia-could-be-worth-by-the-end-of-2027/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1277,7 +1281,7 @@
       "tickers": [
         "AMZN"
       ],
-      "hours_ago": 2.0,
+      "hours_ago": 2.2,
       "url": "https://www.globenewswire.com/news-release/2026/12/10/3418808/0/en/free-christmas-3d-model-collection-unveiled-by-esun-and-shapr-3d-alongside-amazon-holiday-sale.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1294,7 +1298,7 @@
         "NVDA",
         "MU"
       ],
-      "hours_ago": 2.1,
+      "hours_ago": 2.4,
       "url": "https://www.fool.com/investing/2026/12/09/here-s-what-5-000-invested-in-anthropic-could-be-worth-by-the-end-of-2027/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1314,7 +1318,7 @@
         "AMD",
         "AVGO"
       ],
-      "hours_ago": 3.8,
+      "hours_ago": 4.0,
       "url": "https://www.fool.com/investing/2026/12/09/3-ai-stocks-to-buy-with-usd1-000-right-now-before-2027-arrives/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1331,7 +1335,7 @@
       "tickers": [
         "AMZN"
       ],
-      "hours_ago": 3.8,
+      "hours_ago": 4.0,
       "url": "https://www.fool.com/investing/2026/12/09/is-amazon-stock-a-buy-after-aws-re-invent/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
