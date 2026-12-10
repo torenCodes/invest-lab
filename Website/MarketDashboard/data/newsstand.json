@@ -1,10 +1,10 @@
 {
-  "scan_time": "2026-12-09T21:30:28.555805+00:00",
+  "scan_time": "2026-12-10T09:58:20.288394+00:00",
   "next_scan_info": "Weekdays at 10:30am, 1pm, 4pm ET",
   "trading_conditions": {
-    "verdict": "Risk-Off",
-    "score": -2,
-    "headline": "Most of the inputs are negative, and together they show a market working against rising prices. Volume is under its 50-day norm, though that is ordinary for early December. It points to a slow tape rather than a warning sign.",
+    "verdict": "Cautious",
+    "score": -1,
+    "headline": "More of the inputs lean negative than positive, so the backdrop reads as choppy and unsettled. Volume is under its 50-day norm, though that is ordinary for early December. It points to a slow tape rather than a warning sign.",
     "signals": [
       {
         "label": "Today's tape",
@@ -30,14 +30,14 @@
       {
         "label": "Participation",
         "sub": "Volume vs 50-day norm",
-        "value": "-20%",
-        "read": "Thin",
+        "value": "-16%",
+        "read": "Light",
         "tone": "neutral"
       },
       {
         "label": "Volatility (VIX)",
         "sub": "Implied S&P volatility",
-        "value": "20.7",
+        "value": "21.4",
         "read": "Elevated",
         "tone": "neutral"
       },
@@ -49,23 +49,23 @@
         "tone": "neutral"
       }
     ],
-    "updated": "2026-12-09T21:30:31.854092+00:00",
+    "updated": "2026-12-10T09:58:22.548824+00:00",
     "session": {
       "change_pct": 0.05,
       "from_open_pct": 0.35,
-      "range_pos": 0.781,
+      "range_pos": 0.779,
       "sectors_green": 6,
       "sectors_total": 11,
-      "live": true,
-      "detail": "+0.05% vs prior close \u00b7 at the highs (78% of range) \u00b7 6/11 sectors green"
+      "live": false,
+      "detail": "+0.05% vs prior close \u00b7 at the highs (78% of range) \u00b7 6/11 sectors green \u00b7 last completed session"
     },
     "participation": {
-      "ratio": 0.796,
+      "ratio": 0.84,
       "expected": 0.958,
-      "adjusted": 0.831,
+      "adjusted": 0.877,
       "direction": "fading",
-      "drift_pct": -28.8,
-      "detail": "40M vs 50M avg \u00b7 about normal for this week of the year"
+      "drift_pct": -15.6,
+      "detail": "42M vs 50M avg \u00b7 about normal for this week of the year"
     }
   }
 }
