@@ -1,90 +1,13 @@
 {
-  "scan_time": "2026-12-10T06:59:32.665966+00:00",
+  "scan_time": "2026-12-10T08:14:26.287373+00:00",
   "next_scan_info": "Weekdays 9:35am, 11:30am & 1:30pm ET",
   "total_scanned": 61,
   "universe_source": "Yahoo screener (custom): gainers + most active",
   "social_sources": {
     "apewisdom": 100,
-    "stocktwits_trending": 24
+    "stocktwits_trending": 27
   },
   "day_trades": [
-    {
-      "ticker": "MBX",
-      "name": "MBX Biosciences, Inc.",
-      "sector": "Pharmaceuticals",
-      "current_price": 80.38,
-      "change_pct": 64.0743,
-      "high": 81.49,
-      "low": 63.16,
-      "open": 68.5,
-      "prev_close": 48.99,
-      "score": 61,
-      "signals": [
-        "Top gainer (+64.1%)",
-        "Strong move (+64.1%)",
-        "StockTwits trending (#2)",
-        "Yahoo trending (#9)",
-        "Unusual volume (Finviz)",
-        "Closing strong",
-        "Sector leader (Pharmaceuticals)"
-      ],
-      "reddit_mentions": 0,
-      "market_cap": 3991370737.6370683,
-      "is_gainer": true,
-      "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950693997756.png",
-      "weburl": "https://mbxbio.com/",
-      "yahoo_trending_rank": 9,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": -1.29,
-          "estimate": -0.85,
-          "beat": false,
-          "surprise_pct": -52.4
-        }
-      },
-      "score_normalized": 86
-    },
-    {
-      "ticker": "VKTX",
-      "name": "Viking Therapeutics, Inc.",
-      "sector": "Biotechnology",
-      "current_price": 34.95,
-      "change_pct": 13.0702,
-      "high": 34.97,
-      "low": 30.665,
-      "open": 31.18,
-      "prev_close": 30.91,
-      "score": 53,
-      "signals": [
-        "Top gainer (+13.1%)",
-        "Strong move (+13.1%)",
-        "StockTwits trending (#7)",
-        "Yahoo trending (#8)",
-        "Closing strong",
-        "Sector leader (Biotechnology)"
-      ],
-      "reddit_mentions": 0,
-      "market_cap": 3478810000.0,
-      "is_gainer": true,
-      "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/VKTX.png",
-      "weburl": "https://vikingtherapeutics.com/",
-      "yahoo_trending_rank": 8,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": -1.55,
-          "estimate": -1.09,
-          "beat": false,
-          "surprise_pct": -42.6
-        }
-      },
-      "score_normalized": 75
-    },
     {
       "ticker": "CHWY",
       "name": "Chewy Inc",
@@ -124,6 +47,82 @@
       "score_normalized": 72
     },
     {
+      "ticker": "MBX",
+      "name": "MBX Biosciences, Inc.",
+      "sector": "Pharmaceuticals",
+      "current_price": 80.38,
+      "change_pct": 64.0743,
+      "high": 81.49,
+      "low": 63.16,
+      "open": 68.5,
+      "prev_close": 48.99,
+      "score": 51,
+      "signals": [
+        "Top gainer (+64.1%)",
+        "Strong move (+64.1%)",
+        "Yahoo trending (#7)",
+        "Unusual volume (Finviz)",
+        "Closing strong",
+        "Sector leader (Pharmaceuticals)"
+      ],
+      "reddit_mentions": 0,
+      "market_cap": 3991370737.6370683,
+      "is_gainer": true,
+      "is_active": false,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950693997756.png",
+      "weburl": "https://mbxbio.com/",
+      "yahoo_trending_rank": 7,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": -1.29,
+          "estimate": -0.85,
+          "beat": false,
+          "surprise_pct": -52.4
+        }
+      },
+      "score_normalized": 72
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "sector": "Semiconductors",
+      "current_price": 132.82,
+      "change_pct": 2.2794,
+      "high": 134.39,
+      "low": 128.76,
+      "open": 129.96,
+      "prev_close": 129.86,
+      "score": 45,
+      "signals": [
+        "High volume",
+        "Moderate move (+2.3%)",
+        "Reddit chatter (#1, 1155 mentions)",
+        "Yahoo trending (#6)",
+        "Closing strong",
+        "Sector leader (Semiconductors)"
+      ],
+      "reddit_mentions": 4,
+      "market_cap": 3200962015044.273,
+      "is_gainer": false,
+      "is_active": true,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/942959144056.png",
+      "weburl": "https://www.nvidia.com",
+      "yahoo_trending_rank": 6,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 2.22,
+          "estimate": 2.14,
+          "beat": true,
+          "surprise_pct": 3.8
+        }
+      },
+      "score_normalized": 63
+    },
+    {
       "ticker": "CIFR",
       "name": "Cipher Digital Inc",
       "sector": "Technology",
@@ -138,7 +137,7 @@
         "Top gainer (+14.7%)",
         "High volume",
         "Strong move (+14.7%)",
-        "Yahoo trending (#18)",
+        "Yahoo trending (#20)",
         "Closing strong",
         "Sector leader (Technology)"
       ],
@@ -148,7 +147,7 @@
       "is_active": true,
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950763839516.png",
       "weburl": "https://cipherdigital.com/",
-      "yahoo_trending_rank": 18,
+      "yahoo_trending_rank": 20,
       "earnings_info": {
         "upcoming": null,
         "recent": {
@@ -162,42 +161,41 @@
       "score_normalized": 62
     },
     {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corporation",
-      "sector": "Semiconductors",
-      "current_price": 132.82,
-      "change_pct": 2.2794,
-      "high": 134.39,
-      "low": 128.76,
-      "open": 129.96,
-      "prev_close": 129.86,
-      "score": 41,
+      "ticker": "VKTX",
+      "name": "Viking Therapeutics, Inc.",
+      "sector": "Biotechnology",
+      "current_price": 34.95,
+      "change_pct": 13.0702,
+      "high": 34.97,
+      "low": 30.665,
+      "open": 31.18,
+      "prev_close": 30.91,
+      "score": 43,
       "signals": [
-        "High volume",
-        "Moderate move (+2.3%)",
-        "Reddit chatter (#1, 1163 mentions)",
-        "Yahoo trending (#20)",
+        "Top gainer (+13.1%)",
+        "Strong move (+13.1%)",
+        "Yahoo trending (#8)",
         "Closing strong",
-        "Sector leader (Semiconductors)"
+        "Sector leader (Biotechnology)"
       ],
-      "reddit_mentions": 3,
-      "market_cap": 3200962015044.273,
-      "is_gainer": false,
-      "is_active": true,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/942959144056.png",
-      "weburl": "https://www.nvidia.com",
-      "yahoo_trending_rank": 20,
+      "reddit_mentions": 0,
+      "market_cap": 3478810000.0,
+      "is_gainer": true,
+      "is_active": false,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/VKTX.png",
+      "weburl": "https://vikingtherapeutics.com/",
+      "yahoo_trending_rank": 8,
       "earnings_info": {
         "upcoming": null,
         "recent": {
           "period": "2026-09-30",
-          "actual": 2.22,
-          "estimate": 2.14,
-          "beat": true,
-          "surprise_pct": 3.8
+          "actual": -1.55,
+          "estimate": -1.09,
+          "beat": false,
+          "surprise_pct": -42.6
         }
       },
-      "score_normalized": 58
+      "score_normalized": 61
     },
     {
       "ticker": "AVAV",
@@ -241,7 +239,7 @@
   "reddit_cards": [
     {
       "ticker": "AMZN",
-      "mentions": 4,
+      "mentions": 5,
       "name": "Amazon.com Inc",
       "sector": "Retail",
       "current_price": 257.55,
@@ -253,9 +251,9 @@
       "market_cap": 2784923534803.733,
       "score": 0,
       "signals": [
-        "News buzz (4 mentions)"
+        "News buzz (5 mentions)"
       ],
-      "reddit_mentions": 4,
+      "reddit_mentions": 5,
       "is_gainer": false,
       "is_active": false,
       "yahoo_trending_rank": null,
@@ -282,47 +280,6 @@
       "score_normalized": 0
     },
     {
-      "ticker": "NFLX",
-      "mentions": 3,
-      "name": "Netflix, Inc.",
-      "sector": "Media",
-      "current_price": 59.94,
-      "change_pct": 0.8073,
-      "high": 60.64,
-      "low": 59.11,
-      "open": 59.86,
-      "prev_close": 59.46,
-      "market_cap": 246133186952.1493,
-      "score": 0,
-      "signals": [
-        "News buzz (3 mentions)"
-      ],
-      "reddit_mentions": 3,
-      "is_gainer": false,
-      "is_active": false,
-      "yahoo_trending_rank": null,
-      "social": {
-        "reddit": 3,
-        "st_bull": 82,
-        "st_msgs": 30,
-        "sources": [
-          "Reddit",
-          "StockTwits"
-        ]
-      },
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 0.87,
-          "estimate": 0.84,
-          "beat": true,
-          "surprise_pct": 3.7
-        }
-      },
-      "score_normalized": 0
-    },
-    {
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
       "sector": "Semiconductors",
@@ -332,27 +289,27 @@
       "low": 128.76,
       "open": 129.96,
       "prev_close": 129.86,
-      "score": 41,
+      "score": 45,
       "signals": [
         "High volume",
         "Moderate move (+2.3%)",
-        "Reddit chatter (#1, 1163 mentions)",
-        "Yahoo trending (#20)",
+        "Reddit chatter (#1, 1155 mentions)",
+        "Yahoo trending (#6)",
         "Closing strong",
         "Sector leader (Semiconductors)"
       ],
-      "reddit_mentions": 3,
+      "reddit_mentions": 4,
       "market_cap": 3200962015044.273,
       "is_gainer": false,
       "is_active": true,
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/942959144056.png",
       "weburl": "https://www.nvidia.com",
-      "yahoo_trending_rank": 20,
-      "mentions": 3,
+      "yahoo_trending_rank": 6,
+      "mentions": 4,
       "social": {
-        "trend_pct": 25,
-        "reddit": 1163,
-        "st_bull": 68,
+        "trend_pct": 23,
+        "reddit": 1155,
+        "st_bull": 74,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -369,7 +326,49 @@
           "surprise_pct": 3.8
         }
       },
-      "score_normalized": 58
+      "score_normalized": 63
+    },
+    {
+      "ticker": "GOOG",
+      "mentions": 3,
+      "name": "Alphabet Inc.",
+      "sector": "Media",
+      "current_price": 278.59,
+      "change_pct": -0.5249,
+      "high": 280.96,
+      "low": 274.45,
+      "open": 280.04,
+      "prev_close": 280.06,
+      "market_cap": 3473546760000.0,
+      "score": 0,
+      "signals": [
+        "News buzz (3 mentions)"
+      ],
+      "reddit_mentions": 3,
+      "is_gainer": false,
+      "is_active": false,
+      "yahoo_trending_rank": null,
+      "social": {
+        "trend_pct": -19,
+        "reddit": 46,
+        "st_bull": 80,
+        "st_msgs": 30,
+        "sources": [
+          "Reddit",
+          "StockTwits"
+        ]
+      },
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 2.67,
+          "estimate": 3.11,
+          "beat": false,
+          "surprise_pct": -14.1
+        }
+      },
+      "score_normalized": 0
     },
     {
       "ticker": "AVGO",
@@ -385,9 +384,9 @@
       "is_active": false,
       "mentions": 219,
       "social": {
-        "trend_pct": 508,
+        "trend_pct": 421,
         "reddit": 219,
-        "st_bull": 85,
+        "st_bull": 89,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -418,10 +417,10 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 217,
+      "mentions": 218,
       "social": {
-        "trend_pct": 155,
-        "reddit": 217,
+        "trend_pct": 151,
+        "reddit": 218,
         "sources": [
           "Reddit"
         ]
@@ -477,8 +476,8 @@
       "name": "Broadcom Inc",
       "sector": "Semiconductors",
       "mentions": 219,
-      "prev": 36,
-      "trend_pct": 508,
+      "prev": 42,
+      "trend_pct": 421,
       "current_price": 316.37,
       "change_pct": 1.3876,
       "market_cap": 1510233327381.6003
@@ -487,9 +486,9 @@
       "ticker": "MU",
       "name": "Micron Technology, Inc.",
       "sector": "Semiconductors",
-      "mentions": 217,
-      "prev": 85,
-      "trend_pct": 155,
+      "mentions": 218,
+      "prev": 87,
+      "trend_pct": 151,
       "current_price": 739.08,
       "change_pct": 11.1148,
       "market_cap": 946712976535.7891
@@ -499,8 +498,8 @@
       "name": "iQIYI Inc",
       "sector": "Media",
       "mentions": 21,
-      "prev": 7,
-      "trend_pct": 200,
+      "prev": 6,
+      "trend_pct": 250,
       "current_price": 0.493,
       "change_pct": 16.9355,
       "market_cap": 406854442.0
@@ -888,7 +887,14 @@
             }
           ]
         },
-        "top_stocks": [],
+        "top_stocks": [
+          {
+            "ticker": "AGNC",
+            "name": "AGNC Investment Corp.",
+            "change_pct": 1.9659,
+            "price": 7.78
+          }
+        ],
         "rotation": 5
       },
       {
@@ -1253,20 +1259,43 @@
   },
   "reddit_feed": [
     {
-      "id": "bb1fc4f1ecbbc87b50a59144aecd47953f083c7dfc92a07ccef2b8abeef1bdf0",
-      "title": "Navan: 3 Key Takeaways for Long-Term Investors",
+      "id": "4860071e0533f916a88605325515cc2984c5b28b3ab61d4146d3dba5076e5a98",
+      "title": "WasabiCard Addresses Cross-Border Advertising Payments and Affiliate Settlements at Affiliate World Asia 2026",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "META",
+        "METAM",
+        "GOOG",
+        "GOOGL",
+        "GOOGM"
+      ],
+      "hours_ago": 0.2,
+      "url": "https://www.globenewswire.com/news-release/2026/12/10/3418845/0/en/wasabicard-addresses-cross-border-advertising-payments-and-affiliate-settlements-at-affiliate-world-asia-2026.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "GOOG"
+      ]
+    },
+    {
+      "id": "e93a0946bd9696e7080eba797fb0f94f0a1d3a2eddb66b7f41192e9dd1b49a56",
+      "title": "Broadcom CEO Hock Tan Just Delivered Great News for AI Investors",
       "subreddit": "The Motley Fool",
       "ups": 0,
       "tickers": [
-        "NAVN",
-        "UAL",
-        "NFLX"
+        "AVGO",
+        "NVDA",
+        "GOOG",
+        "GOOGL",
+        "GOOGM"
       ],
-      "hours_ago": 1.4,
-      "url": "https://www.fool.com/earnings/takeaways/2026/12/10/navan-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+      "hours_ago": 1.7,
+      "url": "https://www.fool.com/investing/2026/12/10/broadcom-ceo-hock-tan-just-delivered-great-news-for-ai-investors/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
-        "NFLX"
+        "AVGO",
+        "NVDA",
+        "GOOG"
       ]
     },
     {
@@ -1280,11 +1309,10 @@
         "MSFT",
         "AMZN"
       ],
-      "hours_ago": 1.5,
+      "hours_ago": 2.7,
       "url": "https://www.fool.com/investing/2026/12/10/bill-ackman-recently-bought-netflix-nflx-stock-should-you/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
-        "NFLX",
         "AMZN"
       ]
     },
@@ -1297,11 +1325,30 @@
         "SNPS",
         "AMZN"
       ],
-      "hours_ago": 2.7,
+      "hours_ago": 3.9,
       "url": "https://www.fool.com/earnings/takeaways/2026/12/09/synopsys-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
         "AMZN"
+      ]
+    },
+    {
+      "id": "959cf7e143cc52c6a97c8c4cc22ea570df96755e537e5f382412c6f7c54dc9ac",
+      "title": "Anthropic Is Public, but It's Still Losing Money. This 1 Profitable AI Stock Is the Safer Way to Play 2027.",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "ANT",
+        "GOOG",
+        "GOOGL",
+        "GOOGM",
+        "GOOGN"
+      ],
+      "hours_ago": 4.1,
+      "url": "https://www.fool.com/investing/2026/12/09/anthropic-is-public-but-its-still-losing-money-this-1-profitable-ai-stock-is-the-safer-way-to-play-2027/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "GOOG"
       ]
     },
     {
@@ -1312,28 +1359,11 @@
       "tickers": [
         "NVDA"
       ],
-      "hours_ago": 3.7,
+      "hours_ago": 5.0,
       "url": "https://www.fool.com/investing/2026/12/09/here-s-what-usd5-000-invested-in-nvidia-could-be-worth-by-the-end-of-2027/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
         "NVDA"
-      ]
-    },
-    {
-      "id": "a902311937c82f9cbe567cfa65fe4d86067fcb8ffabf7e1bd03bd4fdc7df3dee",
-      "title": "Why Navan Stock Surged Today",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "NAVN",
-        "UAL",
-        "NFLX"
-      ],
-      "hours_ago": 4.4,
-      "url": "https://www.fool.com/investing/2026/12/09/why-navan-stock-surged-today/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "NFLX"
       ]
     },
     {
@@ -1344,7 +1374,7 @@
       "tickers": [
         "AMZN"
       ],
-      "hours_ago": 4.5,
+      "hours_ago": 5.7,
       "url": "https://www.globenewswire.com/news-release/2026/12/10/3418808/0/en/free-christmas-3d-model-collection-unveiled-by-esun-and-shapr-3d-alongside-amazon-holiday-sale.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1361,48 +1391,12 @@
         "NVDA",
         "MU"
       ],
-      "hours_ago": 4.6,
+      "hours_ago": 5.9,
       "url": "https://www.fool.com/investing/2026/12/09/here-s-what-5-000-invested-in-anthropic-could-be-worth-by-the-end-of-2027/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
         "NVDA",
         "MU"
-      ]
-    },
-    {
-      "id": "e5284e1c81fc83d7aab940217118cde23efa2bca3e48036acedb07e41108e687",
-      "title": "3 AI Stocks to Buy With $1,000 Right Now Before 2027 Arrives",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "TSM",
-        "MU",
-        "NVDA",
-        "AMD",
-        "AVGO"
-      ],
-      "hours_ago": 6.3,
-      "url": "https://www.fool.com/investing/2026/12/09/3-ai-stocks-to-buy-with-usd1-000-right-now-before-2027-arrives/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "MU",
-        "NVDA",
-        "AVGO"
-      ]
-    },
-    {
-      "id": "9be6e549ce49d4532beb221d1596fcc1f113b6c0e2aee7ba7c9e3cedcf7b1c35",
-      "title": "Is Amazon Stock a Buy After AWS re:Invent?",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "AMZN"
-      ],
-      "hours_ago": 6.3,
-      "url": "https://www.fool.com/investing/2026/12/09/is-amazon-stock-a-buy-after-aws-re-invent/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "AMZN"
       ]
     }
   ]
