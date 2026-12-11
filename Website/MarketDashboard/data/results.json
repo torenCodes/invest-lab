@@ -1,13 +1,50 @@
 {
-  "scan_time": "2026-12-11T08:35:11.960845+00:00",
+  "scan_time": "2026-12-11T09:41:27.580421+00:00",
   "next_scan_info": "Weekdays 9:35am, 11:30am & 1:30pm ET",
-  "total_scanned": 65,
+  "total_scanned": 64,
   "universe_source": "Yahoo screener (custom): gainers + most active",
   "social_sources": {
     "apewisdom": 100,
-    "stocktwits_trending": 28
+    "stocktwits_trending": 27
   },
   "day_trades": [
+    {
+      "ticker": "SKYD",
+      "name": "Skydance Corporation",
+      "sector": "Media",
+      "current_price": 6.93,
+      "change_pct": 7.4419,
+      "high": 7.07,
+      "low": 6.495,
+      "open": 6.5,
+      "prev_close": 6.45,
+      "score": 43,
+      "signals": [
+        "Top gainer (+7.4%)",
+        "Strong move (+7.4%)",
+        "Yahoo trending (#10)",
+        "Closing strong",
+        "Sector leader (Media)"
+      ],
+      "reddit_mentions": 0,
+      "market_cap": 34956462577.17209,
+      "is_gainer": true,
+      "is_active": false,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/5090705090.png",
+      "weburl": "https://www.skydance.com",
+      "yahoo_trending_rank": 10,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 0.45,
+          "estimate": -0.05,
+          "beat": true,
+          "surprise_pct": 953.9
+        }
+      },
+      "score_normalized": 61
+    },
     {
       "ticker": "VKTX",
       "name": "Viking Therapeutics, Inc.",
@@ -18,13 +55,11 @@
       "low": 34.19,
       "open": 34.85,
       "prev_close": 34.95,
-      "score": 52,
+      "score": 41,
       "signals": [
         "Top gainer (+15.6%)",
         "Strong move (+15.6%)",
-        "StockTwits trending (#23)",
-        "Yahoo trending (#16)",
-        "Unusual volume (Finviz)",
+        "StockTwits trending (#4)",
         "Closing strong",
         "Sector leader (Biotechnology)"
       ],
@@ -34,7 +69,7 @@
       "is_active": false,
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/VKTX.png",
       "weburl": "https://vikingtherapeutics.com/",
-      "yahoo_trending_rank": 16,
+      "yahoo_trending_rank": null,
       "earnings_info": {
         "upcoming": null,
         "recent": {
@@ -45,7 +80,7 @@
           "surprise_pct": -42.6
         }
       },
-      "score_normalized": 73
+      "score_normalized": 58
     },
     {
       "ticker": "PL",
@@ -57,13 +92,12 @@
       "low": 11.83,
       "open": 12.01,
       "prev_close": 11.82,
-      "score": 48,
+      "score": 36,
       "signals": [
         "Top gainer (+4.6%)",
         "Good move (+4.6%)",
         "Reddit chatter (#34, 20 mentions)",
-        "Yahoo trending (#10)",
-        "Unusual volume (Finviz)",
+        "Yahoo trending (#14)",
         "Sector leader (Professional Services)"
       ],
       "reddit_mentions": 0,
@@ -72,7 +106,7 @@
       "is_active": false,
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950799037656.png",
       "weburl": "https://www.planet.com/",
-      "yahoo_trending_rank": 10,
+      "yahoo_trending_rank": 14,
       "earnings_info": {
         "upcoming": null,
         "recent": {
@@ -83,81 +117,7 @@
           "surprise_pct": 180.3
         }
       },
-      "score_normalized": 68
-    },
-    {
-      "ticker": "BIOA",
-      "name": "BioAge Labs, Inc.",
-      "sector": "Pharmaceuticals",
-      "current_price": 6.77,
-      "change_pct": 26.5421,
-      "high": 7.41,
-      "low": 5.56,
-      "open": 5.56,
-      "prev_close": 5.35,
-      "score": 39,
-      "signals": [
-        "Top gainer (+26.5%)",
-        "Strong move (+26.5%)",
-        "Unusual volume (Finviz)",
-        "Closing strong",
-        "Sector leader (Pharmaceuticals)"
-      ],
-      "reddit_mentions": 0,
-      "market_cap": 311139090.55514014,
-      "is_gainer": true,
-      "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950567296806.png",
-      "weburl": "https://bioagelabs.com",
-      "yahoo_trending_rank": null,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": -0.73,
-          "estimate": -0.64,
-          "beat": false,
-          "surprise_pct": -13.4
-        }
-      },
-      "score_normalized": 55
-    },
-    {
-      "ticker": "SKYD",
-      "name": "Skydance Corporation",
-      "sector": "Media",
-      "current_price": 6.93,
-      "change_pct": 7.4419,
-      "high": 7.07,
-      "low": 6.495,
-      "open": 6.5,
-      "prev_close": 6.45,
-      "score": 39,
-      "signals": [
-        "Top gainer (+7.4%)",
-        "Strong move (+7.4%)",
-        "Yahoo trending (#11)",
-        "Closing strong",
-        "Sector leader (Media)"
-      ],
-      "reddit_mentions": 0,
-      "market_cap": 34956462577.17209,
-      "is_gainer": true,
-      "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/5090705090.png",
-      "weburl": "https://www.skydance.com",
-      "yahoo_trending_rank": 11,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 0.45,
-          "estimate": -0.05,
-          "beat": true,
-          "surprise_pct": 953.9
-        }
-      },
-      "score_normalized": 55
+      "score_normalized": 51
     },
     {
       "ticker": "VNDA",
@@ -169,12 +129,11 @@
       "low": 5.42,
       "open": 5.98,
       "prev_close": 4.27,
-      "score": 36,
+      "score": 33,
       "signals": [
         "Top gainer (+31.5%)",
         "Strong move (+31.5%)",
-        "StockTwits trending (#12)",
-        "Unusual volume (Finviz)"
+        "StockTwits trending (#3)"
       ],
       "reddit_mentions": 0,
       "market_cap": 229180000.0,
@@ -193,50 +152,80 @@
           "surprise_pct": 46.8
         }
       },
-      "score_normalized": 51
+      "score_normalized": 46
     },
     {
-      "ticker": "GLUE",
-      "name": "Monte Rosa Therapeutics, Inc.",
-      "sector": "Biotechnology",
-      "current_price": 11.11,
-      "change_pct": 15.0104,
-      "high": 11.78,
-      "low": 10.16,
-      "open": 10.16,
-      "prev_close": 9.66,
-      "score": 34,
+      "ticker": "AIOK",
+      "name": "AI OKTO CORP.",
+      "sector": "N/A",
+      "current_price": 5.69,
+      "change_pct": 30.2059,
+      "high": 5.9,
+      "low": 4.32,
+      "open": 4.32,
+      "prev_close": 4.37,
+      "score": 31,
       "signals": [
-        "Top gainer (+15.0%)",
-        "Strong move (+15.0%)",
-        "Unusual volume (Finviz)",
-        "Closing strong"
+        "Top gainer (+30.2%)",
+        "Strong move (+30.2%)",
+        "Closing strong",
+        "Sector leader (N/A)"
       ],
       "reddit_mentions": 0,
-      "market_cap": 949350807.6677017,
+      "market_cap": 104410000.0,
       "is_gainer": true,
       "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950769468586.png",
-      "weburl": "https://www.monterosatx.com/",
+      "logo": "",
+      "weburl": "https://www.aiokto.com",
+      "yahoo_trending_rank": null,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": null
+      },
+      "score_normalized": 44
+    },
+    {
+      "ticker": "ANTX",
+      "name": "AN2 Therapeutics Inc",
+      "sector": "Pharmaceuticals",
+      "current_price": 6.02,
+      "change_pct": 7.5,
+      "high": 6.285,
+      "low": 5.5,
+      "open": 5.6,
+      "prev_close": 5.6,
+      "score": 31,
+      "signals": [
+        "Top gainer (+7.5%)",
+        "Strong move (+7.5%)",
+        "Closing strong",
+        "Sector leader (Pharmaceuticals)"
+      ],
+      "reddit_mentions": 0,
+      "market_cap": 228420764.4,
+      "is_gainer": true,
+      "is_active": false,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950630397286.png",
+      "weburl": "https://www.an2therapeutics.com/",
       "yahoo_trending_rank": null,
       "earnings_info": {
         "upcoming": null,
         "recent": {
           "period": "2026-09-30",
-          "actual": 0.03,
-          "estimate": -0.3,
+          "actual": -0.17,
+          "estimate": -0.2,
           "beat": true,
-          "surprise_pct": 110.1
+          "surprise_pct": 16.7
         }
       },
-      "score_normalized": 48
+      "score_normalized": 44
     }
   ],
   "buzz_source": "news",
   "reddit_cards": [
     {
       "ticker": "NVDA",
-      "mentions": 3,
+      "mentions": 4,
       "name": "NVIDIA Corporation",
       "sector": "Semiconductors",
       "current_price": 125.57,
@@ -248,16 +237,16 @@
       "market_cap": 3026237166878.9565,
       "score": 0,
       "signals": [
-        "News buzz (3 mentions)"
+        "News buzz (4 mentions)"
       ],
-      "reddit_mentions": 3,
+      "reddit_mentions": 4,
       "is_gainer": false,
       "is_active": false,
       "yahoo_trending_rank": null,
       "social": {
-        "trend_pct": -7,
-        "reddit": 1077,
-        "st_bull": 85,
+        "trend_pct": -6,
+        "reddit": 1094,
+        "st_bull": 88,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -312,29 +301,65 @@
       "score_normalized": 0
     },
     {
-      "ticker": "MU",
+      "ticker": "GOOG",
       "mentions": 2,
-      "name": "Micron Technology, Inc.",
-      "sector": "Semiconductors",
-      "current_price": 709.77,
-      "change_pct": -3.9657,
-      "high": 776.73,
-      "low": 705,
-      "open": 725.605,
-      "prev_close": 739.08,
-      "market_cap": 909168777709.7661,
+      "name": "Alphabet Inc.",
+      "sector": "Media",
+      "current_price": 268.34,
+      "change_pct": -3.6792,
+      "high": 278.45,
+      "low": 267.1,
+      "open": 275.5,
+      "prev_close": 278.59,
+      "market_cap": 3343722120000.0,
       "score": 0,
       "signals": [
-        "News buzz (2 mentions)"
+        "News buzz (2 mentions)",
+        "Yahoo trending (#6)"
       ],
       "reddit_mentions": 2,
       "is_gainer": false,
       "is_active": false,
-      "yahoo_trending_rank": null,
+      "yahoo_trending_rank": 6,
+      "social": {
+        "trend_pct": 42,
+        "reddit": 64,
+        "st_bull": 57,
+        "st_msgs": 30,
+        "sources": [
+          "Reddit",
+          "StockTwits"
+        ]
+      },
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 2.67,
+          "estimate": 3.11,
+          "beat": false,
+          "surprise_pct": -14.1
+        }
+      },
+      "score_normalized": 0
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "sector": "Semiconductors",
+      "current_price": 709.77,
+      "change_pct": -3.9657,
+      "market_cap": 909168777709.7661,
+      "score": 0,
+      "signals": [],
+      "reddit_mentions": 0,
+      "is_gainer": false,
+      "is_active": false,
+      "mentions": 144,
       "social": {
         "trend_pct": -34,
         "reddit": 144,
-        "st_bull": 80,
+        "st_bull": 100,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -365,15 +390,12 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 99,
+      "mentions": 97,
       "social": {
-        "trend_pct": 141,
-        "reddit": 99,
-        "st_bull": 41,
-        "st_msgs": 30,
+        "trend_pct": 126,
+        "reddit": 97,
         "sources": [
-          "Reddit",
-          "StockTwits"
+          "Reddit"
         ]
       },
       "earnings_info": {
@@ -384,38 +406,6 @@
           "estimate": 0.27,
           "beat": false,
           "surprise_pct": -1.0
-        }
-      },
-      "score_normalized": 0
-    },
-    {
-      "ticker": "AMD",
-      "name": "Advanced Micro Devices, Inc.",
-      "sector": "Semiconductors",
-      "current_price": 407.45,
-      "change_pct": -6.943,
-      "market_cap": 668253571662.6724,
-      "score": 0,
-      "signals": [],
-      "reddit_mentions": 0,
-      "is_gainer": false,
-      "is_active": false,
-      "mentions": 78,
-      "social": {
-        "trend_pct": 37,
-        "reddit": 78,
-        "sources": [
-          "Reddit"
-        ]
-      },
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 2.09,
-          "estimate": 1.97,
-          "beat": true,
-          "surprise_pct": 6.1
         }
       },
       "score_normalized": 0
@@ -432,10 +422,10 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 77,
+      "mentions": 80,
       "social": {
-        "trend_pct": -65,
-        "reddit": 77,
+        "trend_pct": -63,
+        "reddit": 80,
         "sources": [
           "Reddit"
         ]
@@ -1184,6 +1174,40 @@
   },
   "reddit_feed": [
     {
+      "id": "5014175b92ce4da670312e2d22d09f8f010f6dae32b63b6dbccd178a98e4791b",
+      "title": "2 Unstoppable AI Stocks to Buy After the Nasdaq Correction",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "GOOG",
+        "GOOGL",
+        "GOOGM",
+        "GOOGN",
+        "TSM"
+      ],
+      "hours_ago": 0.8,
+      "url": "https://www.fool.com/investing/2026/12/11/2-unstoppable-ai-stocks-buy-after-nasdaq-correction/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "GOOG"
+      ]
+    },
+    {
+      "id": "7743f235de86215115cd176feb0345120acb6d6cb4b7afc27bbc067fcb3c474c",
+      "title": "How Risky Is Nvidia Stock Right Now?",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "NVDA"
+      ],
+      "hours_ago": 0.9,
+      "url": "https://www.fool.com/investing/2026/12/11/how-risky-is-nvidia-stock-right-now/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "NVDA"
+      ]
+    },
+    {
       "id": "d07708e72e9b445538b63c106a1bb25782ac6ba11063ca15de26519404999bca",
       "title": "Nvidia Stock Is Down 47% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028.",
       "subreddit": "The Motley Fool",
@@ -1191,7 +1215,7 @@
       "tickers": [
         "NVDA"
       ],
-      "hours_ago": 1.4,
+      "hours_ago": 2.5,
       "url": "https://www.fool.com/investing/2026/12/11/nvidia-stock-is-down-40-from-its-high-history-suggests-a-5000-investment-now-will-be-worth-this-much-by-2028/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1206,7 +1230,7 @@
       "tickers": [
         "MU"
       ],
-      "hours_ago": 1.8,
+      "hours_ago": 2.9,
       "url": "https://www.fool.com/investing/2026/12/11/is-micron-stock-a-buy-after-its-11-jump/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1223,7 +1247,7 @@
         "TENX",
         "YRD"
       ],
-      "hours_ago": 4.1,
+      "hours_ago": 5.2,
       "url": "https://www.globenewswire.com/news-release/2026/12/11/3419724/32719/en/robbins-llp-reminds-eg-investors-of-the-december-28-2026-lead-plaintiff-deadline-in-the-everest-group-ltd-class-action-contact-the-firm-for-information.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1240,7 +1264,7 @@
         "EG",
         "YRD"
       ],
-      "hours_ago": 4.2,
+      "hours_ago": 5.3,
       "url": "https://www.globenewswire.com/news-release/2026/12/11/3419723/32719/en/robbins-llp-reminds-tenx-investors-of-the-december-28-2026-lead-plaintiff-deadline-in-the-tenax-therapeutics-inc-securities-class-action-contact-the-firm-for-information.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1255,7 +1279,7 @@
       "tickers": [
         "YRD"
       ],
-      "hours_ago": 4.2,
+      "hours_ago": 5.3,
       "url": "https://www.globenewswire.com/news-release/2026/12/11/3419722/32719/en/robbins-llp-reminds-yrd-investors-of-the-december-28-2026-lead-plaintiff-deadline-in-the-yiren-digital-ltd-class-action-contact-the-firm-for-information.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1274,11 +1298,12 @@
         "GOOG",
         "GOOGL"
       ],
-      "hours_ago": 5.6,
+      "hours_ago": 6.7,
       "url": "https://www.fool.com/investing/2026/12/10/as-tesla-spacex-merger-talks-end-only-one-of-the-stocks-is-a-buy/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
-        "NVDA"
+        "NVDA",
+        "GOOG"
       ]
     },
     {
@@ -1292,29 +1317,11 @@
         "MBLY",
         "CDNS"
       ],
-      "hours_ago": 6.6,
+      "hours_ago": 7.7,
       "url": "https://www.globenewswire.com/news-release/2026/12/11/3419715/14450/en/micron-first-to-ship-automotive-grade-lpddr6-accelerating-ai-at-the-intelligent-edge.html",
       "is_news": true,
       "confirmed_tickers": [
         "MU"
-      ]
-    },
-    {
-      "id": "0e19d4d1fe420289e8d27444efeabd9b8859f2b139e18c09a033637aac192cb9",
-      "title": "If You'd Invested $10,000 in QQQ 10 Years Ago, Here's How Much You'd Have Today",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "QQQ",
-        "NVDA",
-        "AAPL",
-        "MSFT"
-      ],
-      "hours_ago": 7.3,
-      "url": "https://www.fool.com/investing/2026/12/10/if-you-d-invested-10000-in-qqq-10-years-ago-heres-how-much-you-d-have-today/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "NVDA"
       ]
     }
   ]
