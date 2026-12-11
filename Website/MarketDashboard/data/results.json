@@ -1,11 +1,11 @@
 {
-  "scan_time": "2026-12-11T06:50:28.329764+00:00",
+  "scan_time": "2026-12-11T07:41:22.382402+00:00",
   "next_scan_info": "Weekdays 9:35am, 11:30am & 1:30pm ET",
   "total_scanned": 64,
   "universe_source": "Yahoo screener (custom): gainers + most active",
   "social_sources": {
     "apewisdom": 100,
-    "stocktwits_trending": 27
+    "stocktwits_trending": 26
   },
   "day_trades": [
     {
@@ -18,12 +18,12 @@
       "low": 34.19,
       "open": 34.85,
       "prev_close": 34.95,
-      "score": 52,
+      "score": 57,
       "signals": [
         "Top gainer (+15.6%)",
         "Strong move (+15.6%)",
-        "StockTwits trending (#26)",
-        "Yahoo trending (#14)",
+        "StockTwits trending (#7)",
+        "Yahoo trending (#16)",
         "Unusual volume (Finviz)",
         "Closing strong",
         "Sector leader (Biotechnology)"
@@ -34,7 +34,7 @@
       "is_active": false,
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/VKTX.png",
       "weburl": "https://vikingtherapeutics.com/",
-      "yahoo_trending_rank": 14,
+      "yahoo_trending_rank": 16,
       "earnings_info": {
         "upcoming": null,
         "recent": {
@@ -45,7 +45,7 @@
           "surprise_pct": -42.6
         }
       },
-      "score_normalized": 73
+      "score_normalized": 80
     },
     {
       "ticker": "PL",
@@ -57,12 +57,12 @@
       "low": 11.83,
       "open": 12.01,
       "prev_close": 11.82,
-      "score": 48,
+      "score": 44,
       "signals": [
         "Top gainer (+4.6%)",
         "Good move (+4.6%)",
         "Reddit chatter (#34, 20 mentions)",
-        "Yahoo trending (#9)",
+        "Yahoo trending (#11)",
         "Unusual volume (Finviz)",
         "Sector leader (Professional Services)"
       ],
@@ -72,7 +72,7 @@
       "is_active": false,
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950799037656.png",
       "weburl": "https://www.planet.com/",
-      "yahoo_trending_rank": 9,
+      "yahoo_trending_rank": 11,
       "earnings_info": {
         "upcoming": null,
         "recent": {
@@ -83,7 +83,7 @@
           "surprise_pct": 180.3
         }
       },
-      "score_normalized": 68
+      "score_normalized": 62
     },
     {
       "ticker": "BIOA",
@@ -136,7 +136,7 @@
       "signals": [
         "Top gainer (+7.4%)",
         "Strong move (+7.4%)",
-        "Yahoo trending (#11)",
+        "Yahoo trending (#12)",
         "Closing strong",
         "Sector leader (Media)"
       ],
@@ -146,7 +146,7 @@
       "is_active": false,
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/5090705090.png",
       "weburl": "https://www.skydance.com",
-      "yahoo_trending_rank": 11,
+      "yahoo_trending_rank": 12,
       "earnings_info": {
         "upcoming": null,
         "recent": {
@@ -264,6 +264,48 @@
       "score_normalized": 0
     },
     {
+      "ticker": "MU",
+      "mentions": 2,
+      "name": "Micron Technology, Inc.",
+      "sector": "Semiconductors",
+      "current_price": 709.77,
+      "change_pct": -3.9657,
+      "high": 776.73,
+      "low": 705,
+      "open": 725.605,
+      "prev_close": 739.08,
+      "market_cap": 909168777709.7661,
+      "score": 0,
+      "signals": [
+        "News buzz (2 mentions)"
+      ],
+      "reddit_mentions": 2,
+      "is_gainer": false,
+      "is_active": false,
+      "yahoo_trending_rank": null,
+      "social": {
+        "trend_pct": -34,
+        "reddit": 142,
+        "st_bull": 82,
+        "st_msgs": 30,
+        "sources": [
+          "Reddit",
+          "StockTwits"
+        ]
+      },
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 33.42,
+          "estimate": 32.56,
+          "beat": true,
+          "surprise_pct": 2.6
+        }
+      },
+      "score_normalized": 0
+    },
+    {
       "ticker": "EG",
       "mentions": 2,
       "name": "Everest Group, Ltd.",
@@ -305,47 +347,6 @@
       "score_normalized": 0
     },
     {
-      "ticker": "TENX",
-      "mentions": 2,
-      "name": "Tenax Therapeutics Inc",
-      "sector": "Biotechnology",
-      "current_price": 1.08,
-      "change_pct": -6.8966,
-      "high": 1.19,
-      "low": 1.08,
-      "open": 1.15,
-      "prev_close": 1.16,
-      "market_cap": 49179364.137931034,
-      "score": 0,
-      "signals": [
-        "News buzz (2 mentions)"
-      ],
-      "reddit_mentions": 2,
-      "is_gainer": false,
-      "is_active": false,
-      "yahoo_trending_rank": null,
-      "social": {
-        "reddit": 2,
-        "st_bull": 100,
-        "st_msgs": 30,
-        "sources": [
-          "Reddit",
-          "StockTwits"
-        ]
-      },
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": -0.31,
-          "estimate": -0.37,
-          "beat": true,
-          "surprise_pct": 15.6
-        }
-      },
-      "score_normalized": 0
-    },
-    {
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
       "sector": "Semiconductors",
@@ -357,11 +358,11 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 1072,
+      "mentions": 1075,
       "social": {
-        "trend_pct": -8,
-        "reddit": 1072,
-        "st_bull": 62,
+        "trend_pct": -7,
+        "reddit": 1075,
+        "st_bull": 41,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -381,38 +382,6 @@
       "score_normalized": 0
     },
     {
-      "ticker": "MU",
-      "name": "Micron Technology, Inc.",
-      "sector": "Semiconductors",
-      "current_price": 709.77,
-      "change_pct": -3.9657,
-      "market_cap": 909168777709.7661,
-      "score": 0,
-      "signals": [],
-      "reddit_mentions": 0,
-      "is_gainer": false,
-      "is_active": false,
-      "mentions": 138,
-      "social": {
-        "trend_pct": -37,
-        "reddit": 138,
-        "sources": [
-          "Reddit"
-        ]
-      },
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 33.42,
-          "estimate": 32.56,
-          "beat": true,
-          "surprise_pct": 2.6
-        }
-      },
-      "score_normalized": 0
-    },
-    {
       "ticker": "GME",
       "name": "GameStop Corp.",
       "sector": "Retail",
@@ -424,10 +393,10 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 93,
+      "mentions": 98,
       "social": {
-        "trend_pct": 127,
-        "reddit": 93,
+        "trend_pct": 139,
+        "reddit": 98,
         "sources": [
           "Reddit"
         ]
@@ -440,6 +409,38 @@
           "estimate": 0.27,
           "beat": false,
           "surprise_pct": -1.0
+        }
+      },
+      "score_normalized": 0
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc",
+      "sector": "Semiconductors",
+      "current_price": 322.66,
+      "change_pct": 1.9882,
+      "market_cap": 1540259394216.478,
+      "score": 0,
+      "signals": [],
+      "reddit_mentions": 0,
+      "is_gainer": false,
+      "is_active": false,
+      "mentions": 78,
+      "social": {
+        "trend_pct": -64,
+        "reddit": 78,
+        "sources": [
+          "Reddit"
+        ]
+      },
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 3.32,
+          "estimate": 3.3,
+          "beat": true,
+          "surprise_pct": 0.6
         }
       },
       "score_normalized": 0
@@ -1176,6 +1177,21 @@
   },
   "reddit_feed": [
     {
+      "id": "71e0b91587a0000f7c606c28351484cd9716ee1e191a38d96e0eb015adf5bf56",
+      "title": "Is Micron Stock a Buy After Its 11% Jump?",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "MU"
+      ],
+      "hours_ago": 0.9,
+      "url": "https://www.fool.com/investing/2026/12/11/is-micron-stock-a-buy-after-its-11-jump/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "MU"
+      ]
+    },
+    {
       "id": "4728ca0360cef58152477cb52384a7bc98be82402b96b1bfdf7e04e4d2d2854c",
       "title": "Robbins LLP Reminds EG Investors of the December 28, 2026 Lead Plaintiff Deadline in the Everest Group, Ltd. Class Actio",
       "subreddit": "GlobeNewswire Inc.",
@@ -1185,12 +1201,11 @@
         "TENX",
         "YRD"
       ],
-      "hours_ago": 2.4,
+      "hours_ago": 3.2,
       "url": "https://www.globenewswire.com/news-release/2026/12/11/3419724/32719/en/robbins-llp-reminds-eg-investors-of-the-december-28-2026-lead-plaintiff-deadline-in-the-everest-group-ltd-class-action-contact-the-firm-for-information.html",
       "is_news": true,
       "confirmed_tickers": [
         "EG",
-        "TENX",
         "YRD"
       ]
     },
@@ -1204,11 +1219,10 @@
         "EG",
         "YRD"
       ],
-      "hours_ago": 2.5,
+      "hours_ago": 3.3,
       "url": "https://www.globenewswire.com/news-release/2026/12/11/3419723/32719/en/robbins-llp-reminds-tenx-investors-of-the-december-28-2026-lead-plaintiff-deadline-in-the-tenax-therapeutics-inc-securities-class-action-contact-the-firm-for-information.html",
       "is_news": true,
       "confirmed_tickers": [
-        "TENX",
         "EG",
         "YRD"
       ]
@@ -1221,7 +1235,7 @@
       "tickers": [
         "YRD"
       ],
-      "hours_ago": 2.5,
+      "hours_ago": 3.3,
       "url": "https://www.globenewswire.com/news-release/2026/12/11/3419722/32719/en/robbins-llp-reminds-yrd-investors-of-the-december-28-2026-lead-plaintiff-deadline-in-the-yiren-digital-ltd-class-action-contact-the-firm-for-information.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1240,7 +1254,7 @@
         "GOOG",
         "GOOGL"
       ],
-      "hours_ago": 3.8,
+      "hours_ago": 4.7,
       "url": "https://www.fool.com/investing/2026/12/10/as-tesla-spacex-merger-talks-end-only-one-of-the-stocks-is-a-buy/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1258,7 +1272,7 @@
         "MBLY",
         "CDNS"
       ],
-      "hours_ago": 4.8,
+      "hours_ago": 5.7,
       "url": "https://www.globenewswire.com/news-release/2026/12/11/3419715/14450/en/micron-first-to-ship-automotive-grade-lpddr6-accelerating-ai-at-the-intelligent-edge.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1276,7 +1290,7 @@
         "AAPL",
         "MSFT"
       ],
-      "hours_ago": 5.6,
+      "hours_ago": 6.4,
       "url": "https://www.fool.com/investing/2026/12/10/if-you-d-invested-10000-in-qqq-10-years-ago-heres-how-much-you-d-have-today/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
