@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-12T08:52:01.495094+00:00",
+  "scan_time": "2026-12-12T10:05:09.755317+00:00",
   "next_scan_info": "Weekdays 9:35am, 11:30am & 1:30pm ET",
   "total_scanned": 63,
   "universe_source": "Yahoo screener (custom): gainers + most active",
@@ -8,44 +8,6 @@
     "stocktwits_trending": 23
   },
   "day_trades": [
-    {
-      "ticker": "AAL",
-      "name": "American Airlines Group Inc.",
-      "sector": "Airlines",
-      "current_price": 12.92,
-      "change_pct": 9.3063,
-      "high": 13.07,
-      "low": 12.26,
-      "open": 12.45,
-      "prev_close": 11.82,
-      "score": 48,
-      "signals": [
-        "Top gainer (+9.3%)",
-        "High volume",
-        "Strong move (+9.3%)",
-        "Yahoo trending (#4)",
-        "Closing strong",
-        "Sector leader (Airlines)"
-      ],
-      "reddit_mentions": 1,
-      "market_cap": 8561029613.228426,
-      "is_gainer": true,
-      "is_active": true,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/AAL.png",
-      "weburl": "https://americanairlines.gcs-web.com/",
-      "yahoo_trending_rank": 4,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": -0.28,
-          "estimate": -0.35,
-          "beat": true,
-          "surprise_pct": 20.5
-        }
-      },
-      "score_normalized": 68
-    },
     {
       "ticker": "RIVN",
       "name": "Rivian Automotive, Inc.",
@@ -61,7 +23,7 @@
         "Top gainer (+8.8%)",
         "High volume",
         "Strong move (+8.8%)",
-        "Yahoo trending (#10)",
+        "Yahoo trending (#7)",
         "Closing strong",
         "Sector leader (Automobiles)"
       ],
@@ -71,7 +33,7 @@
       "is_active": true,
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950373444066.png",
       "weburl": "https://rivian.com/",
-      "yahoo_trending_rank": 10,
+      "yahoo_trending_rank": 7,
       "earnings_info": {
         "upcoming": null,
         "recent": {
@@ -99,17 +61,17 @@
         "High volume",
         "Good move (+4.0%)",
         "Reddit chatter (#17, 31 mentions)",
-        "Yahoo trending (#11)",
+        "Yahoo trending (#16)",
         "Closing strong",
         "Sector leader (Telecommunication)"
       ],
-      "reddit_mentions": 3,
+      "reddit_mentions": 4,
       "market_cap": 1965994770457.42,
       "is_gainer": false,
       "is_active": true,
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/SPCX.png",
       "weburl": "https://www.spacex.com",
-      "yahoo_trending_rank": 11,
+      "yahoo_trending_rank": 16,
       "earnings_info": {
         "upcoming": null,
         "recent": {
@@ -197,6 +159,43 @@
       "score_normalized": 55
     },
     {
+      "ticker": "AAL",
+      "name": "American Airlines Group Inc.",
+      "sector": "Airlines",
+      "current_price": 12.92,
+      "change_pct": 9.3063,
+      "high": 13.07,
+      "low": 12.26,
+      "open": 12.45,
+      "prev_close": 11.82,
+      "score": 36,
+      "signals": [
+        "Top gainer (+9.3%)",
+        "High volume",
+        "Strong move (+9.3%)",
+        "Closing strong",
+        "Sector leader (Airlines)"
+      ],
+      "reddit_mentions": 1,
+      "market_cap": 8561029613.228426,
+      "is_gainer": true,
+      "is_active": true,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/AAL.png",
+      "weburl": "https://americanairlines.gcs-web.com/",
+      "yahoo_trending_rank": null,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": -0.28,
+          "estimate": -0.35,
+          "beat": true,
+          "surprise_pct": 20.5
+        }
+      },
+      "score_normalized": 51
+    },
+    {
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
       "sector": "Semiconductors",
@@ -210,7 +209,7 @@
       "signals": [
         "High volume",
         "Moderate move (+1.6%)",
-        "Reddit chatter (#1, 567 mentions)",
+        "Reddit chatter (#1, 538 mentions)",
         "Closing strong",
         "Sector leader (Semiconductors)"
       ],
@@ -238,7 +237,7 @@
   "reddit_cards": [
     {
       "ticker": "GOOG",
-      "mentions": 4,
+      "mentions": 5,
       "name": "Alphabet Inc.",
       "sector": "Media",
       "current_price": 264.8,
@@ -250,9 +249,9 @@
       "market_cap": 3305241900000.0005,
       "score": 0,
       "signals": [
-        "News buzz (4 mentions)"
+        "News buzz (5 mentions)"
       ],
-      "reddit_mentions": 4,
+      "reddit_mentions": 5,
       "is_gainer": false,
       "is_active": false,
       "yahoo_trending_rank": null,
@@ -280,7 +279,7 @@
     },
     {
       "ticker": "GOOGL",
-      "mentions": 4,
+      "mentions": 5,
       "name": "Alphabet Inc.",
       "sector": "Media",
       "current_price": 268.85,
@@ -292,15 +291,15 @@
       "market_cap": 3305241900000.0005,
       "score": 0,
       "signals": [
-        "News buzz (4 mentions)"
+        "News buzz (5 mentions)"
       ],
-      "reddit_mentions": 4,
+      "reddit_mentions": 5,
       "is_gainer": false,
       "is_active": false,
       "yahoo_trending_rank": null,
       "social": {
-        "trend_pct": 49,
-        "reddit": 76,
+        "trend_pct": 45,
+        "reddit": 74,
         "st_bull": 57,
         "st_msgs": 30,
         "sources": [
@@ -322,7 +321,7 @@
     },
     {
       "ticker": "GOOGM",
-      "mentions": 4,
+      "mentions": 5,
       "name": "Alphabet Inc.",
       "sector": "Media",
       "current_price": 40.38,
@@ -334,14 +333,14 @@
       "market_cap": 3305241900000.0005,
       "score": 0,
       "signals": [
-        "News buzz (4 mentions)"
+        "News buzz (5 mentions)"
       ],
-      "reddit_mentions": 4,
+      "reddit_mentions": 5,
       "is_gainer": false,
       "is_active": false,
       "yahoo_trending_rank": null,
       "social": {
-        "reddit": 4,
+        "reddit": 5,
         "st_bull": 50,
         "st_msgs": 4,
         "sources": [
@@ -375,7 +374,7 @@
       "signals": [
         "High volume",
         "Moderate move (+1.6%)",
-        "Reddit chatter (#1, 567 mentions)",
+        "Reddit chatter (#1, 538 mentions)",
         "Closing strong",
         "Sector leader (Semiconductors)"
       ],
@@ -386,11 +385,11 @@
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/942959144056.png",
       "weburl": "https://www.nvidia.com",
       "yahoo_trending_rank": null,
-      "mentions": 567,
+      "mentions": 538,
       "social": {
-        "trend_pct": -47,
-        "reddit": 567,
-        "st_bull": 83,
+        "trend_pct": -51,
+        "reddit": 538,
+        "st_bull": 72,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -421,10 +420,10 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 113,
+      "mentions": 112,
       "social": {
         "trend_pct": -22,
-        "reddit": 113,
+        "reddit": 112,
         "sources": [
           "Reddit"
         ]
@@ -458,7 +457,7 @@
       "is_active": false,
       "mentions": 60,
       "social": {
-        "trend_pct": -15,
+        "trend_pct": -13,
         "reddit": 60,
         "sources": [
           "Reddit"
@@ -1219,6 +1218,27 @@
   },
   "reddit_feed": [
     {
+      "id": "e2fcc59ba3bbc0aadc97875722ef3364562626c08510d341e4715339dc37d9f0",
+      "title": "Apple Is Up 29% So Far This Year. Is It a Buy Heading Into 2027?",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "AAPL",
+        "GOOG",
+        "GOOGL",
+        "GOOGM",
+        "GOOGN"
+      ],
+      "hours_ago": 0.8,
+      "url": "https://www.fool.com/investing/2026/12/12/apple-is-up-29-this-year-is-it-a-buy-heading-into-2027/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "GOOG",
+        "GOOGL",
+        "GOOGM"
+      ]
+    },
+    {
       "id": "40efc55a6f9941c6e7e03ae7c81453c3b0a0ae09a844b18deba8bfa6446b02ce",
       "title": "Is Google's Pain Meta's Gain?",
       "subreddit": "The Motley Fool",
@@ -1230,7 +1250,7 @@
         "GOOGN",
         "META"
       ],
-      "hours_ago": 9.4,
+      "hours_ago": 10.6,
       "url": "https://www.fool.com/investing/2026/12/11/is-google-s-pain-meta-s-gain/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1250,7 +1270,7 @@
         "GOOGM",
         "GOOGN"
       ],
-      "hours_ago": 9.7,
+      "hours_ago": 10.9,
       "url": "https://www.zacks.com/personal-finance/article/3044965/warren-buffett-s-greatest-lessons-weren-t-about-money?cid=CS-ZC-FT-personal_money_management-3044965",
       "is_news": true,
       "confirmed_tickers": [
@@ -1271,7 +1291,7 @@
         "GOOGN",
         "TSLA"
       ],
-      "hours_ago": 10.4,
+      "hours_ago": 11.6,
       "url": "https://www.fool.com/investing/2026/12/11/who-will-win-the-robotaxi-race/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1289,7 +1309,7 @@
         "NVDA",
         "ONEQ"
       ],
-      "hours_ago": 10.4,
+      "hours_ago": 11.6,
       "url": "https://www.fool.com/investing/2026/12/11/will-nvidia-and-openai-pop-the-ai-bubble-here-s-what-history-suggests/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1306,7 +1326,7 @@
         "NVDA",
         "QCOM"
       ],
-      "hours_ago": 10.4,
+      "hours_ago": 11.6,
       "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-on-better-than-expected-fiscal-q4-results-and-raised-ai-guidance/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1323,30 +1343,11 @@
         "QCOM",
         "MBLY"
       ],
-      "hours_ago": 10.4,
+      "hours_ago": 11.6,
       "url": "https://www.fool.com/investing/2026/12/11/why-micron-stock-was-up-today/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
         "MU"
-      ]
-    },
-    {
-      "id": "bb24fded55ee72fffd4d930431ae04830e288f86caac1a39098a19eff83dcec8",
-      "title": "Arista Networks Offers Growth at a Reasonable Price",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "ANET",
-        "MSFT",
-        "META",
-        "METAM",
-        "GOOG"
-      ],
-      "hours_ago": 10.6,
-      "url": "https://www.fool.com/investing/2026/12/11/arista-networks-offers-growth-at-a-reasonable-price/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "GOOG"
       ]
     }
   ]
