@@ -1,11 +1,11 @@
 {
-  "scan_time": "2026-12-12T06:48:05.350008+00:00",
+  "scan_time": "2026-12-12T07:45:21.816179+00:00",
   "next_scan_info": "Weekdays 9:35am, 11:30am & 1:30pm ET",
   "total_scanned": 63,
   "universe_source": "Yahoo screener (custom): gainers + most active",
   "social_sources": {
     "apewisdom": 100,
-    "stocktwits_trending": 0
+    "stocktwits_trending": 26
   },
   "day_trades": [
     {
@@ -18,12 +18,13 @@
       "low": 11.025,
       "open": 11.025,
       "prev_close": 11.01,
-      "score": 48,
+      "score": 53,
       "signals": [
         "Top gainer (+8.8%)",
         "High volume",
         "Strong move (+8.8%)",
-        "Yahoo trending (#10)",
+        "StockTwits trending (#14)",
+        "Yahoo trending (#6)",
         "Closing strong",
         "Sector leader (Automobiles)"
       ],
@@ -33,7 +34,7 @@
       "is_active": true,
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950373444066.png",
       "weburl": "https://rivian.com/",
-      "yahoo_trending_rank": 10,
+      "yahoo_trending_rank": 6,
       "earnings_info": {
         "upcoming": null,
         "recent": {
@@ -44,7 +45,7 @@
           "surprise_pct": 24.6
         }
       },
-      "score_normalized": 68
+      "score_normalized": 75
     },
     {
       "ticker": "SPCX",
@@ -60,7 +61,7 @@
       "signals": [
         "High volume",
         "Good move (+4.0%)",
-        "Reddit chatter (#15, 32 mentions)",
+        "Reddit chatter (#16, 32 mentions)",
         "Yahoo trending (#5)",
         "Closing strong",
         "Sector leader (Telecommunication)"
@@ -85,41 +86,42 @@
       "score_normalized": 63
     },
     {
-      "ticker": "UAL",
-      "name": "United Airlines Holdings, Inc.",
+      "ticker": "AAL",
+      "name": "American Airlines Group Inc.",
       "sector": "Airlines",
-      "current_price": 113.19,
-      "change_pct": 10.8076,
-      "high": 113.78,
-      "low": 106.97,
-      "open": 107.265,
-      "prev_close": 102.15,
-      "score": 43,
+      "current_price": 12.92,
+      "change_pct": 9.3063,
+      "high": 13.07,
+      "low": 12.26,
+      "open": 12.45,
+      "prev_close": 11.82,
+      "score": 44,
       "signals": [
-        "Top gainer (+10.8%)",
-        "Strong move (+10.8%)",
-        "Yahoo trending (#9)",
+        "Top gainer (+9.3%)",
+        "High volume",
+        "Strong move (+9.3%)",
+        "Yahoo trending (#13)",
         "Closing strong",
         "Sector leader (Airlines)"
       ],
-      "reddit_mentions": 2,
-      "market_cap": 32469944203.946667,
+      "reddit_mentions": 1,
+      "market_cap": 8561029613.228426,
       "is_gainer": true,
-      "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/UAL.png",
-      "weburl": "https://ir.united.com/",
-      "yahoo_trending_rank": 9,
+      "is_active": true,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/AAL.png",
+      "weburl": "https://americanairlines.gcs-web.com/",
+      "yahoo_trending_rank": 13,
       "earnings_info": {
         "upcoming": null,
         "recent": {
           "period": "2026-09-30",
-          "actual": 2.54,
-          "estimate": 2.6,
-          "beat": false,
-          "surprise_pct": -2.2
+          "actual": -0.28,
+          "estimate": -0.35,
+          "beat": true,
+          "surprise_pct": 20.5
         }
       },
-      "score_normalized": 61
+      "score_normalized": 62
     },
     {
       "ticker": "NFLX",
@@ -135,7 +137,7 @@
       "signals": [
         "High volume",
         "Good move (+3.2%)",
-        "Reddit chatter (#19, 30 mentions)",
+        "Reddit chatter (#18, 30 mentions)",
         "Yahoo trending (#3)",
         "Closing strong"
       ],
@@ -249,10 +251,13 @@
       "is_active": false,
       "yahoo_trending_rank": null,
       "social": {
-        "trend_pct": 142,
-        "reddit": 145,
+        "trend_pct": 125,
+        "reddit": 142,
+        "st_bull": 65,
+        "st_msgs": 30,
         "sources": [
-          "Reddit"
+          "Reddit",
+          "StockTwits"
         ]
       },
       "earnings_info": {
@@ -288,10 +293,13 @@
       "is_active": false,
       "yahoo_trending_rank": null,
       "social": {
-        "trend_pct": 55,
-        "reddit": 76,
+        "trend_pct": 44,
+        "reddit": 75,
+        "st_bull": 57,
+        "st_msgs": 30,
         "sources": [
-          "Reddit"
+          "Reddit",
+          "StockTwits"
         ]
       },
       "earnings_info": {
@@ -328,8 +336,11 @@
       "yahoo_trending_rank": null,
       "social": {
         "reddit": 4,
+        "st_bull": 50,
+        "st_msgs": 4,
         "sources": [
-          "Reddit"
+          "Reddit",
+          "StockTwits"
         ]
       },
       "earnings_info": {
@@ -356,12 +367,15 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 586,
+      "mentions": 579,
       "social": {
-        "trend_pct": -45,
-        "reddit": 586,
+        "trend_pct": -46,
+        "reddit": 579,
+        "st_bull": 75,
+        "st_msgs": 30,
         "sources": [
-          "Reddit"
+          "Reddit",
+          "StockTwits"
         ]
       },
       "earnings_info": {
@@ -388,10 +402,10 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 121,
+      "mentions": 115,
       "social": {
-        "trend_pct": -12,
-        "reddit": 121,
+        "trend_pct": -17,
+        "reddit": 115,
         "sources": [
           "Reddit"
         ]
@@ -423,10 +437,10 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 56,
+      "mentions": 59,
       "social": {
-        "trend_pct": -22,
-        "reddit": 56,
+        "trend_pct": -18,
+        "reddit": 59,
         "sources": [
           "Reddit"
         ]
@@ -1197,7 +1211,7 @@
         "GOOGN",
         "META"
       ],
-      "hours_ago": 7.3,
+      "hours_ago": 8.3,
       "url": "https://www.fool.com/investing/2026/12/11/is-google-s-pain-meta-s-gain/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1217,7 +1231,7 @@
         "GOOGM",
         "GOOGN"
       ],
-      "hours_ago": 7.6,
+      "hours_ago": 8.6,
       "url": "https://www.zacks.com/personal-finance/article/3044965/warren-buffett-s-greatest-lessons-weren-t-about-money?cid=CS-ZC-FT-personal_money_management-3044965",
       "is_news": true,
       "confirmed_tickers": [
@@ -1238,7 +1252,7 @@
         "GOOGN",
         "TSLA"
       ],
-      "hours_ago": 8.3,
+      "hours_ago": 9.3,
       "url": "https://www.fool.com/investing/2026/12/11/who-will-win-the-robotaxi-race/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1256,7 +1270,7 @@
         "NVDA",
         "ONEQ"
       ],
-      "hours_ago": 8.3,
+      "hours_ago": 9.3,
       "url": "https://www.fool.com/investing/2026/12/11/will-nvidia-and-openai-pop-the-ai-bubble-here-s-what-history-suggests/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1273,7 +1287,7 @@
         "NVDA",
         "QCOM"
       ],
-      "hours_ago": 8.3,
+      "hours_ago": 9.3,
       "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-on-better-than-expected-fiscal-q4-results-and-raised-ai-guidance/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1290,7 +1304,7 @@
         "QCOM",
         "MBLY"
       ],
-      "hours_ago": 8.3,
+      "hours_ago": 9.3,
       "url": "https://www.fool.com/investing/2026/12/11/why-micron-stock-was-up-today/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1309,7 +1323,7 @@
         "METAM",
         "GOOG"
       ],
-      "hours_ago": 8.6,
+      "hours_ago": 9.5,
       "url": "https://www.fool.com/investing/2026/12/11/arista-networks-offers-growth-at-a-reasonable-price/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
