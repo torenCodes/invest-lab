@@ -1,11 +1,11 @@
 {
-  "scan_time": "2026-12-15T12:05:40.295307+00:00",
+  "scan_time": "2026-12-15T13:21:48.869335+00:00",
   "next_scan_info": "Weekdays 9:35am, 11:30am & 1:30pm ET",
   "total_scanned": 65,
   "universe_source": "Yahoo screener (custom): gainers + most active",
   "social_sources": {
     "apewisdom": 100,
-    "stocktwits_trending": 27
+    "stocktwits_trending": 28
   },
   "day_trades": [
     {
@@ -18,12 +18,12 @@
       "low": 8.76,
       "open": 9.24,
       "prev_close": 8.23,
-      "score": 50,
+      "score": 45,
       "signals": [
         "Top gainer (+11.4%)",
         "Strong move (+11.4%)",
-        "StockTwits trending (#3)",
-        "Yahoo trending (#6)",
+        "StockTwits trending (#13)",
+        "Yahoo trending (#10)",
         "Sector leader (Technology)"
       ],
       "reddit_mentions": 0,
@@ -32,7 +32,7 @@
       "is_active": false,
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/KODK.png",
       "weburl": "https://www.kodak.com/",
-      "yahoo_trending_rank": 6,
+      "yahoo_trending_rank": 10,
       "earnings_info": {
         "upcoming": null,
         "recent": {
@@ -43,7 +43,7 @@
           "surprise_pct": 10.3
         }
       },
-      "score_normalized": 70
+      "score_normalized": 63
     },
     {
       "ticker": "AORT",
@@ -77,42 +77,6 @@
           "estimate": -0.06,
           "beat": false,
           "surprise_pct": -156.0
-        }
-      },
-      "score_normalized": 44
-    },
-    {
-      "ticker": "AVLN",
-      "name": "Avalyn Pharma Inc",
-      "sector": "Pharmaceuticals",
-      "current_price": 35.32,
-      "change_pct": 14.7871,
-      "high": 35.53,
-      "low": 30.78,
-      "open": 30.97,
-      "prev_close": 30.77,
-      "score": 31,
-      "signals": [
-        "Top gainer (+14.8%)",
-        "Strong move (+14.8%)",
-        "Closing strong",
-        "Sector leader (Pharmaceuticals)"
-      ],
-      "reddit_mentions": 0,
-      "market_cap": 1572499086.0435338,
-      "is_gainer": true,
-      "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950376527556.png",
-      "weburl": "https://www.avalynpharma.com",
-      "yahoo_trending_rank": null,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": -0.67,
-          "estimate": -0.73,
-          "beat": true,
-          "surprise_pct": 7.9
         }
       },
       "score_normalized": 44
@@ -224,34 +188,64 @@
         }
       },
       "score_normalized": 44
+    },
+    {
+      "ticker": "PSQL",
+      "name": "Pasqal Holding SA",
+      "sector": "Technology",
+      "current_price": 6.24,
+      "change_pct": 29.7297,
+      "high": 6.59,
+      "low": 5.695,
+      "open": 5.78,
+      "prev_close": 4.81,
+      "score": 31,
+      "signals": [
+        "Top gainer (+29.7%)",
+        "Strong move (+29.7%)",
+        "StockTwits trending (#11)",
+        "Closing strong"
+      ],
+      "reddit_mentions": 0,
+      "market_cap": 1324712611.0493274,
+      "is_gainer": true,
+      "is_active": false,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/960002250776.png",
+      "weburl": "https://www.pasqal.com",
+      "yahoo_trending_rank": null,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": null
+      },
+      "score_normalized": 44
     }
   ],
   "buzz_source": "news",
   "reddit_cards": [
     {
-      "ticker": "NVDA",
-      "mentions": 9,
-      "name": "NVIDIA Corporation",
-      "sector": "Semiconductors",
-      "current_price": 123.62,
-      "change_pct": -3.0659,
-      "high": 129.67,
-      "low": 123.54,
-      "open": 127.31,
-      "prev_close": 127.53,
-      "market_cap": 2966879992789.7363,
+      "ticker": "MSFT",
+      "mentions": 6,
+      "name": "Microsoft Corporation",
+      "sector": "Technology",
+      "current_price": 428.19,
+      "change_pct": -2.6642,
+      "high": 443.05,
+      "low": 427.95,
+      "open": 441,
+      "prev_close": 439.91,
+      "market_cap": 3179822196654.67,
       "score": 0,
       "signals": [
-        "News buzz (9 mentions)"
+        "News buzz (6 mentions)"
       ],
-      "reddit_mentions": 9,
+      "reddit_mentions": 6,
       "is_gainer": false,
       "is_active": false,
       "yahoo_trending_rank": null,
       "social": {
-        "trend_pct": 128,
-        "reddit": 612,
-        "st_bull": 85,
+        "trend_pct": 680,
+        "reddit": 39,
+        "st_bull": 82,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -262,17 +256,17 @@
         "upcoming": null,
         "recent": {
           "period": "2026-09-30",
-          "actual": 2.22,
-          "estimate": 2.14,
+          "actual": 4.89,
+          "estimate": 4.82,
           "beat": true,
-          "surprise_pct": 3.8
+          "surprise_pct": 1.4
         }
       },
       "score_normalized": 0
     },
     {
       "ticker": "GOOG",
-      "mentions": 5,
+      "mentions": 6,
       "name": "Alphabet Inc.",
       "sector": "Media",
       "current_price": 263.04,
@@ -284,16 +278,16 @@
       "market_cap": 3277457459999.9995,
       "score": 0,
       "signals": [
-        "News buzz (5 mentions)"
+        "News buzz (6 mentions)"
       ],
-      "reddit_mentions": 5,
+      "reddit_mentions": 6,
       "is_gainer": false,
       "is_active": false,
       "yahoo_trending_rank": null,
       "social": {
-        "trend_pct": 100,
-        "reddit": 30,
-        "st_bull": 69,
+        "trend_pct": 59,
+        "reddit": 27,
+        "st_bull": 60,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -314,7 +308,7 @@
     },
     {
       "ticker": "GOOGL",
-      "mentions": 5,
+      "mentions": 6,
       "name": "Alphabet Inc.",
       "sector": "Media",
       "current_price": 266.59,
@@ -326,16 +320,16 @@
       "market_cap": 3277457459999.9995,
       "score": 0,
       "signals": [
-        "News buzz (5 mentions)"
+        "News buzz (6 mentions)"
       ],
-      "reddit_mentions": 5,
+      "reddit_mentions": 6,
       "is_gainer": false,
       "is_active": false,
       "yahoo_trending_rank": null,
       "social": {
-        "trend_pct": 94,
-        "reddit": 33,
-        "st_bull": 50,
+        "trend_pct": 63,
+        "reddit": 31,
+        "st_bull": 54,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -355,6 +349,41 @@
       "score_normalized": 0
     },
     {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "sector": "Semiconductors",
+      "current_price": 123.62,
+      "change_pct": -3.0659,
+      "market_cap": 2966879992789.7363,
+      "score": 0,
+      "signals": [],
+      "reddit_mentions": 0,
+      "is_gainer": false,
+      "is_active": false,
+      "mentions": 607,
+      "social": {
+        "trend_pct": 113,
+        "reddit": 607,
+        "st_bull": 53,
+        "st_msgs": 30,
+        "sources": [
+          "Reddit",
+          "StockTwits"
+        ]
+      },
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 2.22,
+          "estimate": 2.14,
+          "beat": true,
+          "surprise_pct": 3.8
+        }
+      },
+      "score_normalized": 0
+    },
+    {
       "ticker": "ORCL",
       "name": "Oracle Corporation",
       "sector": "Technology",
@@ -366,15 +395,12 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 373,
+      "mentions": 385,
       "social": {
-        "trend_pct": 1392,
-        "reddit": 373,
-        "st_bull": 67,
-        "st_msgs": 30,
+        "trend_pct": 1275,
+        "reddit": 385,
         "sources": [
-          "Reddit",
-          "StockTwits"
+          "Reddit"
         ]
       },
       "earnings_info": {
@@ -401,10 +427,10 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 176,
+      "mentions": 174,
       "social": {
-        "trend_pct": 252,
-        "reddit": 176,
+        "trend_pct": 222,
+        "reddit": 174,
         "sources": [
           "Reddit"
         ]
@@ -423,38 +449,6 @@
         }
       },
       "score_normalized": 0
-    },
-    {
-      "ticker": "DTE",
-      "name": "DTE Energy Company",
-      "sector": "Utilities",
-      "current_price": 133.76,
-      "change_pct": 1.1953,
-      "market_cap": 27843891457.669197,
-      "score": 0,
-      "signals": [],
-      "reddit_mentions": 0,
-      "is_gainer": false,
-      "is_active": false,
-      "mentions": 70,
-      "social": {
-        "trend_pct": 218,
-        "reddit": 70,
-        "sources": [
-          "Reddit"
-        ]
-      },
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 2.3,
-          "estimate": 2.17,
-          "beat": true,
-          "surprise_pct": 6.0
-        }
-      },
-      "score_normalized": 0
     }
   ],
   "chatter_emerging": [
@@ -462,9 +456,9 @@
       "ticker": "ORCL",
       "name": "Oracle Corporation",
       "sector": "Technology",
-      "mentions": 373,
-      "prev": 25,
-      "trend_pct": 1392,
+      "mentions": 385,
+      "prev": 28,
+      "trend_pct": 1275,
       "current_price": 98.6,
       "change_pct": 1.4612,
       "market_cap": 306639459113.8383
@@ -473,9 +467,9 @@
       "ticker": "MU",
       "name": "Micron Technology, Inc.",
       "sector": "Semiconductors",
-      "mentions": 176,
-      "prev": 50,
-      "trend_pct": 252,
+      "mentions": 174,
+      "prev": 54,
+      "trend_pct": 222,
       "current_price": 739.65,
       "change_pct": -2.2597,
       "market_cap": 947443100424.2264
@@ -484,9 +478,9 @@
       "ticker": "TSLA",
       "name": "Tesla Inc",
       "sector": "Automobiles",
-      "mentions": 62,
-      "prev": 9,
-      "trend_pct": 589,
+      "mentions": 65,
+      "prev": 8,
+      "trend_pct": 712,
       "current_price": 362.57,
       "change_pct": 3.8377,
       "market_cap": 1433151468480.0298
@@ -729,12 +723,6 @@
             "name": "X-Energy Inc",
             "change_pct": 10.296,
             "price": 8.57
-          },
-          {
-            "ticker": "PCG",
-            "name": "PG&E Corp",
-            "change_pct": 6.181,
-            "price": 14.43
           }
         ],
         "rotation": -4
@@ -1203,6 +1191,78 @@
   },
   "reddit_feed": [
     {
+      "id": "6c67dbd48ece4afaee2771ddd1b650944f4070e54b1661976677b20ffd8c0956",
+      "title": "Iren Is Down by 70% in 3 Months. Here's What Actually Changed About the Company.",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "IREN",
+        "CRWV",
+        "NVDA",
+        "NBIS",
+        "MSFT"
+      ],
+      "hours_ago": 0.6,
+      "url": "https://www.fool.com/investing/2026/12/15/iren-is-down-by-70-in-3-months-here-s-what-actually-changed-about-the-company/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "NVDA",
+        "MSFT"
+      ]
+    },
+    {
+      "id": "261349eb5fb5fb32ae01b2d5760540e21993e7d9bb6abf75998d52da50106822",
+      "title": "Breakfast News: Why AI Giants Still Need Oracle",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "ORCL",
+        "GOOG",
+        "GOOGL",
+        "GOOGM",
+        "GOOGN"
+      ],
+      "hours_ago": 0.9,
+      "url": "https://www.fool.com/investing/breakfast-news/2026/12/15/breakfast-news/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "ORCL",
+        "GOOG",
+        "GOOGL"
+      ]
+    },
+    {
+      "id": "f9bb07704b65e12f1bc7adc908bdeeefab69d00428d2a44c917d41db5922d0a7",
+      "title": "Microsoft Just Warned That AI Could Break Encryption Before Quantum Computers. Will New AI Safety Rules Really Save Cryp",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "MSFT",
+        "COIN"
+      ],
+      "hours_ago": 0.9,
+      "url": "https://www.fool.com/investing/2026/12/15/microsoft-just-warned-that-ai-could-break-encryption-before-quantum-computers-will-new-ai-safety-rules-really-save-crypto/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "MSFT"
+      ]
+    },
+    {
+      "id": "1f0df4dfc554e1ebc6e7fb244b8405311893e08a6b8f102f60a49c031c5e766f",
+      "title": "Compliance Reporting Software for Healthcare Inspections Built in Power Apps on Microsoft 365",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "MSFT"
+      ],
+      "hours_ago": 1.4,
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421402/0/en/compliance-reporting-software-for-healthcare-inspections-built-in-power-apps-on-microsoft-365.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "MSFT"
+      ]
+    },
+    {
       "id": "1548b826ed586856918cc94b1a9c8bbe91419ef1528477d96b041e55caebe993",
       "title": "This Is the Price at Which Nvidia Becomes a No-Brainer Buy",
       "subreddit": "The Motley Fool",
@@ -1210,7 +1270,7 @@
       "tickers": [
         "NVDA"
       ],
-      "hours_ago": 0.3,
+      "hours_ago": 1.6,
       "url": "https://www.fool.com/investing/2026/12/15/the-price-at-which-nvidia-becomes-no-brainer-stock-buy/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1229,7 +1289,7 @@
         "GOOG",
         "GOOGL"
       ],
-      "hours_ago": 0.6,
+      "hours_ago": 1.9,
       "url": "https://www.fool.com/investing/2026/12/15/meta-usd299-muse-charm-is-a-bet-against-apple-app-store/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1249,7 +1309,7 @@
         "GOOGL",
         "GOOGM"
       ],
-      "hours_ago": 0.8,
+      "hours_ago": 2.1,
       "url": "https://www.fool.com/investing/2026/12/15/prediction-spacex-stock-will-be-worth-this-much-by-the-end-of-2027/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1269,10 +1329,11 @@
         "GOOGL",
         "GOOGM"
       ],
-      "hours_ago": 1.1,
+      "hours_ago": 2.4,
       "url": "https://www.globenewswire.com/news-release/2026/12/15/3421380/0/en/aviatrix-cloud-native-security-fabric-10-2-puts-post-quantum-encryption-on-every-cloud-connection-with-crypto-agility-built-in.html",
       "is_news": true,
       "confirmed_tickers": [
+        "MSFT",
         "GOOG",
         "GOOGL"
       ]
@@ -1289,7 +1350,7 @@
         "GOOGM",
         "GOOGN"
       ],
-      "hours_ago": 1.3,
+      "hours_ago": 2.6,
       "url": "https://www.fool.com/investing/2026/12/15/5-things-oracle-revealed-on-its-q2-earnings-call/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1308,116 +1369,11 @@
         "NVDA",
         "SKHY"
       ],
-      "hours_ago": 1.6,
+      "hours_ago": 2.8,
       "url": "https://www.fool.com/investing/2026/12/15/is-micron-stock-a-buy-at-740-here-s-what-im-watching-when-it-reports-earnings-on-dec-17/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
         "MU",
-        "NVDA"
-      ]
-    },
-    {
-      "id": "3c31a8f08d6ec6fb04e6d08b75f3ad4d1073702be00c5ffe09f0a702812a2d41",
-      "title": "30.8% of Berkshire Hathaway's $342 Billion Portfolio Is Parked in 2 Artificial Intelligence (AI) Stocks",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "AAPL"
-      ],
-      "hours_ago": 1.8,
-      "url": "https://www.fool.com/investing/2026/12/15/30-8-berkshire-hathaway-s-usd342-billion-portfolio-parked-2-artificial-intelligence-ai-stocks/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "GOOG",
-        "GOOGL"
-      ]
-    },
-    {
-      "id": "43dc0eae0d748949c3603678344a452cb5326e23c2deba8d2b346e70092f532a",
-      "title": "Wowza Benchmarks Show AI Can Analyze Video And Deliver Actionable Alerts In As Little As 270 Milliseconds",
-      "subreddit": "GlobeNewswire Inc.",
-      "ups": 0,
-      "tickers": [
-        "OII",
-        "NVDA"
-      ],
-      "hours_ago": 2.1,
-      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421366/0/en/wowza-benchmarks-show-ai-can-analyze-video-and-deliver-actionable-alerts-in-as-little-as-270-milliseconds.html",
-      "is_news": true,
-      "confirmed_tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "1fd33f75874ce49a0df528660c8fa4143bd59a68aa6ae7870b9423b497961df3",
-      "title": "Here's the Smartest Way to Play Anthropic's Growth Besides Buying the Stock",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "ANT",
-        "NBIS",
-        "NVDA",
-        "MU",
-        "CIFR"
-      ],
-      "hours_ago": 2.3,
-      "url": "https://www.fool.com/investing/2026/12/15/smartest-way-play-anthropic-growth-besides-buying-stock-nebius/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "NVDA",
-        "MU"
-      ]
-    },
-    {
-      "id": "58b13bb7278b6194fc679e05c30518edeec875564319d8b679396ce1a2ccaca2",
-      "title": "Cheap Stocks, Nervous Market, Big Opportunity: Where to Put $10,000 Before 2027",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "COST",
-        "AMZN",
-        "MU",
-        "VOO"
-      ],
-      "hours_ago": 2.9,
-      "url": "https://www.fool.com/investing/2026/12/15/cheap-stocks-nervous-market-big-opportunity-where-to-put-10000-before-2027/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "MU"
-      ]
-    },
-    {
-      "id": "b7a1b929fb5a82edd2d849edb7ae12a62c6338e6e9d89bdb2038322347907af4",
-      "title": "Broadcom Has Just Piled More Misery on Nvidia Stock Investors",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "AVGO",
-        "NVDA"
-      ],
-      "hours_ago": 3.1,
-      "url": "https://www.fool.com/investing/2026/12/15/broadcom-has-just-piled-more-misery-on-nvidia-stock-investors/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "ab07c07384072ca79d44fe83aa6f52dc97e9e0dff945b19a77c2dea4c4e5ba85",
-      "title": "Will Nvidia Stock Rebound in 2027 After Getting Crushed? Here\u2019s What History Says.",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "NVDA"
-      ],
-      "hours_ago": 3.1,
-      "url": "https://www.fool.com/investing/2026/12/15/will-nvidia-stock-rebound-in-2027-after-getting-crushed-here-s-what-history-says/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
         "NVDA"
       ]
     }
