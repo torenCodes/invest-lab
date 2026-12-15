@@ -1,11 +1,11 @@
 {
-  "scan_time": "2026-12-15T10:30:56.474944+00:00",
+  "scan_time": "2026-12-15T10:57:29.341621+00:00",
   "next_scan_info": "Weekdays 9:35am, 11:30am & 1:30pm ET",
   "total_scanned": 65,
   "universe_source": "Yahoo screener (custom): gainers + most active",
   "social_sources": {
     "apewisdom": 100,
-    "stocktwits_trending": 23
+    "stocktwits_trending": 26
   },
   "day_trades": [
     {
@@ -43,6 +43,43 @@
         }
       },
       "score_normalized": 56
+    },
+    {
+      "ticker": "TRLV",
+      "name": "Trulieve Cannabis Corp ( Delaware )",
+      "sector": "Pharmaceuticals",
+      "current_price": 10.29,
+      "change_pct": 11.8478,
+      "high": 10.32,
+      "low": 9.14,
+      "open": 9.24,
+      "prev_close": 9.2,
+      "score": 36,
+      "signals": [
+        "Top gainer (+11.8%)",
+        "Strong move (+11.8%)",
+        "StockTwits trending (#15)",
+        "Closing strong",
+        "Sector leader (Pharmaceuticals)"
+      ],
+      "reddit_mentions": 0,
+      "market_cap": 1984055423.5051544,
+      "is_gainer": true,
+      "is_active": false,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/942965075656.png",
+      "weburl": "https://www.trulieve.com",
+      "yahoo_trending_rank": null,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 0.0,
+          "estimate": 0.07,
+          "beat": false,
+          "surprise_pct": -100.0
+        }
+      },
+      "score_normalized": 51
     },
     {
       "ticker": "IQMX",
@@ -112,42 +149,6 @@
           "estimate": -0.06,
           "beat": false,
           "surprise_pct": -156.0
-        }
-      },
-      "score_normalized": 44
-    },
-    {
-      "ticker": "AVLN",
-      "name": "Avalyn Pharma Inc",
-      "sector": "Pharmaceuticals",
-      "current_price": 35.32,
-      "change_pct": 14.7871,
-      "high": 35.53,
-      "low": 30.78,
-      "open": 30.97,
-      "prev_close": 30.77,
-      "score": 31,
-      "signals": [
-        "Top gainer (+14.8%)",
-        "Strong move (+14.8%)",
-        "Closing strong",
-        "Sector leader (Pharmaceuticals)"
-      ],
-      "reddit_mentions": 0,
-      "market_cap": 1572499086.0435338,
-      "is_gainer": true,
-      "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950376527556.png",
-      "weburl": "https://www.avalynpharma.com",
-      "yahoo_trending_rank": null,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": -0.67,
-          "estimate": -0.73,
-          "beat": true,
-          "surprise_pct": 7.9
         }
       },
       "score_normalized": 44
@@ -248,9 +249,9 @@
       "is_active": false,
       "yahoo_trending_rank": null,
       "social": {
-        "trend_pct": 144,
-        "reddit": 603,
-        "st_bull": 9,
+        "trend_pct": 143,
+        "reddit": 607,
+        "st_bull": 55,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -363,11 +364,11 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 375,
+      "mentions": 376,
       "social": {
-        "trend_pct": 1775,
-        "reddit": 375,
-        "st_bull": 63,
+        "trend_pct": 1780,
+        "reddit": 376,
+        "st_bull": 67,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -400,7 +401,7 @@
       "is_active": false,
       "mentions": 178,
       "social": {
-        "trend_pct": 242,
+        "trend_pct": 249,
         "reddit": 178,
         "sources": [
           "Reddit"
@@ -459,9 +460,9 @@
       "ticker": "ORCL",
       "name": "Oracle Corporation",
       "sector": "Technology",
-      "mentions": 375,
+      "mentions": 376,
       "prev": 20,
-      "trend_pct": 1775,
+      "trend_pct": 1780,
       "current_price": 98.6,
       "change_pct": 1.4612,
       "market_cap": 306639459113.8383
@@ -471,8 +472,8 @@
       "name": "Micron Technology, Inc.",
       "sector": "Semiconductors",
       "mentions": 178,
-      "prev": 52,
-      "trend_pct": 242,
+      "prev": 51,
+      "trend_pct": 249,
       "current_price": 739.65,
       "change_pct": -2.2597,
       "market_cap": 947443100424.2264
@@ -481,9 +482,9 @@
       "ticker": "TSLA",
       "name": "Tesla Inc",
       "sector": "Automobiles",
-      "mentions": 60,
+      "mentions": 61,
       "prev": 10,
-      "trend_pct": 500,
+      "trend_pct": 510,
       "current_price": 362.57,
       "change_pct": 3.8377,
       "market_cap": 1433151468480.0298
@@ -726,12 +727,6 @@
             "name": "X-Energy Inc",
             "change_pct": 10.296,
             "price": 8.57
-          },
-          {
-            "ticker": "PCG",
-            "name": "PG&E Corp",
-            "change_pct": 6.181,
-            "price": 14.43
           }
         ],
         "rotation": -4
@@ -1208,7 +1203,7 @@
         "OII",
         "NVDA"
       ],
-      "hours_ago": 0.5,
+      "hours_ago": 1.0,
       "url": "https://www.globenewswire.com/news-release/2026/12/15/3421366/0/en/wowza-benchmarks-show-ai-can-analyze-video-and-deliver-actionable-alerts-in-as-little-as-270-milliseconds.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1227,7 +1222,7 @@
         "MU",
         "CIFR"
       ],
-      "hours_ago": 0.8,
+      "hours_ago": 1.2,
       "url": "https://www.fool.com/investing/2026/12/15/smartest-way-play-anthropic-growth-besides-buying-stock-nebius/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1246,7 +1241,7 @@
         "MU",
         "VOO"
       ],
-      "hours_ago": 1.3,
+      "hours_ago": 1.8,
       "url": "https://www.fool.com/investing/2026/12/15/cheap-stocks-nervous-market-big-opportunity-where-to-put-10000-before-2027/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1262,7 +1257,7 @@
         "AVGO",
         "NVDA"
       ],
-      "hours_ago": 1.5,
+      "hours_ago": 1.9,
       "url": "https://www.fool.com/investing/2026/12/15/broadcom-has-just-piled-more-misery-on-nvidia-stock-investors/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1277,7 +1272,7 @@
       "tickers": [
         "NVDA"
       ],
-      "hours_ago": 1.5,
+      "hours_ago": 1.9,
       "url": "https://www.fool.com/investing/2026/12/15/will-nvidia-stock-rebound-in-2027-after-getting-crushed-here-s-what-history-says/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1294,7 +1289,7 @@
         "VOO",
         "RSP"
       ],
-      "hours_ago": 1.8,
+      "hours_ago": 2.2,
       "url": "https://www.fool.com/investing/2026/12/15/the-stock-market-is-on-track-to-do-something-this-quarter-that-happened-in-only-4-others-in-the-last-23-years-history-says-what-happened-next/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1310,7 +1305,7 @@
         "SON",
         "ABBNY"
       ],
-      "hours_ago": 2.0,
+      "hours_ago": 2.5,
       "url": "https://www.globenewswire.com/news-release/2026/12/15/3421332/0/en/conditions-for-sale-of-riksbank-certificates.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1330,7 +1325,7 @@
         "METAM",
         "CRWV"
       ],
-      "hours_ago": 2.5,
+      "hours_ago": 2.9,
       "url": "https://www.fool.com/investing/2026/12/15/nvidia-s-fastest-growing-customers-aren-t-microsoft-or-meta-but-they-re-growing-by-195/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1346,7 +1341,7 @@
         "SON",
         "ABBNY"
       ],
-      "hours_ago": 2.5,
+      "hours_ago": 3.0,
       "url": "https://www.globenewswire.com/news-release/2026/12/15/3421322/0/da/investeringsforeningen-sparinvest-offentligg%C3%B8relse-af-prospekt.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1363,7 +1358,7 @@
         "SPCX",
         "NVDA"
       ],
-      "hours_ago": 3.0,
+      "hours_ago": 3.5,
       "url": "https://www.fool.com/investing/2026/12/15/spacex-just-borrowed-usd32-billion-and-it-s-not-for-rockets/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1379,7 +1374,7 @@
         "SON",
         "ABBNY"
       ],
-      "hours_ago": 3.7,
+      "hours_ago": 4.2,
       "url": "https://www.globenewswire.com/news-release/2026/12/15/3421307/0/en/notice-to-disregard-blockchain-wire.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1395,7 +1390,7 @@
       "tickers": [
         "ABBNY"
       ],
-      "hours_ago": 4.4,
+      "hours_ago": 4.9,
       "url": "https://www.globenewswire.com/news-release/2026/12/15/3421300/0/en/abb-invests-200-million-in-european-production-to-support-data-centers-and-industrial-electrification.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1412,7 +1407,7 @@
         "META",
         "METAM"
       ],
-      "hours_ago": 8.2,
+      "hours_ago": 8.6,
       "url": "https://www.fool.com/investing/2026/12/14/in-august-oracle-was-the-smallest-ai-spender-it-just-doubled-the-spending-pace/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
