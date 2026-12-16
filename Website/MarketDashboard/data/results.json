@@ -1,11 +1,11 @@
 {
-  "scan_time": "2026-12-16T06:48:53.913598+00:00",
+  "scan_time": "2026-12-16T07:24:12.262257+00:00",
   "next_scan_info": "Weekdays 9:35am, 11:30am & 1:30pm ET",
   "total_scanned": 64,
   "universe_source": "Yahoo screener (custom): gainers + most active",
   "social_sources": {
     "apewisdom": 100,
-    "stocktwits_trending": 29
+    "stocktwits_trending": 30
   },
   "day_trades": [
     {
@@ -18,16 +18,17 @@
       "low": 101.58,
       "open": 103.03,
       "prev_close": 98.6,
-      "score": 51,
+      "score": 59,
       "signals": [
         "Top gainer (+9.9%)",
         "High volume",
         "Strong move (+9.9%)",
         "Reddit chatter (#4, 150 mentions)",
+        "Unusual volume (Finviz)",
         "Closing strong",
         "Sector leader (Technology)"
       ],
-      "reddit_mentions": 1,
+      "reddit_mentions": 0,
       "market_cap": 344445800059.7307,
       "is_gainer": true,
       "is_active": true,
@@ -44,7 +45,7 @@
           "surprise_pct": 8.2
         }
       },
-      "score_normalized": 72
+      "score_normalized": 83
     },
     {
       "ticker": "BYND",
@@ -56,21 +57,22 @@
       "low": 7.7076,
       "open": 7.76,
       "prev_close": 7.85,
-      "score": 48,
+      "score": 56,
       "signals": [
         "Top gainer (+36.2%)",
         "Strong move (+36.2%)",
-        "Reddit chatter (#14, 54 mentions)",
-        "Yahoo trending (#3)",
+        "Trending buzz (19)",
+        "Yahoo trending (#2)",
+        "Unusual volume (Finviz)",
         "Closing strong"
       ],
-      "reddit_mentions": 0,
+      "reddit_mentions": 19,
       "market_cap": 200498788.42547768,
       "is_gainer": true,
       "is_active": false,
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/BYND.png",
       "weburl": "https://www.beyondmeat.com",
-      "yahoo_trending_rank": 3,
+      "yahoo_trending_rank": 2,
       "earnings_info": {
         "upcoming": null,
         "recent": {
@@ -81,7 +83,7 @@
           "surprise_pct": -9.2
         }
       },
-      "score_normalized": 68
+      "score_normalized": 79
     },
     {
       "ticker": "CBRS",
@@ -93,15 +95,16 @@
       "low": 103.854,
       "open": 103.854,
       "prev_close": 102.03,
-      "score": 43,
+      "score": 53,
       "signals": [
         "Top gainer (+6.8%)",
         "Strong move (+6.8%)",
+        "Trending buzz (15)",
         "Yahoo trending (#6)",
         "Closing strong",
         "Sector leader (Semiconductors)"
       ],
-      "reddit_mentions": 0,
+      "reddit_mentions": 15,
       "market_cap": 24985497313.011368,
       "is_gainer": true,
       "is_active": false,
@@ -118,7 +121,46 @@
           "surprise_pct": 183.0
         }
       },
-      "score_normalized": 61
+      "score_normalized": 75
+    },
+    {
+      "ticker": "RLAY",
+      "name": "Relay Therapeutics, Inc.",
+      "sector": "Biotechnology",
+      "current_price": 22.81,
+      "change_pct": 16.4964,
+      "high": 23.12,
+      "low": 21.385,
+      "open": 21.5,
+      "prev_close": 19.58,
+      "score": 52,
+      "signals": [
+        "Top gainer (+16.5%)",
+        "Strong move (+16.5%)",
+        "Trending activity (7)",
+        "Yahoo trending (#14)",
+        "Unusual volume (Finviz)",
+        "Closing strong",
+        "Sector leader (Biotechnology)"
+      ],
+      "reddit_mentions": 7,
+      "market_cap": 5040085551.939734,
+      "is_gainer": true,
+      "is_active": false,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950517873876.png",
+      "weburl": "https://relaytx.com/",
+      "yahoo_trending_rank": 14,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": -0.37,
+          "estimate": -0.4,
+          "beat": true,
+          "surprise_pct": 8.5
+        }
+      },
+      "score_normalized": 73
     },
     {
       "ticker": "ANT",
@@ -134,17 +176,17 @@
       "signals": [
         "High volume",
         "Good move (+4.9%)",
-        "StockTwits trending (#6)",
-        "Yahoo trending (#2)",
+        "Trending buzz (18)",
+        "Yahoo trending (#3)",
         "Closing strong"
       ],
-      "reddit_mentions": 1,
+      "reddit_mentions": 18,
       "market_cap": 1727237503092.3699,
       "is_gainer": false,
       "is_active": true,
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950839624896.png",
       "weburl": "https://www.anthropic.com",
-      "yahoo_trending_rank": 2,
+      "yahoo_trending_rank": 3,
       "earnings_info": {
         "upcoming": null,
         "recent": null
@@ -165,11 +207,11 @@
       "signals": [
         "High volume",
         "Moderate move (+1.6%)",
-        "Reddit chatter (#9, 72 mentions)",
+        "Reddit chatter (#9, 73 mentions)",
         "Yahoo trending (#9)",
         "Closing strong"
       ],
-      "reddit_mentions": 1,
+      "reddit_mentions": 12,
       "market_cap": 2026973686268.5337,
       "is_gainer": false,
       "is_active": true,
@@ -187,178 +229,35 @@
         }
       },
       "score_normalized": 56
-    },
-    {
-      "ticker": "MANE",
-      "name": "Veradermics, Incorporated",
-      "sector": "Pharmaceuticals",
-      "current_price": 147.17,
-      "change_pct": 14.3068,
-      "high": 149.38,
-      "low": 135.29,
-      "open": 135.39,
-      "prev_close": 128.75,
-      "score": 39,
-      "signals": [
-        "Top gainer (+14.3%)",
-        "Strong move (+14.3%)",
-        "Yahoo trending (#20)",
-        "Closing strong",
-        "Sector leader (Pharmaceuticals)"
-      ],
-      "reddit_mentions": 0,
-      "market_cap": 6209907719.402252,
-      "is_gainer": true,
-      "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950778985426.png",
-      "weburl": "https://www.veradermics.com",
-      "yahoo_trending_rank": 20,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": -0.5,
-          "estimate": -0.63,
-          "beat": true,
-          "surprise_pct": 20.4
-        }
-      },
-      "score_normalized": 55
     }
   ],
-  "buzz_source": "news",
+  "buzz_source": "trending",
   "reddit_cards": [
     {
-      "ticker": "GUOCY",
-      "mentions": 7,
-      "name": "GuocoLand Ltd",
-      "sector": "Real Estate",
-      "current_price": 0,
-      "change_pct": null,
-      "high": 0,
-      "low": 0,
-      "open": 0,
-      "prev_close": 0,
-      "market_cap": 1964290105.0,
-      "score": 0,
-      "signals": [
-        "News buzz (7 mentions)"
-      ],
-      "reddit_mentions": 7,
-      "is_gainer": false,
-      "is_active": false,
-      "yahoo_trending_rank": null,
-      "social": {
-        "reddit": 7,
-        "sources": [
-          "Reddit"
-        ]
-      },
-      "earnings_info": {
-        "upcoming": null,
-        "recent": null
-      },
-      "score_normalized": 0
-    },
-    {
-      "ticker": "BLLN",
-      "mentions": 4,
-      "name": "BillionToOne, Inc.",
-      "sector": "Health Care",
-      "current_price": 90.15,
-      "change_pct": 0.9066,
-      "high": 93,
-      "low": 88.02,
-      "open": 90.49,
-      "prev_close": 89.34,
-      "market_cap": 4306902346.072868,
-      "score": 0,
-      "signals": [
-        "News buzz (4 mentions)"
-      ],
-      "reddit_mentions": 4,
-      "is_gainer": false,
-      "is_active": false,
-      "yahoo_trending_rank": null,
-      "social": {
-        "reddit": 4,
-        "st_bull": 91,
-        "st_msgs": 30,
-        "sources": [
-          "Reddit",
-          "StockTwits"
-        ]
-      },
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 0.32,
-          "estimate": 0.15,
-          "beat": true,
-          "surprise_pct": 115.3
-        }
-      },
-      "score_normalized": 0
-    },
-    {
-      "ticker": "BABA",
-      "mentions": 3,
-      "name": "Alibaba Group Holding Limited",
-      "sector": "Retail",
-      "current_price": 82.9,
-      "change_pct": -2.8705,
-      "high": 85.5183,
-      "low": 82.87,
-      "open": 85.35,
-      "prev_close": 85.35,
-      "market_cap": 216535915509.32578,
-      "score": 0,
-      "signals": [
-        "News buzz (3 mentions)"
-      ],
-      "reddit_mentions": 3,
-      "is_gainer": false,
-      "is_active": false,
-      "yahoo_trending_rank": null,
-      "social": {
-        "reddit": 3,
-        "st_bull": 38,
-        "st_msgs": 30,
-        "sources": [
-          "Reddit",
-          "StockTwits"
-        ]
-      },
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 8.1,
-          "estimate": 11.39,
-          "beat": false,
-          "surprise_pct": -28.9
-        }
-      },
-      "score_normalized": 0
-    },
-    {
       "ticker": "NVDA",
+      "mentions": 20,
       "name": "NVIDIA Corporation",
       "sector": "Semiconductors",
       "current_price": 119.22,
       "change_pct": -3.5593,
+      "high": 123.565,
+      "low": 119.11,
+      "open": 123.14,
+      "prev_close": 123.62,
       "market_cap": 2861280063571.784,
       "score": 0,
-      "signals": [],
-      "reddit_mentions": 0,
+      "signals": [
+        "Trending buzz (20 mentions)",
+        "Yahoo trending (#1)"
+      ],
+      "reddit_mentions": 20,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 1109,
+      "yahoo_trending_rank": 1,
       "social": {
         "trend_pct": 85,
-        "reddit": 1109,
-        "st_bull": 78,
+        "reddit": 1107,
+        "st_bull": 65,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -378,6 +277,96 @@
       "score_normalized": 0
     },
     {
+      "ticker": "BYND",
+      "name": "Beyond Meat, Inc.",
+      "sector": "Food Products",
+      "current_price": 10.69,
+      "change_pct": 36.1783,
+      "high": 10.7,
+      "low": 7.7076,
+      "open": 7.76,
+      "prev_close": 7.85,
+      "score": 56,
+      "signals": [
+        "Top gainer (+36.2%)",
+        "Strong move (+36.2%)",
+        "Trending buzz (19)",
+        "Yahoo trending (#2)",
+        "Unusual volume (Finviz)",
+        "Closing strong"
+      ],
+      "reddit_mentions": 19,
+      "market_cap": 200498788.42547768,
+      "is_gainer": true,
+      "is_active": false,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/BYND.png",
+      "weburl": "https://www.beyondmeat.com",
+      "yahoo_trending_rank": 2,
+      "mentions": 19,
+      "social": {
+        "trend_pct": 1700,
+        "reddit": 54,
+        "st_bull": 83,
+        "st_msgs": 30,
+        "sources": [
+          "Reddit",
+          "StockTwits"
+        ]
+      },
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": -2.21,
+          "estimate": -2.02,
+          "beat": false,
+          "surprise_pct": -9.2
+        }
+      },
+      "score_normalized": 79
+    },
+    {
+      "ticker": "ANT",
+      "name": "Anthropic, PBC",
+      "sector": "Technology",
+      "current_price": 129.22,
+      "change_pct": 4.8779,
+      "high": 131.84,
+      "low": 123.31,
+      "open": 125.81,
+      "prev_close": 123.21,
+      "score": 40,
+      "signals": [
+        "High volume",
+        "Good move (+4.9%)",
+        "Trending buzz (18)",
+        "Yahoo trending (#3)",
+        "Closing strong"
+      ],
+      "reddit_mentions": 18,
+      "market_cap": 1727237503092.3699,
+      "is_gainer": false,
+      "is_active": true,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950839624896.png",
+      "weburl": "https://www.anthropic.com",
+      "yahoo_trending_rank": 3,
+      "mentions": 18,
+      "social": {
+        "reddit": 18,
+        "st_bull": 33,
+        "st_msgs": 30,
+        "sources": [
+          "Reddit",
+          "StockTwits"
+        ]
+      },
+      "earnings_info": {
+        "upcoming": null,
+        "recent": null
+      },
+      "score_normalized": 56
+    },
+    {
       "ticker": "ORCL",
       "name": "Oracle Corporation",
       "sector": "Technology",
@@ -387,16 +376,17 @@
       "low": 101.58,
       "open": 103.03,
       "prev_close": 98.6,
-      "score": 51,
+      "score": 59,
       "signals": [
         "Top gainer (+9.9%)",
         "High volume",
         "Strong move (+9.9%)",
         "Reddit chatter (#4, 150 mentions)",
+        "Unusual volume (Finviz)",
         "Closing strong",
         "Sector leader (Technology)"
       ],
-      "reddit_mentions": 1,
+      "reddit_mentions": 0,
       "market_cap": 344445800059.7307,
       "is_gainer": true,
       "is_active": true,
@@ -407,8 +397,11 @@
       "social": {
         "trend_pct": -60,
         "reddit": 150,
+        "st_bull": 82,
+        "st_msgs": 30,
         "sources": [
-          "Reddit"
+          "Reddit",
+          "StockTwits"
         ]
       },
       "earnings_info": {
@@ -421,7 +414,7 @@
           "surprise_pct": 8.2
         }
       },
-      "score_normalized": 72
+      "score_normalized": 83
     },
     {
       "ticker": "MU",
@@ -451,6 +444,38 @@
           "estimate": 32.56,
           "beat": true,
           "surprise_pct": 2.6
+        }
+      },
+      "score_normalized": 0
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "sector": "Semiconductors",
+      "current_price": 415.79,
+      "change_pct": 1.7846,
+      "market_cap": 681931890265.1989,
+      "score": 0,
+      "signals": [],
+      "reddit_mentions": 0,
+      "is_gainer": false,
+      "is_active": false,
+      "mentions": 91,
+      "social": {
+        "trend_pct": 107,
+        "reddit": 91,
+        "sources": [
+          "Reddit"
+        ]
+      },
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 2.09,
+          "estimate": 1.97,
+          "beat": true,
+          "surprise_pct": 6.1
         }
       },
       "score_normalized": 0
@@ -1203,226 +1228,169 @@
   },
   "reddit_feed": [
     {
-      "id": "23a47426107acaedeab42136286d300c53c91754662900857ccfb13fe69375c7",
-      "title": "Alibaba Group Holding Limited Notice of January 19, 2027 Application Deadline for Class Action Lawsuit - Contact Lewis K",
-      "subreddit": "GlobeNewswire Inc.",
-      "ups": 0,
-      "tickers": [
-        "BABA",
-        "TCOM",
-        "FRVO"
-      ],
-      "hours_ago": 3.5,
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422319/6713/en/alibaba-group-holding-limited-notice-of-january-19-2027-application-deadline-for-class-action-lawsuit-contact-lewis-kahn-esq-at-kahn-swick-foti-llc-before-application-deadline.html",
-      "is_news": true,
-      "confirmed_tickers": [
-        "BABA"
-      ]
-    },
-    {
-      "id": "b0f5aa8e105ab80879be0cc977379d7ff5be64f5888a13d384c28459733c74a2",
-      "title": "LULULEMON DEADLINE: ROSEN, SKILLED INVESTOR COUNSEL, Encourages lululemon athletica inc. Investors to Secure Counsel Bef",
-      "subreddit": "GlobeNewswire Inc.",
-      "ups": 0,
-      "tickers": [
-        "LULU",
-        "DOX",
-        "BLLN"
-      ],
-      "hours_ago": 3.9,
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422313/673/en/lululemon-deadline-rosen-skilled-investor-counsel-encourages-lululemon-athletica-inc-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-lulu.html",
-      "is_news": true,
-      "confirmed_tickers": [
-        "BLLN"
-      ]
-    },
-    {
-      "id": "9722e98e3dbc8d6568b94450d1dce4d0578dcf5a7e258f5c71709f82bd17b783",
-      "title": "BillionToOne, Inc. Investor News: If You Have Suffered Losses in BillionToOne, Inc.  (NASDAQ: BLLN), You Are Encouraged ",
-      "subreddit": "GlobeNewswire Inc.",
-      "ups": 0,
-      "tickers": [
-        "BLLN"
-      ],
-      "hours_ago": 4.8,
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422309/673/en/billiontoone-inc-investor-news-if-you-have-suffered-losses-in-billiontoone-inc-nasdaq-blln-you-are-encouraged-to-contact-the-rosen-law-firm-about-your-rights.html",
-      "is_news": true,
-      "confirmed_tickers": [
-        "BLLN"
-      ]
-    },
-    {
-      "id": "6ce387b2b01f0ecbaf6a9d081ddea9053bb1dc45f2bff6d53a48df5d0c54bd31",
-      "title": "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028",
-      "subreddit": "The Motley Fool",
+      "id": "144637377",
+      "title": "Nvidia vs. Micron: Which Artificial Intelligence (AI) Stock Is the Better Buy Right Now?",
+      "subreddit": "Yahoo",
       "ups": 0,
       "tickers": [
         "NVDA"
       ],
-      "hours_ago": 4.8,
-      "url": "https://www.fool.com/investing/2026/12/15/prediction-nvidia-stock-will-recover-its-october-record-high-by-june-2028/?source=iedfolrf0000001",
-      "is_news": true,
       "confirmed_tickers": [
         "NVDA"
-      ]
+      ],
+      "hours_ago": 2.1,
+      "url": "https://finnhub.io/api/news?id=00a3e18d3def7ca4745578c916a77a7adc7c3fc863872161a4cb7c91116dc0b3",
+      "is_news": true
     },
     {
-      "id": "1502285ddb41a59cfd0cc052bb348e2a234da1a5e14606818878870d5c269eff",
-      "title": "Micron Reports on Thursday. History Says What Sandisk Stock Usually Does the Day After.",
-      "subreddit": "The Motley Fool",
+      "id": "144637378",
+      "title": "Bank of America aggressively revamps Nvidia stock target for 2027",
+      "subreddit": "Yahoo",
       "ups": 0,
       "tickers": [
-        "MU",
-        "SNDK"
+        "NVDA"
       ],
-      "hours_ago": 4.8,
-      "url": "https://www.fool.com/investing/2026/12/15/micron-reports-on-thursday-history-says-what-sandisk-stock-usually-does-the-day-after/?source=iedfolrf0000001",
-      "is_news": true,
       "confirmed_tickers": [
-        "MU"
-      ]
+        "NVDA"
+      ],
+      "hours_ago": 2.4,
+      "url": "https://finnhub.io/api/news?id=dcf145e96f3193921f619e197281a1c43169c449d1ad36d753c894db3461c221",
+      "is_news": true
     },
     {
-      "id": "ecd9c14eaf102c009ca2f186fcac9111b27cbe0da4d179566db6a9a48a42c340",
-      "title": "\u7b2c 21 \u5c46 PropertyGuru \u4e9e\u6d32\u4e0d\u52d5\u7522\u734e\u7e3d\u6c7a\u8cfd\u70ba 13 \u500b\u591a\u5143\u4e14\u7a69\u5065\u5e02\u5834\u7684\u623f\u5730\u7522\u5b9a\u4e0b\u5353\u8d8a\u6a19\u6e96",
-      "subreddit": "GlobeNewswire Inc.",
+      "id": "144636600",
+      "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge \u2014 SPY, NVDA, QQQ, ANT In Focus",
+      "subreddit": "Yahoo",
       "ups": 0,
       "tickers": [
-        "GUOCY"
+        "NVDA"
       ],
-      "hours_ago": 4.8,
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422308/0/zh-hant/%E7%AC%AC-21-%E5%B1%86-propertyguru-%E4%BA%9E%E6%B4%B2%E4%B8%8D%E5%8B%95%E7%94%A2%E7%8D%8E%E7%B8%BD%E6%B1%BA%E8%B3%BD%E7%82%BA-13-%E5%80%8B%E5%A4%9A%E5%85%83%E4%B8%94%E7%A9%A9%E5%81%A5%E5%B8%82%E5%A0%B4%E7%9A%84%E6%88%BF%E5%9C%B0%E7%94%A2%E5%AE%9A%E4%B8%8B%E5%8D%93%E8%B6%8A%E6%A8%99%E6%BA%96.html",
-      "is_news": true,
       "confirmed_tickers": [
-        "GUOCY"
-      ]
+        "NVDA"
+      ],
+      "hours_ago": 2.6,
+      "url": "https://finnhub.io/api/news?id=1f17fcc0a30d6c188fb2962d845ccaf4797f20c27cc199bceafbd63f94f08094",
+      "is_news": true
     },
     {
-      "id": "d8f7094f80327ac5cfb66b56d2f07d5c7d0db848ee9f949ef9786f09edee7505",
-      "title": "\u0e07\u0e32\u0e19\u0e1b\u0e23\u0e30\u0e01\u0e32\u0e28\u0e23\u0e32\u0e07\u0e27\u0e31\u0e25 PropertyGuru Asia Property Awards Grand Final \u0e04\u0e23\u0e31\u0e49\u0e07\u0e17\u0e35\u0e48 21 \u0e19\u0e34\u0e22\u0e32\u0e21\u0e04\u0e27\u0e32\u0e21\u0e40\u0e1b\u0e47\u0e19\u0e40\u0e25\u0e34\u0e28\u0e43\u0e19\u0e27\u0e07\u0e01\u0e32\u0e23\u0e2d\u0e2a\u0e31\u0e07\u0e2b\u0e32\u0e23\u0e34\u0e21\u0e17\u0e23\u0e31\u0e1e\u0e22\u0e4c \u0e04\u0e23\u0e2d\u0e1a\u0e04\u0e25",
-      "subreddit": "GlobeNewswire Inc.",
+      "id": "144637380",
+      "title": "Report: Nvidia CEO Jensen Huang admits to sex with more foreign nationals",
+      "subreddit": "Yahoo",
       "ups": 0,
       "tickers": [
-        "GUOCY"
+        "NVDA"
       ],
-      "hours_ago": 4.8,
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422308/0/th/%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%A7%E0%B8%B1%E0%B8%A5-propertyguru-asia-property-awards-grand-final-%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88-21-%E0%B8%99%E0%B8%B4%E0%B8%A2%E0%B8%B2%E0%B8%A1%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%A5%E0%B8%B4%E0%B8%A8%E0%B9%83%E0%B8%99%E0%B8%A7%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AD%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%B4%E0%B8%A1%E0%B8%97%E0%B8%A3%E0%B8%B1%E0%B8%9E%E0%B8%A2%E0%B9%8C-%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%9A%E0%B8%84%E0%B8%A5%E0%B8%B8%E0%B8%A1-13-%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%AB%E0%B8%A5%E0%B8%B2%E0%B8%81%E0%B8%AB%E0%B8%A5%E0%B8%B2%E0%B8%A2%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A2%E0%B8%B7%E0%B8%94%E0%B8%AB%E0%B8%A2%E0%B8%B8%E0%B9%88%E0%B8%99.html",
-      "is_news": true,
       "confirmed_tickers": [
-        "GUOCY"
-      ]
+        "NVDA"
+      ],
+      "hours_ago": 2.7,
+      "url": "https://finnhub.io/api/news?id=ad31b9ea9710f9e8dc5af25ec77c2ed60524ee570d24b9c74205e6bd2106eda7",
+      "is_news": true
     },
     {
-      "id": "d7275162a09f6d8d52dd729b056f5a1bf5ab9ed1b123fdefe2ad7742610f5834",
-      "title": "\uc81c21\ud68c \ud504\ub85c\ud37c\ud2f0\uad6c\ub8e8 \uc544\uc2dc\uc544 \ubd80\ub3d9\uc0b0 \uc5b4\uc6cc\uc988 (PropertyGuru Asia Property Awards)\uadf8\ub79c\ub4dc \ud30c\uc774\ub110, \ub2e4\uc591\uc131\uacfc \ud68c\ubcf5\ud0c4\ub825\uc131\uc744 \uac16\ucd98 13\uac1c \uc2dc\uc7a5\uc758 \ubd80\ub3d9\uc0b0 \uc0b0\uc5c5 \uc6b0\uc218\uc131\uc5d0 \uc0c8\ub85c\uc6b4 \uae30\uc900 \uc81c\uc2dc",
-      "subreddit": "GlobeNewswire Inc.",
+      "id": "144637381",
+      "title": "Nvidia Stock: Hold Your Breath and Sell. The Stock Could Drop to $100.",
+      "subreddit": "Yahoo",
       "ups": 0,
       "tickers": [
-        "GUOCY"
+        "NVDA"
       ],
-      "hours_ago": 4.8,
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422308/0/ko/%EC%A0%9C21%ED%9A%8C-%ED%94%84%EB%A1%9C%ED%8D%BC%ED%8B%B0%EA%B5%AC%EB%A3%A8-%EC%95%84%EC%8B%9C%EC%95%84-%EB%B6%80%EB%8F%99%EC%82%B0-%EC%96%B4%EC%9B%8C%EC%A6%88-propertyguru-asia-property-awards-%EA%B7%B8%EB%9E%9C%EB%93%9C-%ED%8C%8C%EC%9D%B4%EB%84%90-%EB%8B%A4%EC%96%91%EC%84%B1%EA%B3%BC-%ED%9A%8C%EB%B3%B5%ED%83%84%EB%A0%A5%EC%84%B1%EC%9D%84-%EA%B0%96%EC%B6%98-13%EA%B0%9C-%EC%8B%9C%EC%9E%A5%EC%9D%98-%EB%B6%80%EB%8F%99%EC%82%B0-%EC%82%B0%EC%97%85-%EC%9A%B0%EC%88%98%EC%84%B1%EC%97%90-%EC%83%88%EB%A1%9C%EC%9A%B4-%EA%B8%B0%EC%A4%80-%EC%A0%9C%EC%8B%9C.html",
-      "is_news": true,
       "confirmed_tickers": [
-        "GUOCY"
-      ]
+        "NVDA"
+      ],
+      "hours_ago": 2.9,
+      "url": "https://finnhub.io/api/news?id=0afb2544d1787060b42976608103f10db5675c5656542219fe9fcef460d263bd",
+      "is_news": true
     },
     {
-      "id": "cf8572c6d92791ec95d9826e73faf67811c0e4f21d72934926c7db783512a834",
-      "title": "PropertyGuru Asia Property Awards Grand Final Ke-21 Menetapkan Penanda Aras Kecemerlangan Hartanah Merentas 13 Pasaran y",
-      "subreddit": "GlobeNewswire Inc.",
+      "id": "144626948",
+      "title": "Dow Jones Futures: Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
+      "subreddit": "Yahoo",
       "ups": 0,
       "tickers": [
-        "GUOCY"
+        "ANT"
       ],
-      "hours_ago": 4.8,
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422308/0/ms/propertyguru-asia-property-awards-grand-final-ke-21-menetapkan-penanda-aras-kecemerlangan-hartanah-merentas-13-pasaran-yang-pelbagai-dan-berdaya-tahan.html",
-      "is_news": true,
       "confirmed_tickers": [
-        "GUOCY"
-      ]
+        "ANT"
+      ],
+      "hours_ago": 7.5,
+      "url": "https://finnhub.io/api/news?id=5456536b1f85d3d1b56d06cc3baab521be40efd24564e06326d6f912a6fbd232",
+      "is_news": true
     },
     {
-      "id": "7f5a9ba9fd26ec809b6935866ef126f831b8b67c476efdea2f6970171201cb2a",
-      "title": "\u7b2c 21 \u5c4a PropertyGuru \u4e9a\u6d32\u4e0d\u52a8\u4ea7\u5956\u603b\u51b3\u8d5b\uff0c\u6811\u7acb\u4e86\u6a2a\u8de8 13 \u4e2a\u591a\u5143\u4e14\u5bcc\u6709\u5f39\u6027\u7684\u5e02\u573a\u7684\u5353\u8d8a\u5730\u4ea7\u6807\u51c6",
-      "subreddit": "GlobeNewswire Inc.",
+      "id": "144628299",
+      "title": "Zohran Mamdani\u2019s Office Says It\u2019s \u2018Eager to Tax the Rich to Cut Our Costs\u2019 as NYC Council Projects $7.5 Billion in Extra",
+      "subreddit": "Yahoo",
       "ups": 0,
       "tickers": [
-        "GUOCY",
-        "UOLGY"
+        "ANT"
       ],
-      "hours_ago": 4.8,
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422308/0/zh-hans/%E7%AC%AC-21-%E5%B1%8A-propertyguru-%E4%BA%9A%E6%B4%B2%E4%B8%8D%E5%8A%A8%E4%BA%A7%E5%A5%96%E6%80%BB%E5%86%B3%E8%B5%9B-%E6%A0%91%E7%AB%8B%E4%BA%86%E6%A8%AA%E8%B7%A8-13-%E4%B8%AA%E5%A4%9A%E5%85%83%E4%B8%94%E5%AF%8C%E6%9C%89%E5%BC%B9%E6%80%A7%E7%9A%84%E5%B8%82%E5%9C%BA%E7%9A%84%E5%8D%93%E8%B6%8A%E5%9C%B0%E4%BA%A7%E6%A0%87%E5%87%86.html",
-      "is_news": true,
       "confirmed_tickers": [
-        "GUOCY"
-      ]
+        "ANT"
+      ],
+      "hours_ago": 8.9,
+      "url": "https://finnhub.io/api/news?id=0e7a371d3eef678d7a96eaad1717b9ee9153e221d3fdad2bda206083c0b11b12",
+      "is_news": true
     },
     {
-      "id": "7483f42063f62c02610d3230f857e8b0fbf1e800ea78ae172033b8f794eace88",
-      "title": "\u7b2c21\u56de\u30d7\u30ed\u30d1\u30c6\u30a3\u30b0\u30fc\u30eb\u30fc\u30fb\u30a2\u30b8\u30a2\u30fb\u30d7\u30ed\u30d1\u30c6\u30a3\u30fb\u30a2\u30ef\u30fc\u30c9\u306e\u30b0\u30e9\u30f3\u30c9\u30d5\u30a1\u30a4\u30ca\u30eb\u3001\u591a\u69d8\u304b\u3064\u30ec\u30b8\u30ea\u30a8\u30f3\u30c8\u306a13\u306e\u5e02\u5834\u306b\u304a\u3051\u308b\u4e0d\u52d5\u7523\u306e\u5353\u8d8a\u6027\u3092\u5b9a\u7fa9",
-      "subreddit": "GlobeNewswire Inc.",
+      "id": "144627883",
+      "title": "Beyond Record IPOs: IFR\u2019s US Editor Stephen Lacey, Live at NYSE",
+      "subreddit": "Yahoo",
       "ups": 0,
       "tickers": [
-        "GUOCY",
-        "UOLGY",
-        "MITEY"
+        "ANT"
       ],
-      "hours_ago": 4.8,
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422308/0/ja/%E7%AC%AC21%E5%9B%9E%E3%83%97%E3%83%AD%E3%83%91%E3%83%86%E3%82%A3%E3%82%B0%E3%83%BC%E3%83%AB%E3%83%BC-%E3%82%A2%E3%82%B8%E3%82%A2-%E3%83%97%E3%83%AD%E3%83%91%E3%83%86%E3%82%A3-%E3%82%A2%E3%83%AF%E3%83%BC%E3%83%89%E3%81%AE%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%83%95%E3%82%A1%E3%82%A4%E3%83%8A%E3%83%AB-%E5%A4%9A%E6%A7%98%E3%81%8B%E3%81%A4%E3%83%AC%E3%82%B8%E3%83%AA%E3%82%A8%E3%83%B3%E3%83%88%E3%81%AA13%E3%81%AE%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%8D%E5%8B%95%E7%94%A3%E3%81%AE%E5%8D%93%E8%B6%8A%E6%80%A7%E3%82%92%E5%AE%9A%E7%BE%A9.html",
-      "is_news": true,
       "confirmed_tickers": [
-        "GUOCY"
-      ]
+        "ANT"
+      ],
+      "hours_ago": 9.0,
+      "url": "https://finnhub.io/api/news?id=89f13a9b84df61271c4803949664565791ae69494ca6cb453bf6f522e1bf8c05",
+      "is_news": true
     },
     {
-      "id": "043f1f598d2acd2682004f640a76ce7baceaaa6a9bf7a5268f617c04a6c81547",
-      "title": "Grand Final PropertyGuru Asia Property Awards ke-21 menetapkan standar keunggulan real estat di 13 pasar yang beragam da",
-      "subreddit": "GlobeNewswire Inc.",
+      "id": "144628003",
+      "title": "OpenAI impresses with release of \"SkyDive\", AI build-out spending not over for Oracle",
+      "subreddit": "Yahoo",
       "ups": 0,
       "tickers": [
-        "GUOCY"
+        "ANT"
       ],
-      "hours_ago": 4.8,
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422308/0/id/grand-final-propertyguru-asia-property-awards-ke-21-menetapkan-standar-keunggulan-real-estat-di-13-pasar-yang-beragam-dan-tangguh.html",
-      "is_news": true,
       "confirmed_tickers": [
-        "GUOCY"
-      ]
+        "ANT"
+      ],
+      "hours_ago": 9.2,
+      "url": "https://finnhub.io/api/news?id=af0332fdbcb1886fa3848fde76d3e8037fabe9afefa6b4f97193d7be75894a99",
+      "is_news": true
     },
     {
-      "id": "d55b9b51de794a82b982c6e0dbf61c80783cedfe98a040666243058d6597bdc7",
-      "title": "SK hynix Inc. Investor News: If You Have Suffered Losses in SK hynix Inc. (NASDAQ: SKHY), You Are Encouraged to Contact ",
-      "subreddit": "GlobeNewswire Inc.",
+      "id": "144628301",
+      "title": "The 3 Best Artificial Intelligence (AI) Stocks to Own Alongside Anthropic",
+      "subreddit": "Yahoo",
       "ups": 0,
       "tickers": [
-        "SKHY",
-        "BLLN",
-        "LKQ"
+        "ANT"
       ],
-      "hours_ago": 5.0,
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422307/673/en/sk-hynix-inc-investor-news-if-you-have-suffered-losses-in-sk-hynix-inc-nasdaq-skhy-you-are-encouraged-to-contact-the-rosen-law-firm-about-your-rights.html",
-      "is_news": true,
       "confirmed_tickers": [
-        "BLLN"
-      ]
+        "ANT"
+      ],
+      "hours_ago": 9.6,
+      "url": "https://finnhub.io/api/news?id=1f4e71e5d0bf39c260a7c8fbd36cd328395ca4b14f1bfb961af4b4c3d75ce06f",
+      "is_news": true
     },
     {
-      "id": "449067c4b1c5574497cde0c52f8e08e492220dac4790a4be2ed04700d1908460",
-      "title": "LKQ Investor News: If You Have Suffered Losses in LKQ Corporation, You Are Encouraged to Contact The Rosen Law Firm Abou",
-      "subreddit": "GlobeNewswire Inc.",
+      "id": "144547754",
+      "title": "Beyond Meat: 3 Key Takeaways for Long-Term Investors",
+      "subreddit": "Yahoo",
       "ups": 0,
       "tickers": [
-        "LKQ",
-        "BLLN",
-        "SKHY"
+        "BYND"
       ],
-      "hours_ago": 5.5,
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422305/673/en/lkq-investor-news-if-you-have-suffered-losses-in-lkq-corporation-you-are-encouraged-to-contact-the-rosen-law-firm-about-your-rights.html",
-      "is_news": true,
       "confirmed_tickers": [
-        "BLLN"
-      ]
+        "BYND"
+      ],
+      "hours_ago": 108.9,
+      "url": "https://finnhub.io/api/news?id=34fad99d4f88b166336861366aa7a74c947d71394b59ce3a261704c2e80a20e6",
+      "is_news": true
     }
   ]
 }
