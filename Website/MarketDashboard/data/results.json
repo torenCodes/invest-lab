@@ -1,11 +1,11 @@
 {
-  "scan_time": "2026-12-16T07:24:12.262257+00:00",
+  "scan_time": "2026-12-16T08:06:07.921842+00:00",
   "next_scan_info": "Weekdays 9:35am, 11:30am & 1:30pm ET",
   "total_scanned": 64,
   "universe_source": "Yahoo screener (custom): gainers + most active",
   "social_sources": {
     "apewisdom": 100,
-    "stocktwits_trending": 30
+    "stocktwits_trending": 27
   },
   "day_trades": [
     {
@@ -23,12 +23,12 @@
         "Top gainer (+9.9%)",
         "High volume",
         "Strong move (+9.9%)",
-        "Reddit chatter (#4, 150 mentions)",
+        "Reddit chatter (#4, 149 mentions)",
         "Unusual volume (Finviz)",
         "Closing strong",
         "Sector leader (Technology)"
       ],
-      "reddit_mentions": 0,
+      "reddit_mentions": 1,
       "market_cap": 344445800059.7307,
       "is_gainer": true,
       "is_active": true,
@@ -61,12 +61,12 @@
       "signals": [
         "Top gainer (+36.2%)",
         "Strong move (+36.2%)",
-        "Trending buzz (19)",
+        "Reddit chatter (#14, 54 mentions)",
         "Yahoo trending (#2)",
         "Unusual volume (Finviz)",
         "Closing strong"
       ],
-      "reddit_mentions": 19,
+      "reddit_mentions": 0,
       "market_cap": 200498788.42547768,
       "is_gainer": true,
       "is_active": false,
@@ -86,44 +86,6 @@
       "score_normalized": 79
     },
     {
-      "ticker": "CBRS",
-      "name": "Cerebras Systems Inc",
-      "sector": "Semiconductors",
-      "current_price": 108.97,
-      "change_pct": 6.8019,
-      "high": 113.56,
-      "low": 103.854,
-      "open": 103.854,
-      "prev_close": 102.03,
-      "score": 53,
-      "signals": [
-        "Top gainer (+6.8%)",
-        "Strong move (+6.8%)",
-        "Trending buzz (15)",
-        "Yahoo trending (#6)",
-        "Closing strong",
-        "Sector leader (Semiconductors)"
-      ],
-      "reddit_mentions": 15,
-      "market_cap": 24985497313.011368,
-      "is_gainer": true,
-      "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/CBRS.png",
-      "weburl": "https://www.cerebras.ai",
-      "yahoo_trending_rank": 6,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 0.12,
-          "estimate": -0.14,
-          "beat": true,
-          "surprise_pct": 183.0
-        }
-      },
-      "score_normalized": 75
-    },
-    {
       "ticker": "RLAY",
       "name": "Relay Therapeutics, Inc.",
       "sector": "Biotechnology",
@@ -133,17 +95,16 @@
       "low": 21.385,
       "open": 21.5,
       "prev_close": 19.58,
-      "score": 52,
+      "score": 47,
       "signals": [
         "Top gainer (+16.5%)",
         "Strong move (+16.5%)",
-        "Trending activity (7)",
         "Yahoo trending (#14)",
         "Unusual volume (Finviz)",
         "Closing strong",
         "Sector leader (Biotechnology)"
       ],
-      "reddit_mentions": 7,
+      "reddit_mentions": 0,
       "market_cap": 5040085551.939734,
       "is_gainer": true,
       "is_active": false,
@@ -160,38 +121,81 @@
           "surprise_pct": 8.5
         }
       },
-      "score_normalized": 73
+      "score_normalized": 66
     },
     {
-      "ticker": "ANT",
-      "name": "Anthropic, PBC",
-      "sector": "Technology",
-      "current_price": 129.22,
-      "change_pct": 4.8779,
-      "high": 131.84,
-      "low": 123.31,
-      "open": 125.81,
-      "prev_close": 123.21,
-      "score": 40,
+      "ticker": "CBRS",
+      "name": "Cerebras Systems Inc",
+      "sector": "Semiconductors",
+      "current_price": 108.97,
+      "change_pct": 6.8019,
+      "high": 113.56,
+      "low": 103.854,
+      "open": 103.854,
+      "prev_close": 102.03,
+      "score": 43,
       "signals": [
-        "High volume",
-        "Good move (+4.9%)",
-        "Trending buzz (18)",
-        "Yahoo trending (#3)",
-        "Closing strong"
+        "Top gainer (+6.8%)",
+        "Strong move (+6.8%)",
+        "Yahoo trending (#6)",
+        "Closing strong",
+        "Sector leader (Semiconductors)"
       ],
-      "reddit_mentions": 18,
-      "market_cap": 1727237503092.3699,
-      "is_gainer": false,
-      "is_active": true,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950839624896.png",
-      "weburl": "https://www.anthropic.com",
-      "yahoo_trending_rank": 3,
+      "reddit_mentions": 0,
+      "market_cap": 24985497313.011368,
+      "is_gainer": true,
+      "is_active": false,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/CBRS.png",
+      "weburl": "https://www.cerebras.ai",
+      "yahoo_trending_rank": 6,
       "earnings_info": {
         "upcoming": null,
-        "recent": null
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 0.12,
+          "estimate": -0.14,
+          "beat": true,
+          "surprise_pct": 183.0
+        }
       },
-      "score_normalized": 56
+      "score_normalized": 61
+    },
+    {
+      "ticker": "OCUL",
+      "name": "Ocular Therapeutix, Inc.",
+      "sector": "Pharmaceuticals",
+      "current_price": 5.69,
+      "change_pct": 8.7954,
+      "high": 5.896529,
+      "low": 5.46,
+      "open": 5.46,
+      "prev_close": 5.23,
+      "score": 41,
+      "signals": [
+        "Top gainer (+8.8%)",
+        "Strong move (+8.8%)",
+        "StockTwits trending (#6)",
+        "Closing strong",
+        "Sector leader (Pharmaceuticals)"
+      ],
+      "reddit_mentions": 0,
+      "market_cap": 1251929977.877629,
+      "is_gainer": true,
+      "is_active": false,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/OCUL.png",
+      "weburl": "https://www.ocutx.com/",
+      "yahoo_trending_rank": null,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": -0.42,
+          "estimate": -0.37,
+          "beat": false,
+          "surprise_pct": -13.5
+        }
+      },
+      "score_normalized": 58
     },
     {
       "ticker": "SPCX",
@@ -207,11 +211,11 @@
       "signals": [
         "High volume",
         "Moderate move (+1.6%)",
-        "Reddit chatter (#9, 73 mentions)",
+        "Reddit chatter (#8, 75 mentions)",
         "Yahoo trending (#9)",
         "Closing strong"
       ],
-      "reddit_mentions": 12,
+      "reddit_mentions": 0,
       "market_cap": 2026973686268.5337,
       "is_gainer": false,
       "is_active": true,
@@ -231,33 +235,141 @@
       "score_normalized": 56
     }
   ],
-  "buzz_source": "trending",
+  "buzz_source": "news",
   "reddit_cards": [
     {
+      "ticker": "GUOCY",
+      "mentions": 7,
+      "name": "GuocoLand Ltd",
+      "sector": "Real Estate",
+      "current_price": 0,
+      "change_pct": null,
+      "high": 0,
+      "low": 0,
+      "open": 0,
+      "prev_close": 0,
+      "market_cap": 1964290105.0,
+      "score": 0,
+      "signals": [
+        "News buzz (7 mentions)"
+      ],
+      "reddit_mentions": 7,
+      "is_gainer": false,
+      "is_active": false,
+      "yahoo_trending_rank": null,
+      "social": {
+        "reddit": 7,
+        "sources": [
+          "Reddit"
+        ]
+      },
+      "earnings_info": {
+        "upcoming": null,
+        "recent": null
+      },
+      "score_normalized": 0
+    },
+    {
+      "ticker": "GOOG",
+      "mentions": 3,
+      "name": "Alphabet Inc.",
+      "sector": "Media",
+      "current_price": 258.92,
+      "change_pct": -1.5663,
+      "high": 266.59,
+      "low": 258.81,
+      "open": 264.8,
+      "prev_close": 263.04,
+      "market_cap": 3228035580000.0,
+      "score": 0,
+      "signals": [
+        "News buzz (3 mentions)"
+      ],
+      "reddit_mentions": 3,
+      "is_gainer": false,
+      "is_active": false,
+      "yahoo_trending_rank": null,
+      "social": {
+        "trend_pct": 180,
+        "reddit": 84,
+        "st_bull": 21,
+        "st_msgs": 30,
+        "sources": [
+          "Reddit",
+          "StockTwits"
+        ]
+      },
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 2.67,
+          "estimate": 3.11,
+          "beat": false,
+          "surprise_pct": -14.1
+        }
+      },
+      "score_normalized": 0
+    },
+    {
+      "ticker": "GOOGL",
+      "mentions": 3,
+      "name": "Alphabet Inc.",
+      "sector": "Media",
+      "current_price": 262.57,
+      "change_pct": -1.5079,
+      "high": 270.32,
+      "low": 262.23,
+      "open": 268.84,
+      "prev_close": 266.59,
+      "market_cap": 3228035580000.0,
+      "score": 0,
+      "signals": [
+        "News buzz (3 mentions)"
+      ],
+      "reddit_mentions": 3,
+      "is_gainer": false,
+      "is_active": false,
+      "yahoo_trending_rank": null,
+      "social": {
+        "trend_pct": 68,
+        "reddit": 62,
+        "st_bull": 75,
+        "st_msgs": 30,
+        "sources": [
+          "Reddit",
+          "StockTwits"
+        ]
+      },
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 2.67,
+          "estimate": 3.11,
+          "beat": false,
+          "surprise_pct": -14.1
+        }
+      },
+      "score_normalized": 0
+    },
+    {
       "ticker": "NVDA",
-      "mentions": 20,
       "name": "NVIDIA Corporation",
       "sector": "Semiconductors",
       "current_price": 119.22,
       "change_pct": -3.5593,
-      "high": 123.565,
-      "low": 119.11,
-      "open": 123.14,
-      "prev_close": 123.62,
       "market_cap": 2861280063571.784,
       "score": 0,
-      "signals": [
-        "Trending buzz (20 mentions)",
-        "Yahoo trending (#1)"
-      ],
-      "reddit_mentions": 20,
+      "signals": [],
+      "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "yahoo_trending_rank": 1,
+      "mentions": 1109,
       "social": {
-        "trend_pct": 85,
-        "reddit": 1107,
-        "st_bull": 65,
+        "trend_pct": 83,
+        "reddit": 1109,
+        "st_bull": 82,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -277,96 +389,6 @@
       "score_normalized": 0
     },
     {
-      "ticker": "BYND",
-      "name": "Beyond Meat, Inc.",
-      "sector": "Food Products",
-      "current_price": 10.69,
-      "change_pct": 36.1783,
-      "high": 10.7,
-      "low": 7.7076,
-      "open": 7.76,
-      "prev_close": 7.85,
-      "score": 56,
-      "signals": [
-        "Top gainer (+36.2%)",
-        "Strong move (+36.2%)",
-        "Trending buzz (19)",
-        "Yahoo trending (#2)",
-        "Unusual volume (Finviz)",
-        "Closing strong"
-      ],
-      "reddit_mentions": 19,
-      "market_cap": 200498788.42547768,
-      "is_gainer": true,
-      "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/BYND.png",
-      "weburl": "https://www.beyondmeat.com",
-      "yahoo_trending_rank": 2,
-      "mentions": 19,
-      "social": {
-        "trend_pct": 1700,
-        "reddit": 54,
-        "st_bull": 83,
-        "st_msgs": 30,
-        "sources": [
-          "Reddit",
-          "StockTwits"
-        ]
-      },
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": -2.21,
-          "estimate": -2.02,
-          "beat": false,
-          "surprise_pct": -9.2
-        }
-      },
-      "score_normalized": 79
-    },
-    {
-      "ticker": "ANT",
-      "name": "Anthropic, PBC",
-      "sector": "Technology",
-      "current_price": 129.22,
-      "change_pct": 4.8779,
-      "high": 131.84,
-      "low": 123.31,
-      "open": 125.81,
-      "prev_close": 123.21,
-      "score": 40,
-      "signals": [
-        "High volume",
-        "Good move (+4.9%)",
-        "Trending buzz (18)",
-        "Yahoo trending (#3)",
-        "Closing strong"
-      ],
-      "reddit_mentions": 18,
-      "market_cap": 1727237503092.3699,
-      "is_gainer": false,
-      "is_active": true,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950839624896.png",
-      "weburl": "https://www.anthropic.com",
-      "yahoo_trending_rank": 3,
-      "mentions": 18,
-      "social": {
-        "reddit": 18,
-        "st_bull": 33,
-        "st_msgs": 30,
-        "sources": [
-          "Reddit",
-          "StockTwits"
-        ]
-      },
-      "earnings_info": {
-        "upcoming": null,
-        "recent": null
-      },
-      "score_normalized": 56
-    },
-    {
       "ticker": "ORCL",
       "name": "Oracle Corporation",
       "sector": "Technology",
@@ -381,27 +403,24 @@
         "Top gainer (+9.9%)",
         "High volume",
         "Strong move (+9.9%)",
-        "Reddit chatter (#4, 150 mentions)",
+        "Reddit chatter (#4, 149 mentions)",
         "Unusual volume (Finviz)",
         "Closing strong",
         "Sector leader (Technology)"
       ],
-      "reddit_mentions": 0,
+      "reddit_mentions": 1,
       "market_cap": 344445800059.7307,
       "is_gainer": true,
       "is_active": true,
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/ORCL.png",
       "weburl": "https://www.oracle.com/",
       "yahoo_trending_rank": null,
-      "mentions": 150,
+      "mentions": 149,
       "social": {
         "trend_pct": -60,
-        "reddit": 150,
-        "st_bull": 82,
-        "st_msgs": 30,
+        "reddit": 149,
         "sources": [
-          "Reddit",
-          "StockTwits"
+          "Reddit"
         ]
       },
       "earnings_info": {
@@ -428,10 +447,10 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 144,
+      "mentions": 143,
       "social": {
-        "trend_pct": -20,
-        "reddit": 144,
+        "trend_pct": -21,
+        "reddit": 143,
         "sources": [
           "Reddit"
         ]
@@ -447,41 +466,20 @@
         }
       },
       "score_normalized": 0
-    },
-    {
-      "ticker": "AMD",
-      "name": "Advanced Micro Devices, Inc.",
-      "sector": "Semiconductors",
-      "current_price": 415.79,
-      "change_pct": 1.7846,
-      "market_cap": 681931890265.1989,
-      "score": 0,
-      "signals": [],
-      "reddit_mentions": 0,
-      "is_gainer": false,
-      "is_active": false,
-      "mentions": 91,
-      "social": {
-        "trend_pct": 107,
-        "reddit": 91,
-        "sources": [
-          "Reddit"
-        ]
-      },
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 2.09,
-          "estimate": 1.97,
-          "beat": true,
-          "surprise_pct": 6.1
-        }
-      },
-      "score_normalized": 0
     }
   ],
   "chatter_emerging": [
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet Inc.",
+      "sector": "Media",
+      "mentions": 84,
+      "prev": 30,
+      "trend_pct": 180,
+      "current_price": 258.92,
+      "change_pct": -1.5663,
+      "market_cap": 3228035580000.0
+    },
     {
       "ticker": "BYND",
       "name": "Beyond Meat, Inc.",
@@ -494,26 +492,15 @@
       "market_cap": 200498788.42547768
     },
     {
-      "ticker": "GOOG",
-      "name": "Alphabet Inc.",
+      "ticker": "NYT",
+      "name": "The New York Times Company",
       "sector": "Media",
-      "mentions": 82,
-      "prev": 32,
-      "trend_pct": 156,
-      "current_price": 258.92,
-      "change_pct": -1.5663,
-      "market_cap": 3228035580000.0
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon.com Inc",
-      "sector": "Retail",
-      "mentions": 28,
-      "prev": 10,
-      "trend_pct": 180,
-      "current_price": 250.87,
-      "change_pct": -0.9515,
-      "market_cap": 2712691840548.894
+      "mentions": 23,
+      "prev": 3,
+      "trend_pct": 667,
+      "current_price": 72.32,
+      "change_pct": -2.2438,
+      "market_cap": 11564354896.359015
     }
   ],
   "sector_rotation": {
@@ -1228,169 +1215,76 @@
   },
   "reddit_feed": [
     {
-      "id": "144637377",
-      "title": "Nvidia vs. Micron: Which Artificial Intelligence (AI) Stock Is the Better Buy Right Now?",
-      "subreddit": "Yahoo",
+      "id": "d79f4fe348f65e27e72c1a1b9f142ff91778a8fd5c33073b44bfc5fd8a113c9e",
+      "title": "Nvidia Is Now Down More Than 50%. History Says This Is What Happens Next",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "NVDA",
+        "GOOG",
+        "GOOGL",
+        "GOOGM",
+        "GOOGN"
+      ],
+      "hours_ago": 0.4,
+      "url": "https://www.fool.com/investing/2026/12/16/nvidia-is-now-down-more-than-50-history-says-this-is-when-it-will-recover-those-losse/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "NVDA",
+        "GOOG",
+        "GOOGL"
+      ]
+    },
+    {
+      "id": "35b41df8f4301fc860c4bed822cad9bf7c3493ad4c2bbd8cc75af3bc8ed64be9",
+      "title": "Cathie Wood Has 20% of the Ark Innovation ETF Portfolio in 2 Elon Musk AI Stocks",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "TSLA",
+        "ARKK",
+        "GOOG",
+        "GOOGL",
+        "GOOGM"
+      ],
+      "hours_ago": 0.6,
+      "url": "https://www.fool.com/investing/2026/12/16/cathie-wood-has-20-of-the-ark-innovation-etf-portfolio-in-2-elon-musk-ai-stocks/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "GOOG",
+        "GOOGL"
+      ]
+    },
+    {
+      "id": "6ce387b2b01f0ecbaf6a9d081ddea9053bb1dc45f2bff6d53a48df5d0c54bd31",
+      "title": "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028",
+      "subreddit": "The Motley Fool",
       "ups": 0,
       "tickers": [
         "NVDA"
       ],
+      "hours_ago": 6.1,
+      "url": "https://www.fool.com/investing/2026/12/15/prediction-nvidia-stock-will-recover-its-october-record-high-by-june-2028/?source=iedfolrf0000001",
+      "is_news": true,
       "confirmed_tickers": [
         "NVDA"
-      ],
-      "hours_ago": 2.1,
-      "url": "https://finnhub.io/api/news?id=00a3e18d3def7ca4745578c916a77a7adc7c3fc863872161a4cb7c91116dc0b3",
-      "is_news": true
+      ]
     },
     {
-      "id": "144637378",
-      "title": "Bank of America aggressively revamps Nvidia stock target for 2027",
-      "subreddit": "Yahoo",
+      "id": "1502285ddb41a59cfd0cc052bb348e2a234da1a5e14606818878870d5c269eff",
+      "title": "Micron Reports on Thursday. History Says What Sandisk Stock Usually Does the Day After.",
+      "subreddit": "The Motley Fool",
       "ups": 0,
       "tickers": [
-        "NVDA"
+        "MU",
+        "SNDK"
       ],
+      "hours_ago": 6.1,
+      "url": "https://www.fool.com/investing/2026/12/15/micron-reports-on-thursday-history-says-what-sandisk-stock-usually-does-the-day-after/?source=iedfolrf0000001",
+      "is_news": true,
       "confirmed_tickers": [
-        "NVDA"
-      ],
-      "hours_ago": 2.4,
-      "url": "https://finnhub.io/api/news?id=dcf145e96f3193921f619e197281a1c43169c449d1ad36d753c894db3461c221",
-      "is_news": true
-    },
-    {
-      "id": "144636600",
-      "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge \u2014 SPY, NVDA, QQQ, ANT In Focus",
-      "subreddit": "Yahoo",
-      "ups": 0,
-      "tickers": [
-        "NVDA"
-      ],
-      "confirmed_tickers": [
-        "NVDA"
-      ],
-      "hours_ago": 2.6,
-      "url": "https://finnhub.io/api/news?id=1f17fcc0a30d6c188fb2962d845ccaf4797f20c27cc199bceafbd63f94f08094",
-      "is_news": true
-    },
-    {
-      "id": "144637380",
-      "title": "Report: Nvidia CEO Jensen Huang admits to sex with more foreign nationals",
-      "subreddit": "Yahoo",
-      "ups": 0,
-      "tickers": [
-        "NVDA"
-      ],
-      "confirmed_tickers": [
-        "NVDA"
-      ],
-      "hours_ago": 2.7,
-      "url": "https://finnhub.io/api/news?id=ad31b9ea9710f9e8dc5af25ec77c2ed60524ee570d24b9c74205e6bd2106eda7",
-      "is_news": true
-    },
-    {
-      "id": "144637381",
-      "title": "Nvidia Stock: Hold Your Breath and Sell. The Stock Could Drop to $100.",
-      "subreddit": "Yahoo",
-      "ups": 0,
-      "tickers": [
-        "NVDA"
-      ],
-      "confirmed_tickers": [
-        "NVDA"
-      ],
-      "hours_ago": 2.9,
-      "url": "https://finnhub.io/api/news?id=0afb2544d1787060b42976608103f10db5675c5656542219fe9fcef460d263bd",
-      "is_news": true
-    },
-    {
-      "id": "144626948",
-      "title": "Dow Jones Futures: Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
-      "subreddit": "Yahoo",
-      "ups": 0,
-      "tickers": [
-        "ANT"
-      ],
-      "confirmed_tickers": [
-        "ANT"
-      ],
-      "hours_ago": 7.5,
-      "url": "https://finnhub.io/api/news?id=5456536b1f85d3d1b56d06cc3baab521be40efd24564e06326d6f912a6fbd232",
-      "is_news": true
-    },
-    {
-      "id": "144628299",
-      "title": "Zohran Mamdani\u2019s Office Says It\u2019s \u2018Eager to Tax the Rich to Cut Our Costs\u2019 as NYC Council Projects $7.5 Billion in Extra",
-      "subreddit": "Yahoo",
-      "ups": 0,
-      "tickers": [
-        "ANT"
-      ],
-      "confirmed_tickers": [
-        "ANT"
-      ],
-      "hours_ago": 8.9,
-      "url": "https://finnhub.io/api/news?id=0e7a371d3eef678d7a96eaad1717b9ee9153e221d3fdad2bda206083c0b11b12",
-      "is_news": true
-    },
-    {
-      "id": "144627883",
-      "title": "Beyond Record IPOs: IFR\u2019s US Editor Stephen Lacey, Live at NYSE",
-      "subreddit": "Yahoo",
-      "ups": 0,
-      "tickers": [
-        "ANT"
-      ],
-      "confirmed_tickers": [
-        "ANT"
-      ],
-      "hours_ago": 9.0,
-      "url": "https://finnhub.io/api/news?id=89f13a9b84df61271c4803949664565791ae69494ca6cb453bf6f522e1bf8c05",
-      "is_news": true
-    },
-    {
-      "id": "144628003",
-      "title": "OpenAI impresses with release of \"SkyDive\", AI build-out spending not over for Oracle",
-      "subreddit": "Yahoo",
-      "ups": 0,
-      "tickers": [
-        "ANT"
-      ],
-      "confirmed_tickers": [
-        "ANT"
-      ],
-      "hours_ago": 9.2,
-      "url": "https://finnhub.io/api/news?id=af0332fdbcb1886fa3848fde76d3e8037fabe9afefa6b4f97193d7be75894a99",
-      "is_news": true
-    },
-    {
-      "id": "144628301",
-      "title": "The 3 Best Artificial Intelligence (AI) Stocks to Own Alongside Anthropic",
-      "subreddit": "Yahoo",
-      "ups": 0,
-      "tickers": [
-        "ANT"
-      ],
-      "confirmed_tickers": [
-        "ANT"
-      ],
-      "hours_ago": 9.6,
-      "url": "https://finnhub.io/api/news?id=1f4e71e5d0bf39c260a7c8fbd36cd328395ca4b14f1bfb961af4b4c3d75ce06f",
-      "is_news": true
-    },
-    {
-      "id": "144547754",
-      "title": "Beyond Meat: 3 Key Takeaways for Long-Term Investors",
-      "subreddit": "Yahoo",
-      "ups": 0,
-      "tickers": [
-        "BYND"
-      ],
-      "confirmed_tickers": [
-        "BYND"
-      ],
-      "hours_ago": 108.9,
-      "url": "https://finnhub.io/api/news?id=34fad99d4f88b166336861366aa7a74c947d71394b59ce3a261704c2e80a20e6",
-      "is_news": true
+        "MU"
+      ]
     }
   ]
 }
