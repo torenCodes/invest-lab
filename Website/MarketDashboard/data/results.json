@@ -1,13 +1,52 @@
 {
-  "scan_time": "2026-12-16T21:57:25.491581+00:00",
+  "scan_time": "2026-12-16T22:42:08.050596+00:00",
   "next_scan_info": "Weekdays 9:35am, 11:30am & 1:30pm ET",
   "total_scanned": 62,
   "universe_source": "Yahoo screener (custom): gainers + most active",
   "social_sources": {
     "apewisdom": 100,
-    "stocktwits_trending": 29
+    "stocktwits_trending": 27
   },
   "day_trades": [
+    {
+      "ticker": "SNDK",
+      "name": "SanDisk Corporation",
+      "sector": "Technology",
+      "current_price": 92.01,
+      "change_pct": 11.8663,
+      "high": 92.57,
+      "low": 86.85,
+      "open": 86.905,
+      "prev_close": 82.25,
+      "score": 58,
+      "signals": [
+        "Top gainer (+11.9%)",
+        "High volume",
+        "Strong move (+11.9%)",
+        "Reddit chatter (#18, 27 mentions)",
+        "Yahoo trending (#10)",
+        "Closing strong",
+        "Sector leader (Technology)"
+      ],
+      "reddit_mentions": 1,
+      "market_cap": 93626390575.80336,
+      "is_gainer": true,
+      "is_active": true,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950906460416.png",
+      "weburl": "https://www.sandisk.com/",
+      "yahoo_trending_rank": 10,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 6.19,
+          "estimate": 5.89,
+          "beat": true,
+          "surprise_pct": 5.0
+        }
+      },
+      "score_normalized": 82
+    },
     {
       "ticker": "CBRS",
       "name": "Cerebras Systems Inc",
@@ -18,11 +57,11 @@
       "low": 117.918,
       "open": 118.29,
       "prev_close": 108.97,
-      "score": 53,
+      "score": 48,
       "signals": [
         "Top gainer (+17.1%)",
         "Strong move (+17.1%)",
-        "StockTwits trending (#2)",
+        "StockTwits trending (#16)",
         "Yahoo trending (#7)",
         "Closing strong",
         "Sector leader (Semiconductors)"
@@ -44,7 +83,7 @@
           "surprise_pct": 183.0
         }
       },
-      "score_normalized": 75
+      "score_normalized": 68
     },
     {
       "ticker": "CRWV",
@@ -56,15 +95,14 @@
       "low": 42.9576,
       "open": 43.75,
       "prev_close": 41.24,
-      "score": 53,
+      "score": 48,
       "signals": [
         "Top gainer (+14.4%)",
         "High volume",
         "Strong move (+14.4%)",
-        "Reddit chatter (#32, 16 mentions)",
-        "Yahoo trending (#5)",
-        "Closing strong",
-        "Sector leader (Technology)"
+        "Reddit chatter (#33, 15 mentions)",
+        "Yahoo trending (#4)",
+        "Closing strong"
       ],
       "reddit_mentions": 0,
       "market_cap": 23223303803.3507,
@@ -72,7 +110,7 @@
       "is_active": true,
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950683281286.png",
       "weburl": "https://www.coreweave.com",
-      "yahoo_trending_rank": 5,
+      "yahoo_trending_rank": 4,
       "earnings_info": {
         "upcoming": null,
         "recent": {
@@ -83,7 +121,7 @@
           "surprise_pct": 19.6
         }
       },
-      "score_normalized": 75
+      "score_normalized": 68
     },
     {
       "ticker": "FRVO",
@@ -99,11 +137,11 @@
       "signals": [
         "Top gainer (+22.6%)",
         "Strong move (+22.6%)",
-        "StockTwits trending (#10)",
+        "StockTwits trending (#4)",
         "Yahoo trending (#8)",
         "Closing strong"
       ],
-      "reddit_mentions": 1,
+      "reddit_mentions": 0,
       "market_cap": 3982781518.4639254,
       "is_gainer": true,
       "is_active": false,
@@ -170,12 +208,11 @@
       "low": 7.4,
       "open": 7.78,
       "prev_close": 6.7,
-      "score": 44,
+      "score": 39,
       "signals": [
         "Top gainer (+16.3%)",
         "High volume",
         "Strong move (+16.3%)",
-        "StockTwits trending (#29)",
         "Unusual volume (Finviz)",
         "Closing strong"
       ],
@@ -196,44 +233,7 @@
           "surprise_pct": -38.4
         }
       },
-      "score_normalized": 62
-    },
-    {
-      "ticker": "SNDK",
-      "name": "SanDisk Corporation",
-      "sector": "Technology",
-      "current_price": 92.01,
-      "change_pct": 11.8663,
-      "high": 92.57,
-      "low": 86.85,
-      "open": 86.905,
-      "prev_close": 82.25,
-      "score": 41,
-      "signals": [
-        "Top gainer (+11.9%)",
-        "High volume",
-        "Strong move (+11.9%)",
-        "Reddit chatter (#17, 34 mentions)",
-        "Closing strong"
-      ],
-      "reddit_mentions": 2,
-      "market_cap": 93626390575.80336,
-      "is_gainer": true,
-      "is_active": true,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950906460416.png",
-      "weburl": "https://www.sandisk.com/",
-      "yahoo_trending_rank": null,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 6.19,
-          "estimate": 5.89,
-          "beat": true,
-          "surprise_pct": 5.0
-        }
-      },
-      "score_normalized": 58
+      "score_normalized": 55
     }
   ],
   "buzz_source": "news",
@@ -280,104 +280,34 @@
       "score_normalized": 0
     },
     {
-      "ticker": "PFE",
-      "mentions": 3,
-      "name": "Pfizer Inc.",
-      "sector": "Pharmaceuticals",
-      "current_price": 25.5,
-      "change_pct": -4.0993,
-      "high": 26.205,
-      "low": 25.42,
-      "open": 26.02,
-      "prev_close": 26.59,
-      "market_cap": 151559100018.26215,
-      "score": 0,
-      "signals": [
-        "News buzz (3 mentions)"
-      ],
-      "reddit_mentions": 3,
-      "is_gainer": false,
-      "is_active": false,
-      "yahoo_trending_rank": null,
-      "social": {
-        "reddit": 3,
-        "st_bull": 60,
-        "st_msgs": 30,
-        "sources": [
-          "Reddit",
-          "StockTwits"
-        ]
-      },
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 0.87,
-          "estimate": 0.74,
-          "beat": true,
-          "surprise_pct": 17.6
-        }
-      },
-      "score_normalized": 0
-    },
-    {
-      "ticker": "LLY",
-      "mentions": 3,
-      "name": "Eli Lilly and Company",
-      "sector": "Pharmaceuticals",
-      "current_price": 1331.11,
-      "change_pct": -1.2149,
-      "high": 1341.06,
-      "low": 1320,
-      "open": 1332.125,
-      "prev_close": 1347.48,
-      "market_cap": 1267635043320.8367,
-      "score": 0,
-      "signals": [
-        "News buzz (3 mentions)"
-      ],
-      "reddit_mentions": 3,
-      "is_gainer": false,
-      "is_active": false,
-      "yahoo_trending_rank": null,
-      "social": {
-        "reddit": 3,
-        "st_bull": 89,
-        "st_msgs": 30,
-        "sources": [
-          "Reddit",
-          "StockTwits"
-        ]
-      },
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 7.48,
-          "estimate": 6.32,
-          "beat": true,
-          "surprise_pct": 18.3
-        }
-      },
-      "score_normalized": 0
-    },
-    {
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
       "sector": "Semiconductors",
       "current_price": 123.28,
       "change_pct": 3.4055,
+      "high": 124.44,
+      "low": 118.25,
+      "open": 121.57,
+      "prev_close": 119.22,
+      "score": 33,
+      "signals": [
+        "High volume",
+        "Good move (+3.4%)",
+        "Reddit chatter (#1, 962 mentions)",
+        "Closing strong"
+      ],
+      "reddit_mentions": 4,
       "market_cap": 2861280063571.784,
-      "score": 0,
-      "signals": [],
-      "reddit_mentions": 0,
       "is_gainer": false,
-      "is_active": false,
-      "mentions": 976,
+      "is_active": true,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/942959144056.png",
+      "weburl": "https://www.nvidia.com",
+      "yahoo_trending_rank": null,
+      "mentions": 4,
       "social": {
-        "trend_pct": 14,
-        "reddit": 976,
-        "st_bull": 78,
+        "trend_pct": 8,
+        "reddit": 962,
+        "st_bull": 100,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -394,6 +324,47 @@
           "surprise_pct": 3.8
         }
       },
+      "score_normalized": 46
+    },
+    {
+      "ticker": "INOD",
+      "mentions": 3,
+      "name": "Innodata Inc.",
+      "sector": "Professional Services",
+      "current_price": 29.74,
+      "change_pct": 3.8771,
+      "high": 30.01,
+      "low": 27.93,
+      "open": 29.145,
+      "prev_close": 28.63,
+      "market_cap": 985235429.4344568,
+      "score": 0,
+      "signals": [
+        "News buzz (3 mentions)"
+      ],
+      "reddit_mentions": 3,
+      "is_gainer": false,
+      "is_active": false,
+      "yahoo_trending_rank": null,
+      "social": {
+        "reddit": 3,
+        "st_bull": 100,
+        "st_msgs": 30,
+        "sources": [
+          "Reddit",
+          "StockTwits"
+        ]
+      },
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 0.29,
+          "estimate": 0.17,
+          "beat": true,
+          "surprise_pct": 68.2
+        }
+      },
       "score_normalized": 0
     },
     {
@@ -408,12 +379,15 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 276,
+      "mentions": 280,
       "social": {
-        "trend_pct": 116,
-        "reddit": 276,
+        "trend_pct": 111,
+        "reddit": 280,
+        "st_bull": 90,
+        "st_msgs": 30,
         "sources": [
-          "Reddit"
+          "Reddit",
+          "StockTwits"
         ]
       },
       "earnings_info": {
@@ -440,10 +414,10 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 116,
+      "mentions": 113,
       "social": {
-        "trend_pct": 78,
-        "reddit": 116,
+        "trend_pct": 64,
+        "reddit": 113,
         "sources": [
           "Reddit"
         ]
@@ -456,6 +430,38 @@
           "estimate": 1.97,
           "beat": true,
           "surprise_pct": 6.1
+        }
+      },
+      "score_normalized": 0
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet Inc.",
+      "sector": "Media",
+      "current_price": 261.96,
+      "change_pct": 1.1741,
+      "market_cap": 3228035580000.0,
+      "score": 0,
+      "signals": [],
+      "reddit_mentions": 0,
+      "is_gainer": false,
+      "is_active": false,
+      "mentions": 76,
+      "social": {
+        "trend_pct": 41,
+        "reddit": 76,
+        "sources": [
+          "Reddit"
+        ]
+      },
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 2.67,
+          "estimate": 3.11,
+          "beat": false,
+          "surprise_pct": -14.1
         }
       },
       "score_normalized": 0
@@ -1179,41 +1185,112 @@
   },
   "reddit_feed": [
     {
-      "id": "68e5cb470bbd55e16c52126db3ccf66ddcad6f9379745aebd9b633abe7ee44b9",
-      "title": "Pancreatic Cancer Precision Medicine Market Forecast to Grow from $712.47 Million (2025) to $2.88 Billion by 2034, Profi",
+      "id": "8ced650aab9e4b96eb4f0a50609b54174b45bddf60d9b4fa93d2117f2c275fa0",
+      "title": "Deadline Alert: Medline, Inc. Investors Have Until January 25, 2027 to Seek Lead Plaintiff Role in Securities Fraud Clas",
       "subreddit": "GlobeNewswire Inc.",
       "ups": 0,
       "tickers": [
-        "AZN",
-        "PFE",
-        "NVS",
-        "AMGN",
-        "RHHBY"
+        "MDLN",
+        "INOD",
+        "SMR"
       ],
-      "hours_ago": 1.0,
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423104/28124/en/pancreatic-cancer-precision-medicine-market-forecast-to-grow-from-712-47-million-2025-to-2-88-billion-by-2034-profiling-astrazeneca-pfizer-novartis-5-other-key-players.html",
+      "hours_ago": 0.7,
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423173/34548/en/deadline-alert-medline-inc-investors-have-until-january-25-2027-to-seek-lead-plaintiff-role-in-securities-fraud-class-action-glancy-prongay-wolke-rotter-llp-reminds-investors.html",
       "is_news": true,
       "confirmed_tickers": [
-        "PFE"
+        "INOD"
       ]
     },
     {
-      "id": "839a4eeef0b7993695759295dbd92ea1a444ffcb06c9941f9603c4f391b48463",
-      "title": "Hims & Hers Health vs. Intuitive Surgical: Here's the Stock I'd Favor for 2027 and Beyond",
+      "id": "cf1c9253283b8165c799bd052f1b860cef91bf50ddc81b13ab1c7cc25a06d016",
+      "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports",
       "subreddit": "The Motley Fool",
       "ups": 0,
       "tickers": [
-        "HIMS",
-        "ISRG",
-        "LLY",
-        "MDT",
-        "JNJ"
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "ORCL"
       ],
-      "hours_ago": 1.6,
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/16/hims-and-hers-health-vs-intuitive-surgical-here-s-the-stock-i-d-favor-for-2027-and-beyond/?source=iedfolrf0000001",
+      "hours_ago": 0.8,
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
-        "LLY"
+        "NVDA",
+        "AMD"
+      ]
+    },
+    {
+      "id": "82b000f901a65c9a6803080d1e366e2a49dfe4be8c84ad193e0d30fbc33b4190",
+      "title": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "MU",
+        "AMD",
+        "AAPL",
+        "WOR",
+        "STLA"
+      ],
+      "hours_ago": 0.8,
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "MU",
+        "AMD"
+      ]
+    },
+    {
+      "id": "f021192b14eb7841f12f6ad72d5ee0ae25ea1692f4c50ef25d9acd31857a720a",
+      "title": "Deadline Alert: Innodata Inc. Investors Have Until February 1, 2027 to Seek Lead Plaintiff Role in Securities Fraud Clas",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "INOD"
+      ],
+      "hours_ago": 0.9,
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423167/34548/en/deadline-alert-innodata-inc-investors-have-until-february-1-2027-to-seek-lead-plaintiff-role-in-securities-fraud-class-action-glancy-prongay-wolke-rotter-llp-reminds-investors.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "INOD"
+      ]
+    },
+    {
+      "id": "40ede9315c46ac106d9ca11329e645a73a115c0b04b24723c1f6445811fbc20c",
+      "title": "Nvidia Stock Is Having One of the Worst Quarters in Its History. Here's My Take on the Stock Now.",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "NVDA",
+        "AVGO",
+        "GOOG",
+        "GOOGL",
+        "GOOGM"
+      ],
+      "hours_ago": 1.4,
+      "url": "https://www.fool.com/investing/2026/12/16/nvidia-stock-is-having-one-of-the-worst-quarters-in-its-history-here-s-my-take-on-the-stock-now/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "NVDA",
+        "GOOG"
+      ]
+    },
+    {
+      "id": "a37416f6b5614de92d8a0c6dc74049208ef3c88031872774890233c3169d7c2c",
+      "title": "Alphabet Just Landed Its First On-Site Quantum Computer Customer. Here's Why That Matters for Investors in This Market S",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "GOOG",
+        "GOOGL",
+        "GOOGM",
+        "GOOGN"
+      ],
+      "hours_ago": 2.0,
+      "url": "https://www.fool.com/investing/2026/12/16/alphabet-just-landed-its-first-on-site-quantum-computer-customer-here-s-why-that-matters-for-investors-in-this-market-sell-off/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "GOOG"
       ]
     },
     {
@@ -1227,12 +1304,31 @@
         "AVGO",
         "MU"
       ],
-      "hours_ago": 1.7,
+      "hours_ago": 2.4,
       "url": "https://www.fool.com/investing/2026/12/16/this-hidden-semiconductor-stock-keeps-rallying-higher-while-the-market-falls/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
         "NVDA",
         "MU"
+      ]
+    },
+    {
+      "id": "8e1d0f0714d7b6d9d809ca7685027ff7bddc1de8af22a16bb1fdc4bdfff39625",
+      "title": "Prediction: A $10,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "ANT",
+        "GOOG",
+        "GOOGL",
+        "GOOGM",
+        "GOOGN"
+      ],
+      "hours_ago": 2.4,
+      "url": "https://www.fool.com/investing/2026/12/16/prediction-a-usd10-000-investment-in-anthropic-made-now-will-be-worth-this-much-by-the-end-of-2027/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "GOOG"
       ]
     },
     {
@@ -1245,7 +1341,7 @@
         "MU",
         "SNDK"
       ],
-      "hours_ago": 1.7,
+      "hours_ago": 2.5,
       "url": "https://www.fool.com/investing/2026/12/16/not-micron-not-sandisk-this-artificial-intelligence-ai-stock-will-surge-120-in-2027-thanks-to-a-major-shortage/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1260,7 +1356,7 @@
       "tickers": [
         "UBS"
       ],
-      "hours_ago": 2.0,
+      "hours_ago": 2.7,
       "url": "https://www.globenewswire.com/news-release/2026/12/16/3423074/0/de/deutlich-gestiegenes-internationales-interesse-er%C3%B6ffnet-argentinien-neue-perspektiven.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1275,7 +1371,7 @@
       "tickers": [
         "UBS"
       ],
-      "hours_ago": 2.0,
+      "hours_ago": 2.7,
       "url": "https://www.globenewswire.com/news-release/2026/12/16/3423073/0/en/sharp-rise-in-international-interest-signals-new-opportunities-for-argentina.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1290,7 +1386,7 @@
       "tickers": [
         "UBS"
       ],
-      "hours_ago": 2.0,
+      "hours_ago": 2.7,
       "url": "https://www.globenewswire.com/news-release/2026/12/16/3423074/0/zh-hant/%E5%9C%8B%E9%9A%9B%E9%97%9C%E6%B3%A8%E5%BA%A6%E6%80%A5%E5%8A%87%E5%8D%87%E6%BA%AB-%E7%82%BA%E9%98%BF%E6%A0%B9%E5%BB%B7%E5%B8%B6%E4%BE%86%E6%96%B0%E6%A9%9F%E9%81%87.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1305,7 +1401,7 @@
       "tickers": [
         "UBS"
       ],
-      "hours_ago": 2.0,
+      "hours_ago": 2.7,
       "url": "https://www.globenewswire.com/news-release/2026/12/16/3423074/0/pt/grande-aumento-no-interesse-internacional-indica-novas-oportunidades-para-a-argentina.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1320,7 +1416,7 @@
       "tickers": [
         "UBS"
       ],
-      "hours_ago": 2.0,
+      "hours_ago": 2.7,
       "url": "https://www.globenewswire.com/news-release/2026/12/16/3423074/0/zh-hans/%E5%9B%BD%E9%99%85%E5%85%B3%E6%B3%A8%E5%BA%A6%E5%A4%A7%E5%B9%85%E6%94%80%E5%8D%87-%E6%98%AD%E7%A4%BA%E9%98%BF%E6%A0%B9%E5%BB%B7%E6%96%B0%E6%9C%BA%E9%81%87.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1335,7 +1431,7 @@
       "tickers": [
         "UBS"
       ],
-      "hours_ago": 2.0,
+      "hours_ago": 2.7,
       "url": "https://www.globenewswire.com/news-release/2026/12/16/3423074/0/he/%D7%96%D7%99%D7%A0%D7%95%D7%A7-%D7%97%D7%93-%D7%91%D7%94%D7%AA%D7%A2%D7%A0%D7%99%D7%99%D7%A0%D7%95%D7%AA-%D7%94%D7%91%D7%99%D7%A0%D7%9C%D7%90%D7%95%D7%9E%D7%99%D7%AA-%D7%9E%D7%A1%D7%9E%D7%9F-%D7%94%D7%96%D7%93%D7%9E%D7%A0%D7%95%D7%99%D7%95%D7%AA-%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%A2%D7%91%D7%95%D7%A8-%D7%90%D7%A8%D7%92%D7%A0%D7%98%D7%99%D7%A0%D7%94.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1343,72 +1439,20 @@
       ]
     },
     {
-      "id": "ae6b6d18231ad55e5294434463d4be928fa6e4644163540d561452991c2482bb",
-      "title": "Eli Lilly's Latest Clinical Win Is Surprisingly Good News for Pfizer",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "LLY",
-        "PFE"
-      ],
-      "hours_ago": 2.9,
-      "url": "https://www.fool.com/investing/2026/12/16/eli-lilly-s-latest-clinical-win-is-surprisingly-good-news-for-pfizer/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "LLY",
-        "PFE"
-      ]
-    },
-    {
-      "id": "e400e0847664f73448f1c8e58b05aed864f6d32cd81c7b3b1d4551cfb4b4d79c",
-      "title": "Vector at CES 2027: Open Ecosystem Approach in Action",
+      "id": "08d179bbed1fc08f3cc6861ccb6d2e2cd5bf302d6228f5d298f6320b4cf47318",
+      "title": "GUGGENHEIM ALERT: Bragar Eagel & Squire, P.C. Announces that a Class Action Lawsuit Has Been Filed Against Guggenheim St",
       "subreddit": "GlobeNewswire Inc.",
       "ups": 0,
       "tickers": [
-        "TXN",
-        "NXPI",
-        "IFNNY",
-        "SNPS",
-        "NVDA"
+        "INOD",
+        "INTC",
+        "RSVR"
       ],
-      "hours_ago": 3.0,
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423051/0/en/vector-at-ces-2027-open-ecosystem-approach-in-action.html",
+      "hours_ago": 2.7,
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423075/0/en/guggenheim-alert-bragar-eagel-squire-p-c-announces-that-a-class-action-lawsuit-has-been-filed-against-guggenheim-strategic-opportunities-fund-and-encourages-investors-to-contact-th.html",
       "is_news": true,
       "confirmed_tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "49e3058f4cd189706fc98f1718ec721fc22a3f97fba4da475cae77a0bbd5c8ba",
-      "title": "Broadcom Just Raised 2027 Guidance. Here's Why This Could Kickstart a Monster Rally.",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "AVGO",
-        "NVDA",
-        "AMD"
-      ],
-      "hours_ago": 3.2,
-      "url": "https://www.fool.com/investing/2026/12/16/broadcom-just-raised-2027-guidance-heres-why-this-could-kickstart-a-monster-rally/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "NVDA",
-        "AMD"
-      ]
-    },
-    {
-      "id": "ea2e85d16669602a6e9411295e592077c2cdfe38f4693589edbe48370ece55d9",
-      "title": "Why Advanced Micro Devices Stock Is Up Today",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "AMD"
-      ],
-      "hours_ago": 3.4,
-      "url": "https://www.fool.com/investing/2026/12/16/why-advanced-micro-devices-stock-is-up-today/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "AMD"
+        "INOD"
       ]
     }
   ]
