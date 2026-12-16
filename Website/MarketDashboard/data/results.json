@@ -1,11 +1,11 @@
 {
-  "scan_time": "2026-12-16T06:18:30.012300+00:00",
+  "scan_time": "2026-12-16T06:45:55.494778+00:00",
   "next_scan_info": "Weekdays 9:35am, 11:30am & 1:30pm ET",
   "total_scanned": 64,
   "universe_source": "Yahoo screener (custom): gainers + most active",
   "social_sources": {
     "apewisdom": 100,
-    "stocktwits_trending": 27
+    "stocktwits_trending": 29
   },
   "day_trades": [
     {
@@ -18,13 +18,12 @@
       "low": 101.58,
       "open": 103.03,
       "prev_close": 98.6,
-      "score": 59,
+      "score": 51,
       "signals": [
         "Top gainer (+9.9%)",
         "High volume",
         "Strong move (+9.9%)",
         "Reddit chatter (#4, 150 mentions)",
-        "Unusual volume (Finviz)",
         "Closing strong",
         "Sector leader (Technology)"
       ],
@@ -45,7 +44,7 @@
           "surprise_pct": 8.2
         }
       },
-      "score_normalized": 83
+      "score_normalized": 72
     },
     {
       "ticker": "BYND",
@@ -57,13 +56,12 @@
       "low": 7.7076,
       "open": 7.76,
       "prev_close": 7.85,
-      "score": 56,
+      "score": 48,
       "signals": [
         "Top gainer (+36.2%)",
         "Strong move (+36.2%)",
-        "Reddit chatter (#14, 53 mentions)",
+        "Reddit chatter (#14, 54 mentions)",
         "Yahoo trending (#3)",
-        "Unusual volume (Finviz)",
         "Closing strong"
       ],
       "reddit_mentions": 0,
@@ -83,7 +81,7 @@
           "surprise_pct": -9.2
         }
       },
-      "score_normalized": 79
+      "score_normalized": 68
     },
     {
       "ticker": "CBRS",
@@ -136,7 +134,7 @@
       "signals": [
         "High volume",
         "Moderate move (+1.6%)",
-        "Reddit chatter (#9, 73 mentions)",
+        "Reddit chatter (#9, 72 mentions)",
         "Yahoo trending (#9)",
         "Closing strong"
       ],
@@ -158,43 +156,6 @@
         }
       },
       "score_normalized": 56
-    },
-    {
-      "ticker": "IRD",
-      "name": "Opus Genetics Inc",
-      "sector": "Biotechnology",
-      "current_price": 6.21,
-      "change_pct": 8.1882,
-      "high": 6.53,
-      "low": 5.68,
-      "open": 5.75,
-      "prev_close": 5.74,
-      "score": 39,
-      "signals": [
-        "Top gainer (+8.2%)",
-        "Strong move (+8.2%)",
-        "Unusual volume (Finviz)",
-        "Closing strong",
-        "Sector leader (Biotechnology)"
-      ],
-      "reddit_mentions": 0,
-      "market_cap": 600223396.6567943,
-      "is_gainer": true,
-      "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/OCUP.png",
-      "weburl": "https://opusgtx.com/",
-      "yahoo_trending_rank": null,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": -0.46,
-          "estimate": -0.15,
-          "beat": false,
-          "surprise_pct": -205.9
-        }
-      },
-      "score_normalized": 55
     },
     {
       "ticker": "MANE",
@@ -232,6 +193,37 @@
         }
       },
       "score_normalized": 55
+    },
+    {
+      "ticker": "ANT",
+      "name": "Anthropic, PBC",
+      "sector": "Technology",
+      "current_price": 129.22,
+      "change_pct": 4.8779,
+      "high": 131.84,
+      "low": 123.31,
+      "open": 125.81,
+      "prev_close": 123.21,
+      "score": 35,
+      "signals": [
+        "High volume",
+        "Good move (+4.9%)",
+        "StockTwits trending (#14)",
+        "Yahoo trending (#2)",
+        "Closing strong"
+      ],
+      "reddit_mentions": 1,
+      "market_cap": 1727237503092.3699,
+      "is_gainer": false,
+      "is_active": true,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950839624896.png",
+      "weburl": "https://www.anthropic.com",
+      "yahoo_trending_rank": 2,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": null
+      },
+      "score_normalized": 49
     }
   ],
   "buzz_source": "news",
@@ -362,11 +354,11 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 1108,
+      "mentions": 1109,
       "social": {
         "trend_pct": 86,
-        "reddit": 1108,
-        "st_bull": 89,
+        "reddit": 1109,
+        "st_bull": 71,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -395,13 +387,12 @@
       "low": 101.58,
       "open": 103.03,
       "prev_close": 98.6,
-      "score": 59,
+      "score": 51,
       "signals": [
         "Top gainer (+9.9%)",
         "High volume",
         "Strong move (+9.9%)",
         "Reddit chatter (#4, 150 mentions)",
-        "Unusual volume (Finviz)",
         "Closing strong",
         "Sector leader (Technology)"
       ],
@@ -430,7 +421,7 @@
           "surprise_pct": 8.2
         }
       },
-      "score_normalized": 83
+      "score_normalized": 72
     },
     {
       "ticker": "MU",
@@ -467,6 +458,17 @@
   ],
   "chatter_emerging": [
     {
+      "ticker": "BYND",
+      "name": "Beyond Meat, Inc.",
+      "sector": "Food Products",
+      "mentions": 54,
+      "prev": 3,
+      "trend_pct": 1700,
+      "current_price": 10.69,
+      "change_pct": 36.1783,
+      "market_cap": 200498788.42547768
+    },
+    {
       "ticker": "GOOG",
       "name": "Alphabet Inc.",
       "sector": "Media",
@@ -476,17 +478,6 @@
       "current_price": 258.92,
       "change_pct": -1.5663,
       "market_cap": 3228035580000.0
-    },
-    {
-      "ticker": "BYND",
-      "name": "Beyond Meat, Inc.",
-      "sector": "Food Products",
-      "mentions": 53,
-      "prev": 3,
-      "trend_pct": 1667,
-      "current_price": 10.69,
-      "change_pct": 36.1783,
-      "market_cap": 200498788.42547768
     },
     {
       "ticker": "AMZN",
@@ -1221,7 +1212,7 @@
         "TCOM",
         "FRVO"
       ],
-      "hours_ago": 3.0,
+      "hours_ago": 3.4,
       "url": "https://www.globenewswire.com/news-release/2026/12/16/3422319/6713/en/alibaba-group-holding-limited-notice-of-january-19-2027-application-deadline-for-class-action-lawsuit-contact-lewis-kahn-esq-at-kahn-swick-foti-llc-before-application-deadline.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1238,7 +1229,7 @@
         "DOX",
         "BLLN"
       ],
-      "hours_ago": 3.4,
+      "hours_ago": 3.9,
       "url": "https://www.globenewswire.com/news-release/2026/12/16/3422313/673/en/lululemon-deadline-rosen-skilled-investor-counsel-encourages-lululemon-athletica-inc-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-lulu.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1253,7 +1244,7 @@
       "tickers": [
         "BLLN"
       ],
-      "hours_ago": 4.3,
+      "hours_ago": 4.7,
       "url": "https://www.globenewswire.com/news-release/2026/12/16/3422309/673/en/billiontoone-inc-investor-news-if-you-have-suffered-losses-in-billiontoone-inc-nasdaq-blln-you-are-encouraged-to-contact-the-rosen-law-firm-about-your-rights.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1268,7 +1259,7 @@
       "tickers": [
         "NVDA"
       ],
-      "hours_ago": 4.3,
+      "hours_ago": 4.8,
       "url": "https://www.fool.com/investing/2026/12/15/prediction-nvidia-stock-will-recover-its-october-record-high-by-june-2028/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1284,7 +1275,7 @@
         "MU",
         "SNDK"
       ],
-      "hours_ago": 4.3,
+      "hours_ago": 4.8,
       "url": "https://www.fool.com/investing/2026/12/15/micron-reports-on-thursday-history-says-what-sandisk-stock-usually-does-the-day-after/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1299,7 +1290,7 @@
       "tickers": [
         "GUOCY"
       ],
-      "hours_ago": 4.3,
+      "hours_ago": 4.8,
       "url": "https://www.globenewswire.com/news-release/2026/12/16/3422308/0/zh-hant/%E7%AC%AC-21-%E5%B1%86-propertyguru-%E4%BA%9E%E6%B4%B2%E4%B8%8D%E5%8B%95%E7%94%A2%E7%8D%8E%E7%B8%BD%E6%B1%BA%E8%B3%BD%E7%82%BA-13-%E5%80%8B%E5%A4%9A%E5%85%83%E4%B8%94%E7%A9%A9%E5%81%A5%E5%B8%82%E5%A0%B4%E7%9A%84%E6%88%BF%E5%9C%B0%E7%94%A2%E5%AE%9A%E4%B8%8B%E5%8D%93%E8%B6%8A%E6%A8%99%E6%BA%96.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1314,7 +1305,7 @@
       "tickers": [
         "GUOCY"
       ],
-      "hours_ago": 4.3,
+      "hours_ago": 4.8,
       "url": "https://www.globenewswire.com/news-release/2026/12/16/3422308/0/th/%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%A7%E0%B8%B1%E0%B8%A5-propertyguru-asia-property-awards-grand-final-%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88-21-%E0%B8%99%E0%B8%B4%E0%B8%A2%E0%B8%B2%E0%B8%A1%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%A5%E0%B8%B4%E0%B8%A8%E0%B9%83%E0%B8%99%E0%B8%A7%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AD%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%B4%E0%B8%A1%E0%B8%97%E0%B8%A3%E0%B8%B1%E0%B8%9E%E0%B8%A2%E0%B9%8C-%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%9A%E0%B8%84%E0%B8%A5%E0%B8%B8%E0%B8%A1-13-%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%AB%E0%B8%A5%E0%B8%B2%E0%B8%81%E0%B8%AB%E0%B8%A5%E0%B8%B2%E0%B8%A2%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A2%E0%B8%B7%E0%B8%94%E0%B8%AB%E0%B8%A2%E0%B8%B8%E0%B9%88%E0%B8%99.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1329,7 +1320,7 @@
       "tickers": [
         "GUOCY"
       ],
-      "hours_ago": 4.3,
+      "hours_ago": 4.8,
       "url": "https://www.globenewswire.com/news-release/2026/12/16/3422308/0/ko/%EC%A0%9C21%ED%9A%8C-%ED%94%84%EB%A1%9C%ED%8D%BC%ED%8B%B0%EA%B5%AC%EB%A3%A8-%EC%95%84%EC%8B%9C%EC%95%84-%EB%B6%80%EB%8F%99%EC%82%B0-%EC%96%B4%EC%9B%8C%EC%A6%88-propertyguru-asia-property-awards-%EA%B7%B8%EB%9E%9C%EB%93%9C-%ED%8C%8C%EC%9D%B4%EB%84%90-%EB%8B%A4%EC%96%91%EC%84%B1%EA%B3%BC-%ED%9A%8C%EB%B3%B5%ED%83%84%EB%A0%A5%EC%84%B1%EC%9D%84-%EA%B0%96%EC%B6%98-13%EA%B0%9C-%EC%8B%9C%EC%9E%A5%EC%9D%98-%EB%B6%80%EB%8F%99%EC%82%B0-%EC%82%B0%EC%97%85-%EC%9A%B0%EC%88%98%EC%84%B1%EC%97%90-%EC%83%88%EB%A1%9C%EC%9A%B4-%EA%B8%B0%EC%A4%80-%EC%A0%9C%EC%8B%9C.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1344,7 +1335,7 @@
       "tickers": [
         "GUOCY"
       ],
-      "hours_ago": 4.3,
+      "hours_ago": 4.8,
       "url": "https://www.globenewswire.com/news-release/2026/12/16/3422308/0/ms/propertyguru-asia-property-awards-grand-final-ke-21-menetapkan-penanda-aras-kecemerlangan-hartanah-merentas-13-pasaran-yang-pelbagai-dan-berdaya-tahan.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1360,7 +1351,7 @@
         "GUOCY",
         "UOLGY"
       ],
-      "hours_ago": 4.3,
+      "hours_ago": 4.8,
       "url": "https://www.globenewswire.com/news-release/2026/12/16/3422308/0/zh-hans/%E7%AC%AC-21-%E5%B1%8A-propertyguru-%E4%BA%9A%E6%B4%B2%E4%B8%8D%E5%8A%A8%E4%BA%A7%E5%A5%96%E6%80%BB%E5%86%B3%E8%B5%9B-%E6%A0%91%E7%AB%8B%E4%BA%86%E6%A8%AA%E8%B7%A8-13-%E4%B8%AA%E5%A4%9A%E5%85%83%E4%B8%94%E5%AF%8C%E6%9C%89%E5%BC%B9%E6%80%A7%E7%9A%84%E5%B8%82%E5%9C%BA%E7%9A%84%E5%8D%93%E8%B6%8A%E5%9C%B0%E4%BA%A7%E6%A0%87%E5%87%86.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1377,7 +1368,7 @@
         "UOLGY",
         "MITEY"
       ],
-      "hours_ago": 4.3,
+      "hours_ago": 4.8,
       "url": "https://www.globenewswire.com/news-release/2026/12/16/3422308/0/ja/%E7%AC%AC21%E5%9B%9E%E3%83%97%E3%83%AD%E3%83%91%E3%83%86%E3%82%A3%E3%82%B0%E3%83%BC%E3%83%AB%E3%83%BC-%E3%82%A2%E3%82%B8%E3%82%A2-%E3%83%97%E3%83%AD%E3%83%91%E3%83%86%E3%82%A3-%E3%82%A2%E3%83%AF%E3%83%BC%E3%83%89%E3%81%AE%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%83%95%E3%82%A1%E3%82%A4%E3%83%8A%E3%83%AB-%E5%A4%9A%E6%A7%98%E3%81%8B%E3%81%A4%E3%83%AC%E3%82%B8%E3%83%AA%E3%82%A8%E3%83%B3%E3%83%88%E3%81%AA13%E3%81%AE%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%8D%E5%8B%95%E7%94%A3%E3%81%AE%E5%8D%93%E8%B6%8A%E6%80%A7%E3%82%92%E5%AE%9A%E7%BE%A9.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1392,7 +1383,7 @@
       "tickers": [
         "GUOCY"
       ],
-      "hours_ago": 4.3,
+      "hours_ago": 4.8,
       "url": "https://www.globenewswire.com/news-release/2026/12/16/3422308/0/id/grand-final-propertyguru-asia-property-awards-ke-21-menetapkan-standar-keunggulan-real-estat-di-13-pasar-yang-beragam-dan-tangguh.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1409,7 +1400,7 @@
         "BLLN",
         "LKQ"
       ],
-      "hours_ago": 4.5,
+      "hours_ago": 5.0,
       "url": "https://www.globenewswire.com/news-release/2026/12/16/3422307/673/en/sk-hynix-inc-investor-news-if-you-have-suffered-losses-in-sk-hynix-inc-nasdaq-skhy-you-are-encouraged-to-contact-the-rosen-law-firm-about-your-rights.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1426,7 +1417,7 @@
         "BLLN",
         "SKHY"
       ],
-      "hours_ago": 5.0,
+      "hours_ago": 5.5,
       "url": "https://www.globenewswire.com/news-release/2026/12/16/3422305/673/en/lkq-investor-news-if-you-have-suffered-losses-in-lkq-corporation-you-are-encouraged-to-contact-the-rosen-law-firm-about-your-rights.html",
       "is_news": true,
       "confirmed_tickers": [
