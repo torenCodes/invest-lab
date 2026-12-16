@@ -1,90 +1,40 @@
 {
-  "scanned_at": "2026-12-15T14:40:34.596843+00:00",
+  "scanned_at": "2026-12-16T06:22:49.390753+00:00",
   "next_scan_info": "Mon / Wed / Fri 9am ET",
   "nominees": [
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corporation",
-      "sector": "Technology",
-      "industry": "Semiconductors",
-      "price": 122.72,
-      "market_cap": 2945039990784,
-      "pe": 13.18045,
-      "pb": 11.072911,
-      "roe": 1.17364,
-      "gross_margin": 0.74921,
-      "revenue_growth": 1.032,
-      "is_financial": false,
-      "quality_score": 95,
-      "beaten_up_score": 90,
-      "recovery_bonus": 10,
-      "composite_score": 88.75,
-      "quality_signals": [
-        "Gross margin 75%",
-        "ROE 117.4%",
-        "Rev growth +103.2%"
-      ],
-      "beaten_signals": [
-        "48.6% off 52w high",
-        "YTD -34.8%",
-        "RSI 30.8"
-      ],
-      "recovery_signals": [
-        "Earnings beat +6.1%"
-      ],
-      "rsi": 30.8,
-      "drawdown_pct": 48.6,
-      "ytd_pct": -34.8,
-      "high_52w": 238.86,
-      "etf_count": 2,
-      "total_weight": 13.01,
-      "etfs_holding": [
-        {
-          "symbol": "QUAL",
-          "provider": "iShares",
-          "weight": 6.75
-        },
-        {
-          "symbol": "QQQ",
-          "provider": "Invesco",
-          "weight": 6.26
-        }
-      ],
-      "rank": 1
-    },
     {
       "ticker": "MSFT",
       "name": "Microsoft Corporation",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "price": 433.04,
-      "market_cap": 3215245180928,
-      "pe": 22.597076,
-      "pb": 6.834304,
+      "price": 422.28,
+      "market_cap": 3135933251584,
+      "pe": 22.039665,
+      "pb": 6.6657195,
       "roe": 0.34221,
       "gross_margin": 0.67657,
       "revenue_growth": 0.188,
       "is_financial": false,
       "quality_score": 95,
-      "beaten_up_score": 63,
+      "beaten_up_score": 25,
       "recovery_bonus": 10,
-      "composite_score": 77.95,
+      "composite_score": 62.75,
       "quality_signals": [
         "Gross margin 68%",
         "ROE 34.2%",
         "Rev growth +18.8%"
       ],
       "beaten_signals": [
-        "22.0% off 52w high",
-        "YTD -7.7%",
-        "RSI 31.7"
+        "nan% off 52w high",
+        "YTD +nan%",
+        "RSI 29.1"
       ],
       "recovery_signals": [
         "Earnings beat +1.4%"
       ],
-      "rsi": 31.7,
-      "drawdown_pct": 22.0,
-      "ytd_pct": -7.7,
+      "rsi": 29.1,
+      "drawdown_pct": NaN,
+      "ytd_pct": NaN,
       "high_52w": 554.73,
       "etf_count": 2,
       "total_weight": 12.56,
@@ -100,179 +50,41 @@
           "weight": 6.16
         }
       ],
-      "rank": 2
-    },
-    {
-      "ticker": "MU",
-      "name": "Micron Technology, Inc.",
-      "sector": "Technology",
-      "industry": "Semiconductors",
-      "price": 764.65,
-      "market_cap": 867833217024,
-      "pe": 10.2873,
-      "pb": 6.249735,
-      "roe": 0.8826,
-      "gross_margin": 0.80716,
-      "revenue_growth": 3.793,
-      "is_financial": false,
-      "quality_score": 90,
-      "beaten_up_score": 50,
-      "recovery_bonus": 10,
-      "composite_score": 70.5,
-      "quality_signals": [
-        "Gross margin 81%",
-        "ROE 88.3%",
-        "Rev growth +379.3%"
-      ],
-      "beaten_signals": [
-        "36.9% off 52w high",
-        "YTD +142.7%",
-        "RSI 52.4"
-      ],
-      "recovery_signals": [
-        "Earnings beat +2.6%"
-      ],
-      "rsi": 52.4,
-      "drawdown_pct": 36.9,
-      "ytd_pct": 142.7,
-      "high_52w": 1213.18,
-      "etf_count": 1,
-      "total_weight": 3.67,
-      "etfs_holding": [
-        {
-          "symbol": "QQQ",
-          "provider": "Invesco",
-          "weight": 3.67
-        }
-      ],
-      "rank": 3
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "Alphabet Inc.",
-      "sector": "Communication Services",
-      "industry": "Internet Content & Information",
-      "price": 268.59,
-      "market_cap": 3301996232704,
-      "pe": 14.025379,
-      "pb": 5.006636,
-      "roe": 0.44286,
-      "gross_margin": 0.60857,
-      "revenue_growth": 0.247,
-      "is_financial": false,
-      "quality_score": 85,
-      "beaten_up_score": 80,
-      "recovery_bonus": 0,
-      "composite_score": 70.25,
-      "quality_signals": [
-        "Gross margin 61%",
-        "ROE 44.3%",
-        "Rev growth +24.7%"
-      ],
-      "beaten_signals": [
-        "33.1% off 52w high",
-        "YTD -14.5%",
-        "RSI 37.9"
-      ],
-      "recovery_signals": [],
-      "rsi": 37.9,
-      "drawdown_pct": 33.1,
-      "ytd_pct": -14.5,
-      "high_52w": 401.81,
-      "etf_count": 2,
-      "total_weight": 5.18,
-      "etfs_holding": [
-        {
-          "symbol": "QUAL",
-          "provider": "iShares",
-          "weight": 2.23
-        },
-        {
-          "symbol": "QQQ",
-          "provider": "Invesco",
-          "weight": 2.95
-        }
-      ],
-      "rank": 4
-    },
-    {
-      "ticker": "TSCO",
-      "name": "Tractor Supply Company",
-      "sector": "Consumer Cyclical",
-      "industry": "Specialty Retail",
-      "price": 34.95,
-      "market_cap": 18121558016,
-      "pe": 18.787634,
-      "pb": 6.8211985,
-      "roe": 0.37347,
-      "gross_margin": 0.36285,
-      "revenue_growth": 0.051,
-      "is_financial": false,
-      "quality_score": 45,
-      "beaten_up_score": 80,
-      "recovery_bonus": 10,
-      "composite_score": 62.25,
-      "quality_signals": [
-        "Gross margin 36%",
-        "ROE 37.3%",
-        "Rev growth +5.1%"
-      ],
-      "beaten_signals": [
-        "35.7% off 52w high",
-        "YTD -29.5%",
-        "RSI 41.7"
-      ],
-      "recovery_signals": [
-        "Earnings beat +3.4%"
-      ],
-      "rsi": 41.7,
-      "drawdown_pct": 35.7,
-      "ytd_pct": -29.5,
-      "high_52w": 54.32,
-      "etf_count": 1,
-      "total_weight": 2.93,
-      "etfs_holding": [
-        {
-          "symbol": "MOAT",
-          "provider": "VanEck",
-          "weight": 2.93
-        }
-      ],
-      "rank": 5
+      "rank": 1
     },
     {
       "ticker": "CVX",
       "name": "Chevron Corporation",
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
-      "price": 195.6,
-      "market_cap": 381665214464,
-      "pe": 14.340176,
-      "pb": 1.9640329,
+      "price": 191.42,
+      "market_cap": 373508964352,
+      "pe": 14.054332,
+      "pb": 1.9220612,
       "roe": 0.13853,
       "gross_margin": 0.44205,
       "revenue_growth": 0.348,
       "is_financial": false,
       "quality_score": 67,
-      "beaten_up_score": 55,
+      "beaten_up_score": 25,
       "recovery_bonus": 10,
-      "composite_score": 62.15,
+      "composite_score": 50.15,
       "quality_signals": [
         "Gross margin 44%",
         "ROE 13.9%",
         "Rev growth +34.8%"
       ],
       "beaten_signals": [
-        "16.3% off 52w high",
-        "YTD +30.0%",
-        "RSI 27.9"
+        "nan% off 52w high",
+        "YTD +nan%",
+        "RSI 29.0"
       ],
       "recovery_signals": [
         "Earnings beat +7.0%"
       ],
-      "rsi": 27.9,
-      "drawdown_pct": 16.3,
-      "ytd_pct": 30.0,
+      "rsi": 29.0,
+      "drawdown_pct": NaN,
+      "ytd_pct": NaN,
       "high_52w": 233.58,
       "etf_count": 1,
       "total_weight": 2.09,
@@ -283,280 +95,12 @@
           "weight": 2.09
         }
       ],
-      "rank": 6
-    },
-    {
-      "ticker": "AMD",
-      "name": "Advanced Micro Devices, Inc.",
-      "sector": "Technology",
-      "industry": "Semiconductors",
-      "price": 414.8,
-      "market_cap": 687630123008,
-      "pe": 88.77564,
-      "pb": 9.963071,
-      "roe": 0.1196,
-      "gross_margin": 0.56,
-      "revenue_growth": 0.447,
-      "is_financial": false,
-      "quality_score": 59,
-      "beaten_up_score": 55,
-      "recovery_bonus": 10,
-      "composite_score": 58.55,
-      "quality_signals": [
-        "Gross margin 56%",
-        "ROE 12.0%",
-        "Rev growth +44.7%"
-      ],
-      "beaten_signals": [
-        "36.0% off 52w high",
-        "YTD +86.1%",
-        "RSI 43.0"
-      ],
-      "recovery_signals": [
-        "Earnings beat +6.1%"
-      ],
-      "rsi": 43.0,
-      "drawdown_pct": 36.0,
-      "ytd_pct": 86.1,
-      "high_52w": 649.42,
-      "etf_count": 1,
-      "total_weight": 3.29,
-      "etfs_holding": [
-        {
-          "symbol": "QQQ",
-          "provider": "Invesco",
-          "weight": 3.29
-        }
-      ],
-      "rank": 7
-    },
-    {
-      "ticker": "OTIS",
-      "name": "Otis Worldwide Corporation",
-      "sector": "Industrials",
-      "industry": "Specialty Industrial Machinery",
-      "price": 69.4,
-      "market_cap": 26421311488,
-      "pe": 17.263681,
-      "pb": -4.865737,
-      "roe": null,
-      "gross_margin": 0.29950002,
-      "revenue_growth": 0.061,
-      "is_financial": false,
-      "quality_score": 36,
-      "beaten_up_score": 80,
-      "recovery_bonus": 10,
-      "composite_score": 58.2,
-      "quality_signals": [
-        "Gross margin 30%",
-        "Rev growth +6.1%"
-      ],
-      "beaten_signals": [
-        "24.5% off 52w high",
-        "YTD -19.7%",
-        "RSI 29.2"
-      ],
-      "recovery_signals": [
-        "Earnings beat +0.3%"
-      ],
-      "rsi": 29.2,
-      "drawdown_pct": 24.5,
-      "ytd_pct": -19.7,
-      "high_52w": 91.97,
-      "etf_count": 1,
-      "total_weight": 2.68,
-      "etfs_holding": [
-        {
-          "symbol": "MOAT",
-          "provider": "VanEck",
-          "weight": 2.68
-        }
-      ],
-      "rank": 8
-    },
-    {
-      "ticker": "QCOM",
-      "name": "QUALCOMM Incorporated",
-      "sector": "Technology",
-      "industry": "Semiconductors",
-      "price": 150.79,
-      "market_cap": 161345290240,
-      "pe": 11.873228,
-      "pb": 5.317183,
-      "roe": 0.52814996,
-      "gross_margin": 0.53103,
-      "revenue_growth": -0.084,
-      "is_financial": false,
-      "quality_score": 66,
-      "beaten_up_score": 70,
-      "recovery_bonus": 0,
-      "composite_score": 57.7,
-      "quality_signals": [
-        "Gross margin 53%",
-        "ROE 52.8%",
-        "Rev growth -8.4%"
-      ],
-      "beaten_signals": [
-        "39.0% off 52w high",
-        "YTD -11.0%",
-        "RSI 41.2"
-      ],
-      "recovery_signals": [],
-      "rsi": 41.2,
-      "drawdown_pct": 39.0,
-      "ytd_pct": -11.0,
-      "high_52w": 247.37,
-      "etf_count": 1,
-      "total_weight": 2.09,
-      "etfs_holding": [
-        {
-          "symbol": "COWZ",
-          "provider": "Pacer",
-          "weight": 2.09
-        }
-      ],
-      "rank": 9
-    },
-    {
-      "ticker": "COP",
-      "name": "ConocoPhillips",
-      "sector": "Energy",
-      "industry": "Oil & Gas E&P",
-      "price": 125.11,
-      "market_cap": 147921944576,
-      "pe": 13.114256,
-      "pb": 2.2415524,
-      "roe": 0.17656,
-      "gross_margin": 0.49008,
-      "revenue_growth": 0.293,
-      "is_financial": false,
-      "quality_score": 75,
-      "beaten_up_score": 25,
-      "recovery_bonus": 10,
-      "composite_score": 53.75,
-      "quality_signals": [
-        "Gross margin 49%",
-        "ROE 17.7%",
-        "Rev growth +29.3%"
-      ],
-      "beaten_signals": [
-        "18.2% off 52w high",
-        "YTD +33.1%",
-        "RSI 30.1"
-      ],
-      "recovery_signals": [
-        "Earnings beat +8.9%"
-      ],
-      "rsi": 30.1,
-      "drawdown_pct": 18.2,
-      "ytd_pct": 33.1,
-      "high_52w": 153.02,
-      "etf_count": 1,
-      "total_weight": 2.13,
-      "etfs_holding": [
-        {
-          "symbol": "COWZ",
-          "provider": "Pacer",
-          "weight": 2.13
-        }
-      ],
-      "rank": 10
-    },
-    {
-      "ticker": "PFE",
-      "name": "Pfizer Inc.",
-      "sector": "Healthcare",
-      "industry": "Drug Manufacturers - General",
-      "price": 26.98,
-      "market_cap": 153753567232,
-      "pe": 39.094204,
-      "pb": 1.7276162,
-      "roe": 0.04468,
-      "gross_margin": 0.74898005,
-      "revenue_growth": -0.004,
-      "is_financial": false,
-      "quality_score": 59,
-      "beaten_up_score": 25,
-      "recovery_bonus": 15,
-      "composite_score": 51.55,
-      "quality_signals": [
-        "Gross margin 75%",
-        "ROE 4.5%",
-        "Rev growth -0.4%"
-      ],
-      "beaten_signals": [
-        "11.1% off 52w high",
-        "YTD +14.3%",
-        "RSI 33.8"
-      ],
-      "recovery_signals": [
-        "Earnings beat +17.6%",
-        "Price stabilizing"
-      ],
-      "rsi": 33.8,
-      "drawdown_pct": 11.1,
-      "ytd_pct": 14.3,
-      "high_52w": 30.35,
-      "etf_count": 1,
-      "total_weight": 2.07,
-      "etfs_holding": [
-        {
-          "symbol": "COWZ",
-          "provider": "Pacer",
-          "weight": 2.07
-        }
-      ],
-      "rank": 11
-    },
-    {
-      "ticker": "GEHC",
-      "name": "GE HealthCare Technologies Inc.",
-      "sector": "Healthcare",
-      "industry": "Medical Devices",
-      "price": 76.38,
-      "market_cap": 34532024320,
-      "pe": 16.146935,
-      "pb": 2.9732938,
-      "roe": 0.20014,
-      "gross_margin": 0.39285,
-      "revenue_growth": 0.072,
-      "is_financial": false,
-      "quality_score": 55,
-      "beaten_up_score": 33,
-      "recovery_bonus": 10,
-      "composite_score": 47.95,
-      "quality_signals": [
-        "Gross margin 39%",
-        "ROE 20.0%",
-        "Rev growth +7.2%"
-      ],
-      "beaten_signals": [
-        "13.2% off 52w high",
-        "YTD -7.6%",
-        "RSI 37.9"
-      ],
-      "recovery_signals": [
-        "Earnings beat +9.1%"
-      ],
-      "rsi": 37.9,
-      "drawdown_pct": 13.2,
-      "ytd_pct": -7.6,
-      "high_52w": 87.98,
-      "etf_count": 1,
-      "total_weight": 3.01,
-      "etfs_holding": [
-        {
-          "symbol": "MOAT",
-          "provider": "VanEck",
-          "weight": 3.01
-        }
-      ],
-      "rank": 12
+      "rank": 2
     }
   ],
   "meta": {
     "etfs_scanned": 4,
     "total_tickers_found": 35,
-    "candidates_qualified": 17
+    "candidates_qualified": 2
   }
 }
