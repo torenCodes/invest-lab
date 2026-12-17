@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-17T21:23:17.696592+00:00",
+  "scan_time": "2026-12-17T22:45:54.530323+00:00",
   "next_scan_info": "Weekdays 9:35am, 11:30am & 1:30pm ET",
   "total_scanned": 64,
   "universe_source": "Yahoo screener (custom): gainers + most active",
@@ -8,6 +8,45 @@
     "stocktwits_trending": 29
   },
   "day_trades": [
+    {
+      "ticker": "WOLF",
+      "name": "Wolfspeed Inc",
+      "sector": "Semiconductors",
+      "current_price": 29.58,
+      "change_pct": 36.6913,
+      "high": 29.8657,
+      "low": 26.1601,
+      "open": 27.9,
+      "prev_close": 21.64,
+      "score": 61,
+      "signals": [
+        "Top gainer (+36.7%)",
+        "Strong move (+36.7%)",
+        "StockTwits trending (#8)",
+        "Yahoo trending (#5)",
+        "Unusual volume (Finviz)",
+        "Closing strong",
+        "Sector leader (Semiconductors)"
+      ],
+      "reddit_mentions": 0,
+      "market_cap": 1163410000.0,
+      "is_gainer": true,
+      "is_active": false,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/WOLF.png",
+      "weburl": "https://www.wolfspeed.com/",
+      "yahoo_trending_rank": 5,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": -2.03,
+          "estimate": -2.02,
+          "beat": false,
+          "surprise_pct": -0.3
+        }
+      },
+      "score_normalized": 86
+    },
     {
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
@@ -18,14 +57,13 @@
       "low": 130.35,
       "open": 130.405,
       "prev_close": 123.28,
-      "score": 55,
+      "score": 50,
       "signals": [
         "High volume",
         "Strong move (+11.8%)",
-        "Reddit chatter (#1, 818 mentions)",
-        "Yahoo trending (#8)",
-        "Closing strong",
-        "Sector leader (Semiconductors)"
+        "Reddit chatter (#2, 806 mentions)",
+        "Yahoo trending (#10)",
+        "Closing strong"
       ],
       "reddit_mentions": 6,
       "market_cap": 2958720030294.7,
@@ -33,7 +71,7 @@
       "is_active": true,
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/942959144056.png",
       "weburl": "https://www.nvidia.com",
-      "yahoo_trending_rank": 8,
+      "yahoo_trending_rank": 10,
       "earnings_info": {
         "upcoming": null,
         "recent": {
@@ -44,7 +82,7 @@
           "surprise_pct": 3.8
         }
       },
-      "score_normalized": 77
+      "score_normalized": 70
     },
     {
       "ticker": "BMNR",
@@ -56,12 +94,13 @@
       "low": 11.33,
       "open": 11.455,
       "prev_close": 10.66,
-      "score": 44,
+      "score": 49,
       "signals": [
         "Top gainer (+17.4%)",
         "High volume",
         "Strong move (+17.4%)",
-        "Yahoo trending (#16)",
+        "StockTwits trending (#26)",
+        "Yahoo trending (#20)",
         "Closing strong",
         "Sector leader (Technology)"
       ],
@@ -71,7 +110,7 @@
       "is_active": true,
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950783675656.png",
       "weburl": "https://sandyspringsholdings.com",
-      "yahoo_trending_rank": 16,
+      "yahoo_trending_rank": 20,
       "earnings_info": {
         "upcoming": null,
         "recent": {
@@ -82,7 +121,82 @@
           "surprise_pct": 48266.0
         }
       },
+      "score_normalized": 69
+    },
+    {
+      "ticker": "KYTX",
+      "name": "Kyverna Therapeutics, Inc.",
+      "sector": "Biotechnology",
+      "current_price": 6.28,
+      "change_pct": 26.6129,
+      "high": 6.32,
+      "low": 5.1,
+      "open": 5.13,
+      "prev_close": 4.96,
+      "score": 44,
+      "signals": [
+        "Top gainer (+26.6%)",
+        "Strong move (+26.6%)",
+        "StockTwits trending (#13)",
+        "Unusual volume (Finviz)",
+        "Closing strong",
+        "Sector leader (Biotechnology)"
+      ],
+      "reddit_mentions": 0,
+      "market_cap": 313580961.10822505,
+      "is_gainer": true,
+      "is_active": false,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950730662566.png",
+      "weburl": "https://kyvernatx.com/",
+      "yahoo_trending_rank": null,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": -0.68,
+          "estimate": -0.7,
+          "beat": true,
+          "surprise_pct": 3.4
+        }
+      },
       "score_normalized": 62
+    },
+    {
+      "ticker": "SNDK",
+      "name": "SanDisk Corporation",
+      "sector": "Technology",
+      "current_price": 96.55,
+      "change_pct": 4.9342,
+      "high": 98.44,
+      "low": 93.1,
+      "open": 96.08,
+      "prev_close": 92.01,
+      "score": 41,
+      "signals": [
+        "High volume",
+        "Good move (+4.9%)",
+        "Reddit chatter (#10, 46 mentions)",
+        "Yahoo trending (#15)",
+        "Closing strong"
+      ],
+      "reddit_mentions": 0,
+      "market_cap": 104736346526.67355,
+      "is_gainer": false,
+      "is_active": true,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950906460416.png",
+      "weburl": "https://www.sandisk.com/",
+      "yahoo_trending_rank": 15,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 6.19,
+          "estimate": 5.89,
+          "beat": true,
+          "surprise_pct": 5.0
+        }
+      },
+      "score_normalized": 58
     },
     {
       "ticker": "AGLT",
@@ -94,11 +208,11 @@
       "low": 10.12,
       "open": 10.28,
       "prev_close": 10.28,
-      "score": 43,
+      "score": 39,
       "signals": [
         "Top gainer (+23.8%)",
         "Strong move (+23.8%)",
-        "Yahoo trending (#10)",
+        "Yahoo trending (#13)",
         "Closing strong",
         "Sector leader (N/A)"
       ],
@@ -108,123 +222,12 @@
       "is_active": false,
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950970283046.png",
       "weburl": "https://churchillcapital-11.com",
-      "yahoo_trending_rank": 10,
+      "yahoo_trending_rank": 13,
       "earnings_info": {
         "upcoming": null,
         "recent": null
       },
-      "score_normalized": 61
-    },
-    {
-      "ticker": "CHPT",
-      "name": "ChargePoint Holdings Inc",
-      "sector": "Electrical Equipment",
-      "current_price": 10.38,
-      "change_pct": 25.0602,
-      "high": 10.38,
-      "low": 8.4,
-      "open": 8.435,
-      "prev_close": 8.3,
-      "score": 43,
-      "signals": [
-        "Top gainer (+25.1%)",
-        "Strong move (+25.1%)",
-        "Yahoo trending (#7)",
-        "Closing strong",
-        "Sector leader (Electrical Equipment)"
-      ],
-      "reddit_mentions": 0,
-      "market_cap": 246808902.5736962,
-      "is_gainer": true,
-      "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/CHPT.png",
-      "weburl": "https://investors.chargepoint.com/",
-      "yahoo_trending_rank": 7,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": -0.35,
-          "estimate": -0.86,
-          "beat": true,
-          "surprise_pct": 59.3
-        }
-      },
-      "score_normalized": 61
-    },
-    {
-      "ticker": "WOLF",
-      "name": "Wolfspeed Inc",
-      "sector": "Semiconductors",
-      "current_price": 29.58,
-      "change_pct": 36.6913,
-      "high": 29.8657,
-      "low": 26.1601,
-      "open": 27.9,
-      "prev_close": 21.64,
-      "score": 43,
-      "signals": [
-        "Top gainer (+36.7%)",
-        "Strong move (+36.7%)",
-        "StockTwits trending (#11)",
-        "Yahoo trending (#2)",
-        "Closing strong"
-      ],
-      "reddit_mentions": 0,
-      "market_cap": 1163410000.0,
-      "is_gainer": true,
-      "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/WOLF.png",
-      "weburl": "https://www.wolfspeed.com/",
-      "yahoo_trending_rank": 2,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": -2.03,
-          "estimate": -2.02,
-          "beat": false,
-          "surprise_pct": -0.3
-        }
-      },
-      "score_normalized": 61
-    },
-    {
-      "ticker": "CMPS",
-      "name": "Compass Pathways PLC",
-      "sector": "Biotechnology",
-      "current_price": 11.21,
-      "change_pct": 16.6493,
-      "high": 11.25,
-      "low": 9.85,
-      "open": 9.85,
-      "prev_close": 9.61,
-      "score": 41,
-      "signals": [
-        "Top gainer (+16.6%)",
-        "Strong move (+16.6%)",
-        "StockTwits trending (#5)",
-        "Closing strong",
-        "Sector leader (Biotechnology)"
-      ],
-      "reddit_mentions": 0,
-      "market_cap": 1320498127.0,
-      "is_gainer": true,
-      "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950763893156.png",
-      "weburl": "https://compasspathways.com/",
-      "yahoo_trending_rank": null,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": -0.07,
-          "estimate": -0.46,
-          "beat": true,
-          "surprise_pct": 84.6
-        }
-      },
-      "score_normalized": 58
+      "score_normalized": 55
     }
   ],
   "buzz_source": "news",
@@ -239,14 +242,13 @@
       "low": 130.35,
       "open": 130.405,
       "prev_close": 123.28,
-      "score": 55,
+      "score": 50,
       "signals": [
         "High volume",
         "Strong move (+11.8%)",
-        "Reddit chatter (#1, 818 mentions)",
-        "Yahoo trending (#8)",
-        "Closing strong",
-        "Sector leader (Semiconductors)"
+        "Reddit chatter (#2, 806 mentions)",
+        "Yahoo trending (#10)",
+        "Closing strong"
       ],
       "reddit_mentions": 6,
       "market_cap": 2958720030294.7,
@@ -254,12 +256,12 @@
       "is_active": true,
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/942959144056.png",
       "weburl": "https://www.nvidia.com",
-      "yahoo_trending_rank": 8,
+      "yahoo_trending_rank": 10,
       "mentions": 6,
       "social": {
-        "trend_pct": -18,
-        "reddit": 818,
-        "st_bull": 85,
+        "trend_pct": -17,
+        "reddit": 806,
+        "st_bull": 69,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -276,7 +278,7 @@
           "surprise_pct": 3.8
         }
       },
-      "score_normalized": 77
+      "score_normalized": 70
     },
     {
       "ticker": "GPGI",
@@ -320,17 +322,17 @@
       "score_normalized": 0
     },
     {
-      "ticker": "AVGO",
+      "ticker": "AXP",
       "mentions": 3,
-      "name": "Broadcom Inc",
-      "sector": "Semiconductors",
-      "current_price": 389.05,
-      "change_pct": 7.8657,
-      "high": 389.64,
-      "low": 368,
-      "open": 369.905,
-      "prev_close": 360.68,
-      "market_cap": 1721752886191.279,
+      "name": "American Express Company",
+      "sector": "Financial Services",
+      "current_price": 298.12,
+      "change_pct": 3.1307,
+      "high": 299.41,
+      "low": 290.1,
+      "open": 291.51,
+      "prev_close": 289.07,
+      "market_cap": 193836464753.39377,
       "score": 0,
       "signals": [
         "News buzz (3 mentions)"
@@ -340,9 +342,8 @@
       "is_active": false,
       "yahoo_trending_rank": null,
       "social": {
-        "trend_pct": -32,
-        "reddit": 13,
-        "st_bull": 100,
+        "reddit": 3,
+        "st_bull": 25,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -353,10 +354,10 @@
         "upcoming": null,
         "recent": {
           "period": "2026-09-30",
-          "actual": 3.32,
-          "estimate": 3.3,
+          "actual": 4.68,
+          "estimate": 4.53,
           "beat": true,
-          "surprise_pct": 0.6
+          "surprise_pct": 3.3
         }
       },
       "score_normalized": 0
@@ -373,11 +374,11 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 656,
+      "mentions": 837,
       "social": {
-        "trend_pct": 156,
-        "reddit": 656,
-        "st_bull": 100,
+        "trend_pct": 198,
+        "reddit": 837,
+        "st_bull": 75,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -408,10 +409,10 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 116,
+      "mentions": 121,
       "social": {
-        "trend_pct": 0,
-        "reddit": 116,
+        "trend_pct": 5,
+        "reddit": 121,
         "sources": [
           "Reddit"
         ]
@@ -440,10 +441,10 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 72,
+      "mentions": 75,
       "social": {
-        "trend_pct": 7100,
-        "reddit": 72,
+        "trend_pct": 7400,
+        "reddit": 75,
         "sources": [
           "Reddit"
         ]
@@ -466,9 +467,9 @@
       "ticker": "MU",
       "name": "Micron Technology, Inc.",
       "sector": "Semiconductors",
-      "mentions": 656,
-      "prev": 256,
-      "trend_pct": 156,
+      "mentions": 837,
+      "prev": 281,
+      "trend_pct": 198,
       "current_price": 859.81,
       "change_pct": 7.2363,
       "market_cap": 1027040346875.9333
@@ -483,10 +484,10 @@
         "ret_5d": 1.45,
         "ret_1m": 5.57,
         "ret_3m": 0.61,
-        "rel_1d": -1.16,
-        "rel_5d": -0.76,
-        "rel_1m": 7.4,
-        "rel_3m": 6.21,
+        "rel_1d": -1.17,
+        "rel_5d": -0.77,
+        "rel_1m": 7.39,
+        "rel_3m": 6.2,
         "rvol": 1.12,
         "rrg": {
           "x": 101.48,
@@ -552,14 +553,14 @@
         "ret_5d": 1.94,
         "ret_1m": 1.42,
         "ret_3m": 4.83,
-        "rel_1d": -2.26,
-        "rel_5d": -0.27,
-        "rel_1m": 3.25,
-        "rel_3m": 10.43,
+        "rel_1d": -2.27,
+        "rel_5d": -0.28,
+        "rel_1m": 3.24,
+        "rel_3m": 10.42,
         "rvol": 0.89,
         "rrg": {
           "x": 101.08,
-          "y": 99.13,
+          "y": 99.12,
           "quadrant": "Weakening",
           "tail": [
             {
@@ -588,7 +589,7 @@
             },
             {
               "x": 101.08,
-              "y": 99.13
+              "y": 99.12
             }
           ]
         },
@@ -609,13 +610,13 @@
         "ret_5d": 7.32,
         "ret_1m": 1.36,
         "ret_3m": -12.62,
-        "rel_1d": 2.42,
-        "rel_5d": 5.11,
-        "rel_1m": 3.19,
-        "rel_3m": -7.02,
+        "rel_1d": 2.41,
+        "rel_5d": 5.1,
+        "rel_1m": 3.18,
+        "rel_3m": -7.03,
         "rvol": 0.95,
         "rrg": {
-          "x": 99.92,
+          "x": 99.91,
           "y": 101.33,
           "quadrant": "Improving",
           "tail": [
@@ -644,7 +645,7 @@
               "y": 100.07
             },
             {
-              "x": 99.92,
+              "x": 99.91,
               "y": 101.33
             }
           ]
@@ -678,14 +679,14 @@
         "ret_5d": 0.73,
         "ret_1m": -0.67,
         "ret_3m": -3.34,
-        "rel_1d": -1.09,
-        "rel_5d": -1.48,
-        "rel_1m": 1.16,
-        "rel_3m": 2.26,
+        "rel_1d": -1.1,
+        "rel_5d": -1.49,
+        "rel_1m": 1.15,
+        "rel_3m": 2.25,
         "rvol": 1.21,
         "rrg": {
-          "x": 100.62,
-          "y": 98.16,
+          "x": 100.61,
+          "y": 98.15,
           "quadrant": "Weakening",
           "tail": [
             {
@@ -713,8 +714,8 @@
               "y": 97.33
             },
             {
-              "x": 100.62,
-              "y": 98.16
+              "x": 100.61,
+              "y": 98.15
             }
           ]
         },
@@ -741,13 +742,13 @@
         "ret_5d": 0.87,
         "ret_1m": -1.49,
         "ret_3m": 4.13,
-        "rel_1d": -1.5,
-        "rel_5d": -1.34,
-        "rel_1m": 0.34,
-        "rel_3m": 9.73,
+        "rel_1d": -1.51,
+        "rel_5d": -1.35,
+        "rel_1m": 0.33,
+        "rel_3m": 9.72,
         "rvol": 0.95,
         "rrg": {
-          "x": 100.47,
+          "x": 100.46,
           "y": 99.1,
           "quadrant": "Weakening",
           "tail": [
@@ -776,7 +777,7 @@
               "y": 99.25
             },
             {
-              "x": 100.47,
+              "x": 100.46,
               "y": 99.1
             }
           ]
@@ -810,14 +811,14 @@
         "ret_5d": -0.37,
         "ret_1m": -1.61,
         "ret_3m": 4.71,
-        "rel_1d": -1.48,
-        "rel_5d": -2.58,
-        "rel_1m": 0.22,
-        "rel_3m": 10.31,
+        "rel_1d": -1.49,
+        "rel_5d": -2.59,
+        "rel_1m": 0.21,
+        "rel_3m": 10.3,
         "rvol": 0.94,
         "rrg": {
-          "x": 100.57,
-          "y": 98.54,
+          "x": 100.56,
+          "y": 98.53,
           "quadrant": "Weakening",
           "tail": [
             {
@@ -845,8 +846,8 @@
               "y": 99.39
             },
             {
-              "x": 100.57,
-              "y": 98.54
+              "x": 100.56,
+              "y": 98.53
             }
           ]
         },
@@ -879,13 +880,13 @@
         "ret_5d": -2.1,
         "ret_1m": -3.76,
         "ret_3m": 7.0,
-        "rel_1d": -2.95,
-        "rel_5d": -4.31,
-        "rel_1m": -1.93,
-        "rel_3m": 12.6,
+        "rel_1d": -2.96,
+        "rel_5d": -4.32,
+        "rel_1m": -1.94,
+        "rel_3m": 12.59,
         "rvol": 0.98,
         "rrg": {
-          "x": 100.28,
+          "x": 100.27,
           "y": 98.87,
           "quadrant": "Weakening",
           "tail": [
@@ -914,7 +915,7 @@
               "y": 99.96
             },
             {
-              "x": 100.28,
+              "x": 100.27,
               "y": 98.87
             }
           ]
@@ -929,14 +930,14 @@
         "ret_5d": -1.02,
         "ret_1m": -4.02,
         "ret_3m": 5.99,
-        "rel_1d": -2.46,
-        "rel_5d": -3.23,
-        "rel_1m": -2.19,
-        "rel_3m": 11.59,
+        "rel_1d": -2.47,
+        "rel_5d": -3.24,
+        "rel_1m": -2.2,
+        "rel_3m": 11.58,
         "rvol": 1.08,
         "rrg": {
-          "x": 100.27,
-          "y": 98.97,
+          "x": 100.26,
+          "y": 98.96,
           "quadrant": "Weakening",
           "tail": [
             {
@@ -964,8 +965,8 @@
               "y": 100.28
             },
             {
-              "x": 100.27,
-              "y": 98.97
+              "x": 100.26,
+              "y": 98.96
             }
           ]
         },
@@ -998,10 +999,10 @@
         "ret_5d": -2.57,
         "ret_1m": -4.66,
         "ret_3m": -2.59,
-        "rel_1d": -2.18,
-        "rel_5d": -4.78,
-        "rel_1m": -2.83,
-        "rel_3m": 3.01,
+        "rel_1d": -2.19,
+        "rel_5d": -4.79,
+        "rel_1m": -2.84,
+        "rel_3m": 3.0,
         "rvol": 1.04,
         "rrg": {
           "x": 99.38,
@@ -1055,14 +1056,14 @@
         "ret_5d": -0.77,
         "ret_1m": -4.94,
         "ret_3m": -2.54,
-        "rel_1d": -1.26,
-        "rel_5d": -2.98,
-        "rel_1m": -3.11,
-        "rel_3m": 3.06,
+        "rel_1d": -1.27,
+        "rel_5d": -2.99,
+        "rel_1m": -3.12,
+        "rel_3m": 3.05,
         "rvol": 1.26,
         "rrg": {
-          "x": 99.92,
-          "y": 98.4,
+          "x": 99.91,
+          "y": 98.39,
           "quadrant": "Lagging",
           "tail": [
             {
@@ -1090,8 +1091,8 @@
               "y": 99.72
             },
             {
-              "x": 99.92,
-              "y": 98.4
+              "x": 99.91,
+              "y": 98.39
             }
           ]
         },
@@ -1124,13 +1125,13 @@
         "ret_5d": -5.02,
         "ret_1m": -7.37,
         "ret_3m": -8.2,
-        "rel_1d": -0.67,
-        "rel_5d": -7.23,
-        "rel_1m": -5.54,
-        "rel_3m": -2.6,
+        "rel_1d": -0.68,
+        "rel_5d": -7.24,
+        "rel_1m": -5.55,
+        "rel_3m": -2.61,
         "rvol": 0.87,
         "rrg": {
-          "x": 98.3,
+          "x": 98.29,
           "y": 97.92,
           "quadrant": "Lagging",
           "tail": [
@@ -1159,7 +1160,7 @@
               "y": 100.81
             },
             {
-              "x": 98.3,
+              "x": 98.29,
               "y": 97.92
             }
           ]
@@ -1182,26 +1183,94 @@
     },
     "benchmark": {
       "ticker": "SPY",
-      "ret_1d": 3.29,
-      "ret_5d": 2.21,
-      "ret_1m": -1.83,
-      "ret_3m": -5.6
+      "ret_1d": 3.3,
+      "ret_5d": 2.22,
+      "ret_1m": -1.82,
+      "ret_3m": -5.59
     }
   },
   "reddit_feed": [
     {
-      "id": "73a2ba644b27bc6fc0451f0d40d9fa074a2dd5fde818621a80f43b5ce2c01c23",
-      "title": "If You Buy Broadcom (AVGO) Stock Below $400 Per Share, Could It Make You a Millionaire?",
+      "id": "06af9d2f8a8b862e591c7a96b70ddbb7e6060f348b79121ded3bbe16ff6374fa",
+      "title": "There\u2019s Only 1 Way Nvidia Gets Back to $5 Trillion. It Has Little to Do With AI.",
       "subreddit": "The Motley Fool",
       "ups": 0,
       "tickers": [
-        "AVGO"
+        "NVDA"
       ],
-      "hours_ago": 0.4,
-      "url": "https://www.fool.com/investing/2026/12/17/if-buy-broadcom-avgo-stock-below-usd400-per-share-make-you-millionaire/?source=iedfolrf0000001",
+      "hours_ago": 0.8,
+      "url": "https://www.fool.com/investing/2026/12/17/there-s-only-1-way-nvidia-gets-back-to-usd5-trillion-it-has-little-to-do-with-ai/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
-        "AVGO"
+        "NVDA"
+      ]
+    },
+    {
+      "id": "41fbcc8bc8832b5e6e3768c07d942894dfb2314620bb8deb28efc195bdf68b61",
+      "title": "Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "NVDA",
+        "AVGO",
+        "AMD",
+        "MU"
+      ],
+      "hours_ago": 1.0,
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "NVDA",
+        "AMD",
+        "MU"
+      ]
+    },
+    {
+      "id": "97fc640c75d5ae5c10038d5ba4a76c09b187ff06fd7578ee579811d80d7bc93a",
+      "title": "Warren Buffett Held American Express Stock for Decades. Is It a Buy at Its Lowest Price Since June 2025?",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "AXP"
+      ],
+      "hours_ago": 1.1,
+      "url": "https://www.fool.com/investing/2026/12/17/warren-buffett-held-american-express-stock-for-decades-is-it-a-buy-at-its-lowest-price-since-june-2025/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "AXP"
+      ]
+    },
+    {
+      "id": "de1799c0e48e36fbd58f83e22f6c614c9fff283f9c458a1d9c1f21573f61741f",
+      "title": "Airbnb vs. Five Below: Which Consumer-Driven Stock Had Higher Revenue the Past Two Years?",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "ABNB",
+        "FIVE",
+        "AXP"
+      ],
+      "hours_ago": 1.3,
+      "url": "https://www.fool.com/coverage/charts/2026/12/17/airbnb-vs-five-below-which-consumer-driven-stock-had-higher-revenue-the-past-two-years/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "AXP"
+      ]
+    },
+    {
+      "id": "df84cfb71500915c658e138f6102aa84b5a054d17fd998433de6cae83e3b9a6e",
+      "title": "This Is the Biggest Lesson for Investors After a Month of Tech Stock Volatility",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "FDS",
+        "NVDA"
+      ],
+      "hours_ago": 1.5,
+      "url": "https://www.fool.com/investing/2026/12/17/this-is-the-biggest-lesson-for-investors-after-a-month-of-tech-stock-volatility/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "NVDA"
       ]
     },
     {
@@ -1213,7 +1282,7 @@
         "MRNA",
         "MRK"
       ],
-      "hours_ago": 0.6,
+      "hours_ago": 2.0,
       "url": "https://www.fool.com/investing/2026/12/17/why-moderna-soared-today/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1229,7 +1298,7 @@
         "JBL",
         "NVDA"
       ],
-      "hours_ago": 0.6,
+      "hours_ago": 2.0,
       "url": "https://www.fool.com/investing/2026/12/17/this-artificial-intelligence-ai-stock-just-surged-20-in-a-day-buy-it-before-it-doubles-in-3-years/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1248,11 +1317,12 @@
         "GSpA",
         "GSpC"
       ],
-      "hours_ago": 1.4,
+      "hours_ago": 2.8,
       "url": "https://www.fool.com/investing/2026/12/17/warren-buffett-says-to-be-greedy-when-others-are-fearful-is-nvidia-the-ultimate-test/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
-        "NVDA"
+        "NVDA",
+        "AXP"
       ]
     },
     {
@@ -1263,7 +1333,7 @@
       "tickers": [
         "GPGI"
       ],
-      "hours_ago": 1.5,
+      "hours_ago": 2.8,
       "url": "https://www.globenewswire.com/news-release/2026/12/17/3424015/0/de/sportfans-zu-kunden-machen-composecure-gibt-partnerschaft-mit-fidesmo-und-tapeeze-bekannt-und-bringt-multifunktionale-fan-karten-aus-metall-auf-den-markt.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1278,7 +1348,7 @@
       "tickers": [
         "GPGI"
       ],
-      "hours_ago": 1.5,
+      "hours_ago": 2.8,
       "url": "https://www.globenewswire.com/news-release/2026/12/17/3424015/0/zh-hant/%E5%87%9D%E8%81%9A%E9%AB%94%E8%82%B2%E7%8B%82%E8%BF%B7-%E9%96%8B%E6%8B%93%E5%BF%A0%E5%AF%A6%E5%95%86%E6%A9%9F-composecure-%E5%AE%A3%E4%BD%88%E8%88%87-fidesmo-%E5%8F%8A-tapeeze-%E5%90%88%E4%BD%9C%E5%91%88%E7%8D%BB%E5%A4%9A%E5%8A%9F%E8%83%BD%E9%87%91%E5%B1%AC%E9%AB%94%E8%82%B2%E8%BF%B7%E5%8D%A1.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1293,7 +1363,7 @@
       "tickers": [
         "GPGI"
       ],
-      "hours_ago": 1.5,
+      "hours_ago": 2.8,
       "url": "https://www.globenewswire.com/news-release/2026/12/17/3424015/0/fr/transformer-les-supporters-en-clients-composecure-annonce-un-partenariat-avec-fidesmo-et-tapeeze-pour-le-lancement-de-cartes-m%C3%A9talliques-multifonctions-destin%C3%A9es-aux-supporters.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1308,7 +1378,7 @@
       "tickers": [
         "GPGI"
       ],
-      "hours_ago": 1.5,
+      "hours_ago": 2.8,
       "url": "https://www.globenewswire.com/news-release/2026/12/17/3424015/0/ko/%EC%8A%A4%ED%8F%AC%EC%B8%A0-%ED%8C%AC%EC%9D%84-%EA%B3%A0%EA%B0%9D%EC%9C%BC%EB%A1%9C-%EC%A0%84%ED%99%98%ED%95%98%EB%8B%A4-%EC%BB%B4%ED%8F%AC%EC%8B%9C%ED%81%90%EC%96%B4-%ED%94%BC%EB%8D%B0%EC%8A%A4%EB%AA%A8-%EB%B0%8F-%ED%85%8C%EC%9D%B4%ED%94%BC%EC%A6%88%EC%99%80-%ED%8C%8C%ED%8A%B8%EB%84%88%EC%8B%AD-%EC%B2%B4%EA%B2%B0%ED%95%98%EA%B3%A0-%EB%8B%A4%EA%B8%B0%EB%8A%A5-%EA%B8%88%EC%86%8D-%ED%8C%AC-%EC%B9%B4%EB%93%9C-%EC%B6%9C%EC%8B%9C.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1323,7 +1393,7 @@
       "tickers": [
         "GPGI"
       ],
-      "hours_ago": 1.5,
+      "hours_ago": 2.8,
       "url": "https://www.globenewswire.com/news-release/2026/12/17/3424015/0/he/%D7%94%D7%95%D7%A4%D7%9B%D7%99%D7%9D-%D7%90%D7%95%D7%94%D7%93%D7%99-%D7%A1%D7%A4%D7%95%D7%A8%D7%98-%D7%9C%D7%9C%D7%A7%D7%95%D7%97%D7%95%D7%AA-composecure-%D7%9E%D7%9B%D7%A8%D7%99%D7%96%D7%94-%D7%A2%D7%9C-%D7%A9%D7%95%D7%AA%D7%A4%D7%95%D7%AA-%D7%A2%D7%9D-fidesmo-%D7%95-tapeeze-%D7%9C%D7%94%D7%A9%D7%A7%D7%AA-%D7%9B%D7%A8%D7%98%D7%99%D7%A1%D7%99-%D7%9E%D7%AA%D7%9B%D7%AA-%D7%A8%D7%91-%D7%AA%D7%9B%D7%9C%D7%99%D7%AA%D7%99%D7%99%D7%9D-%D7%9C%D7%90%D7%95%D7%94%D7%93%D7%99%D7%9D.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1339,30 +1409,11 @@
         "GPGI",
         "MA"
       ],
-      "hours_ago": 1.5,
+      "hours_ago": 2.8,
       "url": "https://www.globenewswire.com/news-release/2026/12/17/3424015/0/zh-hans/%E5%B0%86%E4%BD%93%E8%82%B2%E7%B2%89%E4%B8%9D%E8%BD%AC%E5%8C%96%E4%B8%BA%E5%AE%A2%E6%88%B7-composecure-%E5%AE%A3%E5%B8%83%E4%B8%8E-fidesmo-%E5%92%8C-tapeeze-%E8%BE%BE%E6%88%90%E5%90%88%E4%BD%9C-%E5%85%B1%E5%90%8C%E6%8E%A8%E5%87%BA%E5%A4%9A%E5%8A%9F%E8%83%BD%E9%87%91%E5%B1%9E%E7%B2%89%E4%B8%9D%E5%8D%A1.html",
       "is_news": true,
       "confirmed_tickers": [
         "GPGI"
-      ]
-    },
-    {
-      "id": "bdba8f1c253f4cf2800a8bf45e291c46f437571de766be97b9ed657b7bf1bddc",
-      "title": "Why GE Vernova Stock Keeps Climbing",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "GEV",
-        "MU",
-        "AAPL",
-        "NVDA"
-      ],
-      "hours_ago": 1.7,
-      "url": "https://www.fool.com/investing/2026/12/17/why-ge-vernova-stock-keeps-climbing/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "MU",
-        "NVDA"
       ]
     }
   ]
