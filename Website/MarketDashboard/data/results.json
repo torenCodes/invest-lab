@@ -1,30 +1,72 @@
 {
-  "scan_time": "2026-12-18T14:35:34.009104+00:00",
+  "scan_time": "2026-12-18T15:15:22.935486+00:00",
   "next_scan_info": "Weekdays 9:35am, 11:30am & 1:30pm ET",
-  "total_scanned": 42,
+  "total_scanned": 61,
   "universe_source": "Yahoo screener (custom): gainers + most active",
   "social_sources": {
     "apewisdom": 100,
-    "stocktwits_trending": 27
+    "stocktwits_trending": 29
   },
   "day_trades": [
+    {
+      "ticker": "BB",
+      "name": "BlackBerry Ltd",
+      "sector": "Technology",
+      "current_price": 13.44,
+      "change_pct": 14.7737,
+      "high": 13.6213,
+      "low": 11.24,
+      "open": 11.33,
+      "prev_close": 11.71,
+      "score": 66,
+      "signals": [
+        "Top gainer (+14.8%)",
+        "High volume",
+        "Strong move (+14.8%)",
+        "Reddit chatter (#18, 22 mentions)",
+        "Yahoo trending (#7)",
+        "Unusual volume (Finviz)",
+        "Closing strong",
+        "Sector leader (Technology)"
+      ],
+      "reddit_mentions": 0,
+      "market_cap": 9727123815.0,
+      "is_gainer": true,
+      "is_active": true,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/BB.TO.png",
+      "weburl": "https://www.blackberry.com/us/en",
+      "yahoo_trending_rank": 7,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 0.07,
+          "estimate": 0.04,
+          "beat": true,
+          "surprise_pct": 61.7
+        }
+      },
+      "score_normalized": 93
+    },
     {
       "ticker": "CCL",
       "name": "Carnival Corporation Ltd",
       "sector": "Hotels, Restaurants & Leisure",
-      "current_price": 30.42,
-      "change_pct": 3.681,
+      "current_price": 31.1,
+      "change_pct": 5.9986,
       "high": 31.22,
-      "low": 29.96,
-      "open": 30.110000000000003,
+      "low": 29.705,
+      "open": 29.705,
       "prev_close": 29.34,
-      "score": 45,
+      "score": 58,
       "signals": [
-        "Top gainer (+3.7%)",
+        "Top gainer (+6.0%)",
         "High volume",
-        "Good move (+3.7%)",
-        "StockTwits trending (#4)",
-        "Yahoo trending (#3)"
+        "Strong move (+6.0%)",
+        "StockTwits trending (#6)",
+        "Yahoo trending (#3)",
+        "Closing strong",
+        "Sector leader (Hotels, Restaurants & Leisure)"
       ],
       "reddit_mentions": 0,
       "market_cap": 39450860971.33682,
@@ -43,62 +85,136 @@
           "surprise_pct": 4.4
         }
       },
-      "score_normalized": 63
+      "score_normalized": 82
     },
     {
-      "ticker": "RDDT",
-      "name": "Reddit, Inc.",
-      "sector": "Media",
-      "current_price": 106.81,
-      "change_pct": 6.2469,
-      "high": 108.8,
-      "low": 100.95,
-      "open": 102.12,
-      "prev_close": 100.53,
-      "score": 41,
+      "ticker": "IONQ",
+      "name": "IonQ, Inc.",
+      "sector": "Semiconductors",
+      "current_price": 36,
+      "change_pct": 8.9259,
+      "high": 36.09,
+      "low": 32,
+      "open": 32.0425,
+      "prev_close": 33.05,
+      "score": 46,
       "signals": [
-        "Top gainer (+6.2%)",
-        "Strong move (+6.2%)",
-        "Reddit chatter (#25, 15 mentions)",
+        "Top gainer (+8.9%)",
+        "High volume",
+        "Strong move (+8.9%)",
+        "StockTwits trending (#9)",
         "Closing strong",
-        "Sector leader (Media)"
+        "Sector leader (Semiconductors)"
       ],
       "reddit_mentions": 0,
-      "market_cap": 19411711690.30039,
+      "market_cap": 15298246343.9673,
       "is_gainer": true,
-      "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950440227326.png",
-      "weburl": "https://www.redditinc.com/",
+      "is_active": true,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950779345556.png",
+      "weburl": "https://ionq.com/",
       "yahoo_trending_rank": null,
       "earnings_info": {
         "upcoming": null,
         "recent": {
           "period": "2026-09-30",
-          "actual": 1.4,
-          "estimate": 1.38,
+          "actual": -0.29,
+          "estimate": -0.39,
           "beat": true,
-          "surprise_pct": 1.8
+          "surprise_pct": 25.3
+        }
+      },
+      "score_normalized": 65
+    },
+    {
+      "ticker": "AMPX",
+      "name": "Amprius Technologies Inc",
+      "sector": "Electrical Equipment",
+      "current_price": 8.32,
+      "change_pct": 8.7582,
+      "high": 8.34,
+      "low": 7.51,
+      "open": 7.515,
+      "prev_close": 7.65,
+      "score": 41,
+      "signals": [
+        "Top gainer (+8.8%)",
+        "Strong move (+8.8%)",
+        "StockTwits trending (#10)",
+        "Closing strong",
+        "Sector leader (Electrical Equipment)"
+      ],
+      "reddit_mentions": 0,
+      "market_cap": 1121823689.8561645,
+      "is_gainer": true,
+      "is_active": false,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950834550526.png",
+      "weburl": "https://amprius.com/",
+      "yahoo_trending_rank": null,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": -0.02,
+          "estimate": -0.01,
+          "beat": false,
+          "surprise_pct": -80.2
         }
       },
       "score_normalized": 58
     },
     {
+      "ticker": "QNT",
+      "name": "Quantinuum Inc",
+      "sector": "Technology",
+      "current_price": 65.34,
+      "change_pct": 12.1909,
+      "high": 66.31,
+      "low": 57.54,
+      "open": 57.54,
+      "prev_close": 58.24,
+      "score": 39,
+      "signals": [
+        "Top gainer (+12.2%)",
+        "Strong move (+12.2%)",
+        "StockTwits trending (#13)",
+        "Yahoo trending (#20)",
+        "Closing strong"
+      ],
+      "reddit_mentions": 0,
+      "market_cap": 15481126533.640434,
+      "is_gainer": true,
+      "is_active": false,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/960001259806.png",
+      "weburl": "https://www.quantinuum.com",
+      "yahoo_trending_rank": 20,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": -0.29,
+          "estimate": -0.37,
+          "beat": true,
+          "surprise_pct": 21.0
+        }
+      },
+      "score_normalized": 55
+    },
+    {
       "ticker": "SHAZ",
       "name": "SharonAI Holdings Inc",
       "sector": "Technology",
-      "current_price": 33.37,
-      "change_pct": 6.6134,
-      "high": 33.4,
-      "low": 30.5,
-      "open": 30.51,
+      "current_price": 34.15,
+      "change_pct": 9.1054,
+      "high": 34.2526,
+      "low": 30.24,
+      "open": 30.24,
       "prev_close": 31.3,
-      "score": 41,
+      "score": 36,
       "signals": [
-        "Top gainer (+6.6%)",
-        "Strong move (+6.6%)",
-        "StockTwits trending (#9)",
-        "Closing strong",
-        "Sector leader (Technology)"
+        "Top gainer (+9.1%)",
+        "Strong move (+9.1%)",
+        "StockTwits trending (#8)",
+        "Closing strong"
       ],
       "reddit_mentions": 0,
       "market_cap": 1204371656.1494458,
@@ -117,142 +233,35 @@
           "surprise_pct": -117.2
         }
       },
-      "score_normalized": 58
-    },
-    {
-      "ticker": "NEXT",
-      "name": "NextDecade Corporation",
-      "sector": "Energy",
-      "current_price": 6.06,
-      "change_pct": 6.8783,
-      "high": 6.069999999999999,
-      "low": 5.78,
-      "open": 5.905,
-      "prev_close": 5.67,
-      "score": 39,
-      "signals": [
-        "Top gainer (+6.9%)",
-        "Strong move (+6.9%)",
-        "Yahoo trending (#18)",
-        "Closing strong",
-        "Sector leader (Energy)"
-      ],
-      "reddit_mentions": 0,
-      "market_cap": 1524108955.4919207,
-      "is_gainer": true,
-      "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/NEXT.png",
-      "weburl": "https://www.next-decade.com/",
-      "yahoo_trending_rank": 18,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 1.04,
-          "estimate": -0.73,
-          "beat": true,
-          "surprise_pct": 243.2
-        }
-      },
-      "score_normalized": 55
-    },
-    {
-      "ticker": "IE",
-      "name": "Ivanhoe Electric Inc.",
-      "sector": "Metals & Mining",
-      "current_price": 6,
-      "change_pct": 6.0071,
-      "high": 6.07,
-      "low": 5.76,
-      "open": 5.81,
-      "prev_close": 5.66,
-      "score": 26,
-      "signals": [
-        "Top gainer (+6.0%)",
-        "Strong move (+6.0%)",
-        "Closing strong"
-      ],
-      "reddit_mentions": 0,
-      "market_cap": 903486970.1196913,
-      "is_gainer": true,
-      "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950811766376.png",
-      "weburl": "https://ivanhoeelectric.com/",
-      "yahoo_trending_rank": null,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": -0.19,
-          "estimate": -0.1,
-          "beat": false,
-          "surprise_pct": -95.3
-        }
-      },
-      "score_normalized": 37
-    },
-    {
-      "ticker": "MEI",
-      "name": "Methode Electronics, Inc.",
-      "sector": "Electrical Equipment",
-      "current_price": 8.9,
-      "change_pct": 13.9565,
-      "high": 9.13,
-      "low": 8.09,
-      "open": 8.1,
-      "prev_close": 7.81,
-      "score": 26,
-      "signals": [
-        "Top gainer (+14.0%)",
-        "Strong move (+14.0%)",
-        "Closing strong"
-      ],
-      "reddit_mentions": 0,
-      "market_cap": 278764901.6525573,
-      "is_gainer": true,
-      "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/942959086366.png",
-      "weburl": "https://www.methode.com",
-      "yahoo_trending_rank": null,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": -0.22,
-          "estimate": -0.2,
-          "beat": false,
-          "surprise_pct": -8.9
-        }
-      },
-      "score_normalized": 37
+      "score_normalized": 51
     }
   ],
   "buzz_source": "news",
   "reddit_cards": [
     {
       "ticker": "NVDA",
-      "mentions": 8,
+      "mentions": 10,
       "name": "NVIDIA Corporation",
       "sector": "Semiconductors",
-      "current_price": 136.39,
-      "change_pct": -1.0017,
+      "current_price": 135.05,
+      "change_pct": -1.9743,
       "high": 137.7,
-      "low": 135.3,
+      "low": 134.57,
       "open": 136.1875,
       "prev_close": 137.77,
       "market_cap": 3306479967259.51,
       "score": 0,
       "signals": [
-        "News buzz (8 mentions)"
+        "News buzz (10 mentions)"
       ],
-      "reddit_mentions": 8,
+      "reddit_mentions": 10,
       "is_gainer": false,
       "is_active": false,
       "yahoo_trending_rank": null,
       "social": {
-        "trend_pct": -26,
-        "reddit": 601,
-        "st_bull": 59,
+        "trend_pct": -34,
+        "reddit": 558,
+        "st_bull": 29,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -276,9 +285,9 @@
       "mentions": 5,
       "name": "Amazon.com Inc",
       "sector": "Retail",
-      "current_price": 259.82,
-      "change_pct": 0.1503,
-      "high": 261.92,
+      "current_price": 263.04,
+      "change_pct": 1.3915,
+      "high": 263.39,
       "low": 258.8901,
       "open": 260.25,
       "prev_close": 259.43,
@@ -292,9 +301,9 @@
       "is_active": false,
       "yahoo_trending_rank": null,
       "social": {
-        "trend_pct": -47,
-        "reddit": 9,
-        "st_bull": 60,
+        "trend_pct": -50,
+        "reddit": 8,
+        "st_bull": 71,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -314,64 +323,30 @@
       "score_normalized": 0
     },
     {
-      "ticker": "JPM",
+      "ticker": "MU",
       "mentions": 3,
-      "name": "JPMorgan Chase & Co.",
-      "sector": "Banking",
-      "current_price": 302.7,
-      "change_pct": 0.5982,
-      "high": 304,
-      "low": 301.719,
-      "open": 303.59,
-      "prev_close": 300.9,
-      "market_cap": 799072961122.6914,
+      "name": "Micron Technology, Inc.",
+      "sector": "Semiconductors",
+      "current_price": 774.3,
+      "change_pct": -9.9452,
+      "high": 804.05,
+      "low": 768.53,
+      "open": 802.72,
+      "prev_close": 859.81,
+      "market_cap": 1101360112803.8079,
       "score": 0,
       "signals": [
-        "News buzz (3 mentions)"
+        "News buzz (3 mentions)",
+        "Yahoo trending (#1)"
       ],
       "reddit_mentions": 3,
       "is_gainer": false,
       "is_active": false,
-      "yahoo_trending_rank": null,
+      "yahoo_trending_rank": 1,
       "social": {
-        "trend_pct": -18,
-        "reddit": 9,
-        "st_bull": 83,
-        "st_msgs": 30,
-        "sources": [
-          "Reddit",
-          "StockTwits"
-        ]
-      },
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 5.57,
-          "estimate": 5.96,
-          "beat": false,
-          "surprise_pct": -6.5
-        }
-      },
-      "score_normalized": 0
-    },
-    {
-      "ticker": "MU",
-      "name": "Micron Technology, Inc.",
-      "sector": "Semiconductors",
-      "current_price": 792.22,
-      "change_pct": -7.861,
-      "market_cap": 1101360112803.8079,
-      "score": 0,
-      "signals": [],
-      "reddit_mentions": 0,
-      "is_gainer": false,
-      "is_active": false,
-      "mentions": 1080,
-      "social": {
-        "trend_pct": 241,
-        "reddit": 1080,
-        "st_bull": 44,
+        "trend_pct": 308,
+        "reddit": 1192,
+        "st_bull": 79,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -394,20 +369,23 @@
       "ticker": "AMD",
       "name": "Advanced Micro Devices, Inc.",
       "sector": "Semiconductors",
-      "current_price": 501.3,
-      "change_pct": -1.1594,
+      "current_price": 496.29,
+      "change_pct": -2.1472,
       "market_cap": 831819489152.8318,
       "score": 0,
       "signals": [],
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 116,
+      "mentions": 113,
       "social": {
-        "trend_pct": 61,
-        "reddit": 116,
+        "trend_pct": 53,
+        "reddit": 113,
+        "st_bull": 64,
+        "st_msgs": 30,
         "sources": [
-          "Reddit"
+          "Reddit",
+          "StockTwits"
         ]
       },
       "earnings_info": {
@@ -423,21 +401,53 @@
       "score_normalized": 0
     },
     {
+      "ticker": "SNDK",
+      "name": "SanDisk Corporation",
+      "sector": "Technology",
+      "current_price": 87.31,
+      "change_pct": -9.5702,
+      "market_cap": 109904298358.7811,
+      "score": 0,
+      "signals": [],
+      "reddit_mentions": 0,
+      "is_gainer": false,
+      "is_active": false,
+      "mentions": 68,
+      "social": {
+        "trend_pct": 119,
+        "reddit": 68,
+        "sources": [
+          "Reddit"
+        ]
+      },
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 6.19,
+          "estimate": 5.89,
+          "beat": true,
+          "surprise_pct": 5.0
+        }
+      },
+      "score_normalized": 0
+    },
+    {
       "ticker": "DTE",
       "name": "DTE Energy Company",
       "sector": "Utilities",
-      "current_price": 133.77,
-      "change_pct": -0.0747,
+      "current_price": 134.15,
+      "change_pct": 0.2092,
       "market_cap": 27866789628.002728,
       "score": 0,
       "signals": [],
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 63,
+      "mentions": 57,
       "social": {
-        "trend_pct": 3,
-        "reddit": 63,
+        "trend_pct": -8,
+        "reddit": 57,
         "sources": [
           "Reddit"
         ]
@@ -460,12 +470,23 @@
       "ticker": "MU",
       "name": "Micron Technology, Inc.",
       "sector": "Semiconductors",
-      "mentions": 1080,
-      "prev": 317,
-      "trend_pct": 241,
-      "current_price": 792.22,
-      "change_pct": -7.861,
+      "mentions": 1192,
+      "prev": 292,
+      "trend_pct": 308,
+      "current_price": 774.3,
+      "change_pct": -9.9452,
       "market_cap": 1101360112803.8079
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla Inc",
+      "sector": "Automobiles",
+      "mentions": 35,
+      "prev": 9,
+      "trend_pct": 289,
+      "current_price": 389.21,
+      "change_pct": 3.505,
+      "market_cap": 1486355602057.3071
     }
   ],
   "sector_rotation": {
@@ -473,18 +494,18 @@
       {
         "ticker": "XLC",
         "sector": "Comm. Services",
-        "ret_1d": 0.79,
-        "ret_5d": 0.92,
-        "ret_1m": 6.08,
-        "ret_3m": -2.4,
-        "rel_1d": 1.14,
-        "rel_5d": -0.69,
-        "rel_1m": 7.94,
-        "rel_3m": 4.95,
+        "ret_1d": 1.63,
+        "ret_5d": 1.75,
+        "ret_1m": 6.96,
+        "ret_3m": -1.59,
+        "rel_1d": 1.64,
+        "rel_5d": -0.2,
+        "rel_1m": 8.49,
+        "rel_3m": 5.45,
         "rvol": 1.14,
         "rrg": {
-          "x": 101.66,
-          "y": 99.11,
+          "x": 101.76,
+          "y": 99.2,
           "quadrant": "Weakening",
           "tail": [
             {
@@ -512,29 +533,29 @@
               "y": 100.74
             },
             {
-              "x": 101.66,
-              "y": 99.11
+              "x": 101.76,
+              "y": 99.2
             }
           ]
         },
         "top_stocks": [
           {
-            "ticker": "RDDT",
-            "name": "Reddit, Inc.",
-            "change_pct": 6.2469,
-            "price": 106.81
+            "ticker": "FUBO",
+            "name": "FuboTV Inc.",
+            "change_pct": 8.2305,
+            "price": 5.26
           },
           {
-            "ticker": "T",
-            "name": "AT&T Inc.",
-            "change_pct": 1.362,
-            "price": 23.07
+            "ticker": "ADTN",
+            "name": "ADTRAN Holdings Inc",
+            "change_pct": 5.4299,
+            "price": 6.99
           },
           {
-            "ticker": "VZ",
-            "name": "Verizon Communications Inc",
-            "change_pct": 1.3617,
-            "price": 49.13
+            "ticker": "LFTO",
+            "name": "Liftoff Mobile Inc",
+            "change_pct": 5.0258,
+            "price": 32.6
           }
         ],
         "rotation": -3
@@ -542,18 +563,18 @@
       {
         "ticker": "XLRE",
         "sector": "Real Estate",
-        "ret_1d": 0.34,
-        "ret_5d": 1.81,
-        "ret_1m": 1.7,
-        "ret_3m": 4.16,
-        "rel_1d": 0.69,
-        "rel_5d": 0.2,
-        "rel_1m": 3.56,
-        "rel_3m": 11.51,
+        "ret_1d": 0.59,
+        "ret_5d": 2.07,
+        "ret_1m": 1.95,
+        "ret_3m": 4.41,
+        "rel_1d": 0.6,
+        "rel_5d": 0.12,
+        "rel_1m": 3.48,
+        "rel_3m": 11.45,
         "rvol": 0.94,
         "rrg": {
-          "x": 101.2,
-          "y": 99.3,
+          "x": 101.18,
+          "y": 99.28,
           "quadrant": "Weakening",
           "tail": [
             {
@@ -581,36 +602,29 @@
               "y": 99.58
             },
             {
-              "x": 101.2,
-              "y": 99.3
+              "x": 101.18,
+              "y": 99.28
             }
           ]
         },
-        "top_stocks": [
-          {
-            "ticker": "VICI",
-            "name": "VICI Properties Inc",
-            "change_pct": 0.2966,
-            "price": 23.67
-          }
-        ],
+        "top_stocks": [],
         "rotation": -1
       },
       {
         "ticker": "XLK",
         "sector": "Technology",
-        "ret_1d": -0.36,
-        "ret_5d": 5.65,
-        "ret_1m": 0.66,
-        "ret_3m": -15.38,
-        "rel_1d": -0.01,
-        "rel_5d": 4.04,
-        "rel_1m": 2.52,
-        "rel_3m": -8.03,
+        "ret_1d": -0.39,
+        "ret_5d": 5.61,
+        "ret_1m": 0.62,
+        "ret_3m": -15.41,
+        "rel_1d": -0.38,
+        "rel_5d": 3.66,
+        "rel_1m": 2.15,
+        "rel_3m": -8.37,
         "rvol": 0.99,
         "rrg": {
-          "x": 99.96,
-          "y": 101.14,
+          "x": 99.88,
+          "y": 101.06,
           "quadrant": "Improving",
           "tail": [
             {
@@ -638,29 +652,29 @@
               "y": 100.59
             },
             {
-              "x": 99.96,
-              "y": 101.14
+              "x": 99.88,
+              "y": 101.06
             }
           ]
         },
         "top_stocks": [
           {
-            "ticker": "RBRK",
-            "name": "Rubrik, Inc.",
-            "change_pct": 8.3473,
-            "price": 129.67
+            "ticker": "PRLD",
+            "name": "Prelude Therapeutics Incorporated",
+            "change_pct": 16.5072,
+            "price": 4.87
           },
           {
-            "ticker": "NTSK",
-            "name": "Netskope, Inc.",
-            "change_pct": 8.2131,
-            "price": 39
+            "ticker": "BB",
+            "name": "BlackBerry Ltd",
+            "change_pct": 14.7737,
+            "price": 13.44
           },
           {
-            "ticker": "QNT",
-            "name": "Quantinuum Inc",
-            "change_pct": 7.1257,
-            "price": 62.39
+            "ticker": "ARQQ",
+            "name": "Arqit Quantum Inc",
+            "change_pct": 13.9893,
+            "price": 19.23
           }
         ],
         "rotation": 2
@@ -668,18 +682,18 @@
       {
         "ticker": "XLI",
         "sector": "Industrials",
-        "ret_1d": 0.54,
-        "ret_5d": 0.61,
-        "ret_1m": -0.09,
-        "ret_3m": -3.21,
-        "rel_1d": 0.89,
-        "rel_5d": -1.0,
-        "rel_1m": 1.77,
-        "rel_3m": 4.14,
+        "ret_1d": 0.73,
+        "ret_5d": 0.8,
+        "ret_1m": 0.11,
+        "ret_3m": -3.02,
+        "rel_1d": 0.74,
+        "rel_5d": -1.15,
+        "rel_1m": 1.64,
+        "rel_3m": 4.02,
         "rvol": 0.96,
         "rrg": {
-          "x": 100.95,
-          "y": 98.58,
+          "x": 100.89,
+          "y": 98.49,
           "quadrant": "Weakening",
           "tail": [
             {
@@ -707,29 +721,29 @@
               "y": 97.66
             },
             {
-              "x": 100.95,
-              "y": 98.58
+              "x": 100.89,
+              "y": 98.49
             }
           ]
         },
         "top_stocks": [],
-        "rotation": -3
+        "rotation": -4
       },
       {
         "ticker": "XLU",
         "sector": "Utilities",
-        "ret_1d": 0.04,
-        "ret_5d": 2.21,
-        "ret_1m": -1.87,
-        "ret_3m": 5.1,
-        "rel_1d": 0.39,
-        "rel_5d": 0.6,
-        "rel_1m": -0.01,
-        "rel_3m": 12.45,
+        "ret_1d": 0.19,
+        "ret_5d": 2.37,
+        "ret_1m": -1.72,
+        "ret_3m": 5.26,
+        "rel_1d": 0.2,
+        "rel_5d": 0.42,
+        "rel_1m": -0.19,
+        "rel_3m": 12.3,
         "rvol": 1.05,
         "rrg": {
-          "x": 100.62,
-          "y": 99.59,
+          "x": 100.58,
+          "y": 99.52,
           "quadrant": "Weakening",
           "tail": [
             {
@@ -757,8 +771,8 @@
               "y": 98.26
             },
             {
-              "x": 100.62,
-              "y": 99.59
+              "x": 100.58,
+              "y": 99.52
             }
           ]
         },
@@ -766,83 +780,39 @@
           {
             "ticker": "MEI",
             "name": "Methode Electronics, Inc.",
-            "change_pct": 13.9565,
-            "price": 8.9
+            "change_pct": 10.3713,
+            "price": 8.62
           },
           {
-            "ticker": "PCG",
-            "name": "PG&E Corp",
-            "change_pct": 0.1357,
-            "price": 14.76
+            "ticker": "AMPX",
+            "name": "Amprius Technologies Inc",
+            "change_pct": 8.7582,
+            "price": 8.32
+          },
+          {
+            "ticker": "EVLV",
+            "name": "Evolv Technologies Holdings, Inc.",
+            "change_pct": 7.0175,
+            "price": 6.1
           }
         ],
         "rotation": 3
       },
       {
-        "ticker": "XLV",
-        "sector": "Health Care",
-        "ret_1d": -0.47,
-        "ret_5d": -1.39,
-        "ret_1m": -2.32,
-        "ret_3m": 4.71,
-        "rel_1d": -0.12,
-        "rel_5d": -3.0,
-        "rel_1m": -0.46,
-        "rel_3m": 12.06,
-        "rvol": 0.89,
-        "rrg": {
-          "x": 100.2,
-          "y": 99.03,
-          "quadrant": "Weakening",
-          "tail": [
-            {
-              "x": 102.83,
-              "y": 100.23
-            },
-            {
-              "x": 101.66,
-              "y": 98.86
-            },
-            {
-              "x": 101.24,
-              "y": 99.49
-            },
-            {
-              "x": 101.27,
-              "y": 99.9
-            },
-            {
-              "x": 101.21,
-              "y": 99.88
-            },
-            {
-              "x": 100.98,
-              "y": 99.7
-            },
-            {
-              "x": 100.2,
-              "y": 99.03
-            }
-          ]
-        },
-        "top_stocks": [],
-        "rotation": -4
-      },
-      {
         "ticker": "XLY",
         "sector": "Cons. Discretionary",
-        "ret_1d": 0.62,
-        "ret_5d": 0.69,
-        "ret_1m": -2.63,
-        "ret_3m": 3.42,
-        "rel_1d": 0.97,
-        "rel_5d": -0.92,
-        "rel_1m": -0.77,
-        "rel_3m": 10.77,
+        "ret_1d": 1.47,
+        "ret_5d": 1.55,
+        "ret_1m": -1.8,
+        "ret_3m": 4.3,
+        "rel_1d": 1.48,
+        "rel_5d": -0.4,
+        "rel_1m": -0.27,
+        "rel_3m": 11.34,
         "rvol": 0.89,
         "rrg": {
-          "x": 100.66,
-          "y": 99.27,
+          "x": 100.77,
+          "y": 99.41,
           "quadrant": "Weakening",
           "tail": [
             {
@@ -870,8 +840,8 @@
               "y": 99.23
             },
             {
-              "x": 100.66,
-              "y": 99.27
+              "x": 100.77,
+              "y": 99.41
             }
           ]
         },
@@ -879,39 +849,96 @@
           {
             "ticker": "KMX",
             "name": "Carmax Inc",
-            "change_pct": 3.9616,
-            "price": 58.52
+            "change_pct": 8.0121,
+            "price": 60.8
           },
           {
-            "ticker": "CCL",
-            "name": "Carnival Corporation Ltd",
-            "change_pct": 3.681,
-            "price": 30.42
+            "ticker": "DAN",
+            "name": "Dana Inc",
+            "change_pct": 6.3966,
+            "price": 19.96
           },
           {
-            "ticker": "WMT",
-            "name": "Walmart Inc.",
-            "change_pct": 0.5162,
-            "price": 120.74
+            "ticker": "NCLH",
+            "name": "Norwegian Cruise Line Holdings Ltd.",
+            "change_pct": 6.1404,
+            "price": 19.36
           }
         ],
         "rotation": 1
       },
       {
+        "ticker": "XLV",
+        "sector": "Health Care",
+        "ret_1d": -0.24,
+        "ret_5d": -1.16,
+        "ret_1m": -2.1,
+        "ret_3m": 4.95,
+        "rel_1d": -0.23,
+        "rel_5d": -3.11,
+        "rel_1m": -0.57,
+        "rel_3m": 11.99,
+        "rvol": 0.89,
+        "rrg": {
+          "x": 100.17,
+          "y": 99.0,
+          "quadrant": "Weakening",
+          "tail": [
+            {
+              "x": 102.83,
+              "y": 100.23
+            },
+            {
+              "x": 101.66,
+              "y": 98.86
+            },
+            {
+              "x": 101.24,
+              "y": 99.49
+            },
+            {
+              "x": 101.27,
+              "y": 99.9
+            },
+            {
+              "x": 101.21,
+              "y": 99.88
+            },
+            {
+              "x": 100.98,
+              "y": 99.7
+            },
+            {
+              "x": 100.17,
+              "y": 99.0
+            }
+          ]
+        },
+        "top_stocks": [
+          {
+            "ticker": "PRLD",
+            "name": "Prelude Therapeutics Incorporated",
+            "change_pct": 16.5072,
+            "price": 4.87
+          }
+        ],
+        "rotation": -3
+      },
+      {
         "ticker": "XLP",
         "sector": "Cons. Staples",
-        "ret_1d": 0.51,
-        "ret_5d": -0.91,
-        "ret_1m": -2.97,
-        "ret_3m": 8.0,
-        "rel_1d": 0.86,
-        "rel_5d": -2.52,
-        "rel_1m": -1.11,
-        "rel_3m": 15.35,
+        "ret_1d": 0.95,
+        "ret_5d": -0.47,
+        "ret_1m": -2.54,
+        "ret_3m": 8.47,
+        "rel_1d": 0.96,
+        "rel_5d": -2.42,
+        "rel_1m": -1.01,
+        "rel_3m": 15.51,
         "rvol": 0.7,
         "rrg": {
-          "x": 100.41,
-          "y": 99.21,
+          "x": 100.43,
+          "y": 99.23,
           "quadrant": "Weakening",
           "tail": [
             {
@@ -939,36 +966,29 @@
               "y": 99.45
             },
             {
-              "x": 100.41,
-              "y": 99.21
+              "x": 100.43,
+              "y": 99.23
             }
           ]
         },
-        "top_stocks": [
-          {
-            "ticker": "KO",
-            "name": "Coca-Cola Co",
-            "change_pct": 0.1401,
-            "price": 92.92
-          }
-        ],
+        "top_stocks": [],
         "rotation": -1
       },
       {
         "ticker": "XLE",
         "sector": "Energy",
-        "ret_1d": 1.06,
-        "ret_5d": 0.83,
-        "ret_1m": -3.23,
-        "ret_3m": -5.04,
-        "rel_1d": 1.41,
-        "rel_5d": -0.78,
-        "rel_1m": -1.37,
-        "rel_3m": 2.31,
+        "ret_1d": 1.63,
+        "ret_5d": 1.4,
+        "ret_1m": -2.68,
+        "ret_3m": -4.51,
+        "rel_1d": 1.64,
+        "rel_5d": -0.55,
+        "rel_1m": -1.15,
+        "rel_3m": 2.53,
         "rvol": 0.93,
         "rrg": {
-          "x": 98.77,
-          "y": 99.9,
+          "x": 98.83,
+          "y": 99.96,
           "quadrant": "Lagging",
           "tail": [
             {
@@ -996,48 +1016,48 @@
               "y": 98.67
             },
             {
-              "x": 98.77,
-              "y": 99.9
+              "x": 98.83,
+              "y": 99.96
             }
           ]
         },
         "top_stocks": [
           {
-            "ticker": "NEXT",
-            "name": "NextDecade Corporation",
-            "change_pct": 6.8783,
-            "price": 6.06
+            "ticker": "AESI",
+            "name": "Atlas Energy Solutions Inc.",
+            "change_pct": 8.6207,
+            "price": 6.3
           },
           {
             "ticker": "XPRO",
             "name": "Expro Ltd",
-            "change_pct": 5.5336,
-            "price": 10.68
+            "change_pct": 6.5217,
+            "price": 10.78
           },
           {
-            "ticker": "AESI",
-            "name": "Atlas Energy Solutions Inc.",
-            "change_pct": 4.6552,
-            "price": 6.07
+            "ticker": "NEXT",
+            "name": "NextDecade Corporation",
+            "change_pct": 5.9965,
+            "price": 6.01
           }
         ],
-        "rotation": 4
+        "rotation": 3
       },
       {
         "ticker": "XLF",
         "sector": "Financials",
-        "ret_1d": 0.5,
-        "ret_5d": 0.39,
-        "ret_1m": -3.37,
-        "ret_3m": -2.47,
-        "rel_1d": 0.85,
-        "rel_5d": -1.22,
-        "rel_1m": -1.51,
-        "rel_3m": 4.88,
+        "ret_1d": 1.06,
+        "ret_5d": 0.95,
+        "ret_1m": -2.83,
+        "ret_3m": -1.92,
+        "rel_1d": 1.07,
+        "rel_5d": -1.0,
+        "rel_1m": -1.3,
+        "rel_3m": 5.12,
         "rvol": 1.02,
         "rrg": {
-          "x": 100.11,
-          "y": 99.04,
+          "x": 100.18,
+          "y": 99.12,
           "quadrant": "Weakening",
           "tail": [
             {
@@ -1065,36 +1085,42 @@
               "y": 99.03
             },
             {
-              "x": 100.11,
-              "y": 99.04
+              "x": 100.18,
+              "y": 99.12
             }
           ]
         },
         "top_stocks": [
           {
+            "ticker": "SOFI",
+            "name": "SoFi Technologies, Inc.",
+            "change_pct": 1.8239,
+            "price": 12.84
+          },
+          {
             "ticker": "BAC",
             "name": "Bank of America Corporation",
-            "change_pct": 0.4337,
-            "price": 46.31
+            "change_pct": 0.7807,
+            "price": 46.47
           }
         ],
-        "rotation": 2
+        "rotation": 3
       },
       {
         "ticker": "XLB",
         "sector": "Materials",
-        "ret_1d": 0.09,
-        "ret_5d": -2.7,
-        "ret_1m": -3.85,
-        "ret_3m": -2.4,
-        "rel_1d": 0.44,
-        "rel_5d": -4.31,
-        "rel_1m": -1.99,
-        "rel_3m": 4.95,
+        "ret_1d": 0.28,
+        "ret_5d": -2.52,
+        "ret_1m": -3.68,
+        "ret_3m": -2.22,
+        "rel_1d": 0.29,
+        "rel_5d": -4.47,
+        "rel_1m": -2.15,
+        "rel_3m": 4.82,
         "rvol": 0.87,
         "rrg": {
-          "x": 99.45,
-          "y": 98.08,
+          "x": 99.4,
+          "y": 98.03,
           "quadrant": "Lagging",
           "tail": [
             {
@@ -1122,8 +1148,8 @@
               "y": 98.49
             },
             {
-              "x": 99.45,
-              "y": 98.08
+              "x": 99.4,
+              "y": 98.03
             }
           ]
         },
@@ -1131,8 +1157,8 @@
           {
             "ticker": "IE",
             "name": "Ivanhoe Electric Inc.",
-            "change_pct": 6.0071,
-            "price": 6
+            "change_pct": 7.0671,
+            "price": 6.06
           }
         ],
         "rotation": 0
@@ -1140,7 +1166,7 @@
     ],
     "posture": {
       "label": "Neutral",
-      "spread": 0.83,
+      "spread": 1.0,
       "leaders": [
         "Comm. Services",
         "Real Estate"
@@ -1152,30 +1178,79 @@
     },
     "benchmark": {
       "ticker": "SPY",
-      "ret_1d": -0.35,
-      "ret_5d": 1.61,
-      "ret_1m": -1.86,
-      "ret_3m": -7.35
+      "ret_1d": -0.01,
+      "ret_5d": 1.95,
+      "ret_1m": -1.53,
+      "ret_3m": -7.04
     }
   },
   "reddit_feed": [
     {
-      "id": "67392494ef29db908d216e66fe3382b7c45ac0dde9e753d2e52c9de307222daa",
-      "title": "After AI and Quantum Fears, Ethereum Is Now in \"War Mode.\" Here's What That Means for ETH Investors.",
+      "id": "bf54768452c321ec3eb7b72de5e9cbd4108d3ef124466c658dfe4f131ca9ebc0",
+      "title": "Nvidia Taught Me to Love Selling",
       "subreddit": "The Motley Fool",
       "ups": 0,
       "tickers": [
-        "AMJB",
-        "JPM",
-        "JPMpC",
-        "JPMpD",
-        "JPMpJ"
+        "NVDA",
+        "AMD"
       ],
-      "hours_ago": 0.8,
-      "url": "https://www.fool.com/investing/2026/12/18/after-ai-and-quantum-fears-ethereum-is-now-in-war-mode-heres-what-that-means-for-eth-investors/?source=iedfolrf0000001",
+      "hours_ago": 0.7,
+      "url": "https://www.fool.com/investing/2026/12/18/nvidia-taught-me-to-love-selling/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
-        "JPM"
+        "NVDA",
+        "AMD"
+      ]
+    },
+    {
+      "id": "40d29ce229e87701097d297042470c743ae7e63898f2d189015cbf784a27ac65",
+      "title": "Should You Buy AMD Stock After China Said the U.S. Is Willing to Export More Chips?",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "AMD",
+        "NVDA"
+      ],
+      "hours_ago": 0.7,
+      "url": "https://www.fool.com/investing/2026/12/18/should-you-buy-amd-stock-after-china-said-the-u-s-is-willing-to-export-more-chips/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "AMD",
+        "NVDA"
+      ]
+    },
+    {
+      "id": "f69fe5d5c178add6a8df153be2ecd7d2c3b1147b27a0415e6d5cae8aaedd8871",
+      "title": "Why Astera Labs Stock Soared This Week",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "ALAB",
+        "MRVL",
+        "LSCC",
+        "NVDA"
+      ],
+      "hours_ago": 1.0,
+      "url": "https://www.fool.com/coverage/market-movers/2026/12/18/why-astera-labs-stock-soared-this-week/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "fa52b2efb485c2727f7d5b0ff9e22b74e576ec155215a5246a8cc3b0b4b071b0",
+      "title": "Why Wolfspeed Stock Soared This Week, and Why I'd Wait",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "WOLF",
+        "MU"
+      ],
+      "hours_ago": 1.2,
+      "url": "https://www.fool.com/coverage/market-movers/2026/12/18/why-wolfspeed-stock-soared-this-week-and-why-i-d-wait/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "MU"
       ]
     },
     {
@@ -1188,7 +1263,7 @@
         "NVDA",
         "ORCL"
       ],
-      "hours_ago": 1.1,
+      "hours_ago": 1.8,
       "url": "https://www.fool.com/investing/2026/12/18/usd45-billion-ai-data-center-funding-snag-3-stocks-got-riskier-anthropic-oracle-nvidia/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1203,7 +1278,7 @@
       "tickers": [
         "MU"
       ],
-      "hours_ago": 1.6,
+      "hours_ago": 2.2,
       "url": "https://www.fool.com/investing/2026/12/18/microns-record-quarter-wasn-t-enough/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1219,7 +1294,7 @@
         "MELI",
         "AMZN"
       ],
-      "hours_ago": 2.0,
+      "hours_ago": 2.7,
       "url": "https://www.fool.com/investing/2026/12/18/mercadolibre-is-down-more-than-35-from-its-high-history-says-this-is-when-to-buy/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1238,7 +1313,7 @@
         "GSpA",
         "GSpC"
       ],
-      "hours_ago": 2.0,
+      "hours_ago": 2.7,
       "url": "https://www.fool.com/investing/2026/12/18/spacex-is-buying-only-nvidia-chips-for-its-data-centers-here-s-what-that-means-for-nvidia-stock/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1253,7 +1328,7 @@
       "tickers": [
         "NVDA"
       ],
-      "hours_ago": 2.4,
+      "hours_ago": 3.1,
       "url": "https://www.fool.com/investing/2026/12/18/prediction-this-is-what-has-to-happen-for-nvidia-stock-to-go-parabolic-in-2027/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1270,7 +1345,7 @@
         "NVDA",
         "PLTR"
       ],
-      "hours_ago": 2.5,
+      "hours_ago": 3.2,
       "url": "https://www.fool.com/investing/2026/12/18/this-is-the-ai-stock-billionaire-money-managers-want-to-own-in-2027-not-nvidia-or-palantir/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1286,46 +1361,11 @@
       "tickers": [
         "NVDA"
       ],
-      "hours_ago": 3.1,
+      "hours_ago": 3.8,
       "url": "https://www.fool.com/investing/2026/12/18/could-your-nvidia-investment-double-by-the-end-of-2027-here-s-what-wall-street-thinks/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
         "NVDA"
-      ]
-    },
-    {
-      "id": "b7d87f2d6ecaeac392232a7b7ec27b73078ebe78dede3134253c5fdfdeb63858",
-      "title": "Nvidia vs. Broadcom vs. Micron: Which Is the Best Chip Stock to Buy for 2027?",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "NVDA",
-        "AVGO",
-        "MU"
-      ],
-      "hours_ago": 3.3,
-      "url": "https://www.fool.com/investing/2026/12/18/nvidia-vs-broadcom-vs-micron-which-is-the-best-chip-stock-to-buy-for-2027/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "NVDA",
-        "MU"
-      ]
-    },
-    {
-      "id": "f5d7a58b88fc0a85c42abfea2e573cd3bd19884e48fd637cf27de05f96aa7012",
-      "title": "A Revived Relativity Space Could Make Rocket Lab Irrelevant",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "RKLB",
-        "AMZN",
-        "SPCX"
-      ],
-      "hours_ago": 3.5,
-      "url": "https://www.fool.com/investing/2026/12/18/a-revived-relativity-space-could-make-rocket-lab-irrelevant/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "AMZN"
       ]
     }
   ]
