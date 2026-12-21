@@ -1,16 +1,16 @@
 {
-  "scan_time": "2026-12-19T00:54:42.761515+00:00",
+  "scan_time": "2026-12-21T15:30:33.701026+00:00",
   "next_scan_info": "Weekdays at 10:30am, 1pm, 4pm ET",
   "trading_conditions": {
     "verdict": "Favorable",
-    "score": 8,
-    "headline": "Today's tape is confirming the trend: SPY +1.15% and closing strong. Most of the inputs are positive and they agree, with trend and momentum leaning the same way. Volume is running above its 50-day norm, so there is real participation behind these moves rather than a thin-tape drift.",
+    "score": 6,
+    "headline": "Most of the inputs are positive and they agree, with trend and momentum leaning the same way. Volume is running above its 50-day norm, so there is real participation behind these moves rather than a thin-tape drift.",
     "signals": [
       {
         "label": "Today's tape",
         "sub": "Session move + breadth",
-        "value": "+1.15%",
-        "read": "Strong",
+        "value": "+0.46%",
+        "read": "Firm",
         "tone": "good"
       },
       {
@@ -23,14 +23,14 @@
       {
         "label": "5-day momentum",
         "sub": "SPY one-week change",
-        "value": "+3.1%",
+        "value": "+4.8%",
         "read": "Strong",
         "tone": "good"
       },
       {
         "label": "Participation",
         "sub": "Volume vs 50-day norm",
-        "value": "+36%",
+        "value": "+37%",
         "read": "Heavy",
         "tone": "good"
       },
@@ -44,27 +44,27 @@
       {
         "label": "10-year yield",
         "sub": "Rate pressure on growth",
-        "value": "4.98%",
+        "value": "5.03%",
         "read": "Stable",
         "tone": "neutral"
       }
     ],
-    "updated": "2026-12-19T00:54:44.252612+00:00",
+    "updated": "2026-12-21T15:30:35.601796+00:00",
     "session": {
-      "change_pct": 1.15,
-      "from_open_pct": 1.45,
-      "range_pos": 0.923,
-      "sectors_green": 11,
+      "change_pct": 0.46,
+      "from_open_pct": -0.09,
+      "range_pos": 0.422,
+      "sectors_green": 4,
       "sectors_total": 11,
-      "live": false,
-      "detail": "+1.15% vs prior close \u00b7 at the highs (92% of range) \u00b7 11/11 sectors green \u00b7 last completed session"
+      "live": true,
+      "detail": "+0.46% vs prior close \u00b7 mid-range (42% of range) \u00b7 4/11 sectors green"
     },
     "participation": {
-      "ratio": 1.364,
+      "ratio": 1.369,
       "expected": 1.213,
-      "adjusted": 1.124,
+      "adjusted": 1.129,
       "direction": "building",
-      "drift_pct": 46.6,
+      "drift_pct": 47.3,
       "detail": "74M vs 54M avg"
     }
   }
