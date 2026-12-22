@@ -6,17 +6,17 @@
   <title>Research Blog — The Invest Lab</title>
   <meta name="description" content="Long-form research from The Invest Lab on the industries and supply chains shaping the market, starting with the physical buildout behind AI.">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://theinvestlab.com/blog.html">
+  <link rel="canonical" href="https://www.theinvestlab.com/blog.html">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="images/favicon.png">
 
   <!-- Open Graph (defaults; JS updates title/description/url per post) -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://theinvestlab.com/blog.html">
+  <meta property="og:url" content="https://www.theinvestlab.com/blog.html">
   <meta property="og:title" content="Research Blog — The Invest Lab">
   <meta property="og:description" content="Long-form research from The Invest Lab on the industries and supply chains shaping the market, starting with the physical buildout behind AI.">
-  <meta property="og:image" content="https://theinvestlab.com/images/charts.jpg">
+  <meta property="og:image" content="https://www.theinvestlab.com/images/charts.jpg">
   <meta property="og:image:width" content="1152">
   <meta property="og:image:height" content="768">
   <meta property="og:image:alt" content="Analyst in front of a wall of stock charts">
@@ -25,7 +25,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Research Blog — The Invest Lab">
   <meta name="twitter:description" content="Long-form research from The Invest Lab on the industries and supply chains shaping the market, starting with the physical buildout behind AI.">
-  <meta name="twitter:image" content="https://theinvestlab.com/images/charts.jpg">
+  <meta name="twitter:image" content="https://www.theinvestlab.com/images/charts.jpg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -209,7 +209,7 @@
     function renderPost(meta, mdText) {
       if (meta.title) {
         var postTitle = meta.title + ' — The Invest Lab';
-        var postUrl   = 'https://theinvestlab.com/blog.html?post=' + slug;
+        var postUrl   = 'https://www.theinvestlab.com/blog.html?post=' + slug;
         var postDesc  = meta.excerpt || document.querySelector('meta[name="description"]').content;
         document.title = postTitle;
         document.querySelector('link[rel="canonical"]').href = postUrl;
@@ -248,12 +248,12 @@
         "headline": meta.title || '',
         "description": meta.excerpt || '',
         "datePublished": meta.date || '',
-        "url": 'https://theinvestlab.com/blog.html?post=' + slug,
-        "image": 'https://theinvestlab.com/images/favicon.png',
+        "url": 'https://www.theinvestlab.com/blog.html?post=' + slug,
+        "image": 'https://www.theinvestlab.com/images/favicon.png',
         "publisher": {
           "@type": "Organization",
           "name": "The Invest Lab",
-          "logo": { "@type": "ImageObject", "url": "https://theinvestlab.com/images/logo.png" }
+          "logo": { "@type": "ImageObject", "url": "https://www.theinvestlab.com/images/logo.png" }
         }
       });
       document.head.appendChild(ldScript);
