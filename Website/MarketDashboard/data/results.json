@@ -1,11 +1,11 @@
 {
-  "scan_time": "2026-12-22T22:13:40.277320+00:00",
+  "scan_time": "2026-12-22T23:47:56.426400+00:00",
   "next_scan_info": "Weekdays 9:35am, 11:30am & 1:30pm ET",
   "total_scanned": 62,
   "universe_source": "Yahoo screener (custom): gainers + most active",
   "social_sources": {
     "apewisdom": 100,
-    "stocktwits_trending": 23
+    "stocktwits_trending": 22
   },
   "day_trades": [
     {
@@ -23,8 +23,8 @@
         "Top gainer (+14.0%)",
         "High volume",
         "Strong move (+14.0%)",
-        "StockTwits trending (#6)",
-        "Yahoo trending (#1)",
+        "StockTwits trending (#2)",
+        "Yahoo trending (#2)",
         "Unusual volume (Finviz)",
         "Closing strong",
         "Sector leader (Metals & Mining)"
@@ -35,7 +35,7 @@
       "is_active": true,
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/MP.png",
       "weburl": "https://mpmaterials.com/",
-      "yahoo_trending_rank": 1,
+      "yahoo_trending_rank": 2,
       "earnings_info": {
         "upcoming": null,
         "recent": {
@@ -63,8 +63,8 @@
         "Top gainer (+6.1%)",
         "High volume",
         "Strong move (+6.1%)",
-        "Reddit chatter (#13, 31 mentions)",
-        "Yahoo trending (#2)",
+        "Reddit chatter (#11, 37 mentions)",
+        "Yahoo trending (#1)",
         "Closing strong",
         "Sector leader (Technology)"
       ],
@@ -74,7 +74,7 @@
       "is_active": true,
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/MSTR.png",
       "weburl": "https://www.strategy.com/",
-      "yahoo_trending_rank": 2,
+      "yahoo_trending_rank": 1,
       "earnings_info": {
         "upcoming": null,
         "recent": {
@@ -101,7 +101,7 @@
       "signals": [
         "Top gainer (+14.9%)",
         "Strong move (+14.9%)",
-        "StockTwits trending (#5)",
+        "StockTwits trending (#7)",
         "Yahoo trending (#10)",
         "Closing strong",
         "Sector leader (Health Care)"
@@ -164,6 +164,44 @@
       "score_normalized": 72
     },
     {
+      "ticker": "CYPH",
+      "name": "Cypherpunk Technologies Inc",
+      "sector": "Biotechnology",
+      "current_price": 10.795,
+      "change_pct": 15.8262,
+      "high": 11.145,
+      "low": 8.63,
+      "open": 9.035,
+      "prev_close": 9.32,
+      "score": 47,
+      "signals": [
+        "Top gainer (+15.8%)",
+        "Strong move (+15.8%)",
+        "Yahoo trending (#17)",
+        "Unusual volume (Finviz)",
+        "Closing strong",
+        "Sector leader (Biotechnology)"
+      ],
+      "reddit_mentions": 0,
+      "market_cap": 138906768.74506113,
+      "is_gainer": true,
+      "is_active": false,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/LPTX.png",
+      "weburl": "https://www.cypherpunk.com",
+      "yahoo_trending_rank": 17,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 11.33,
+          "estimate": 0.41,
+          "beat": true,
+          "surprise_pct": 2677.0
+        }
+      },
+      "score_normalized": 66
+    },
+    {
       "ticker": "KODK",
       "name": "Eastman Kodak Co",
       "sector": "Technology",
@@ -177,7 +215,7 @@
       "signals": [
         "Top gainer (+7.2%)",
         "Strong move (+7.2%)",
-        "StockTwits trending (#8)",
+        "StockTwits trending (#3)",
         "Unusual volume (Finviz)",
         "Closing strong"
       ],
@@ -199,133 +237,13 @@
         }
       },
       "score_normalized": 62
-    },
-    {
-      "ticker": "CYPH",
-      "name": "Cypherpunk Technologies Inc",
-      "sector": "Biotechnology",
-      "current_price": 10.795,
-      "change_pct": 15.8262,
-      "high": 11.145,
-      "low": 8.63,
-      "open": 9.035,
-      "prev_close": 9.32,
-      "score": 39,
-      "signals": [
-        "Top gainer (+15.8%)",
-        "Strong move (+15.8%)",
-        "Unusual volume (Finviz)",
-        "Closing strong",
-        "Sector leader (Biotechnology)"
-      ],
-      "reddit_mentions": 0,
-      "market_cap": 138906768.74506113,
-      "is_gainer": true,
-      "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/LPTX.png",
-      "weburl": "https://www.cypherpunk.com",
-      "yahoo_trending_rank": null,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 11.33,
-          "estimate": 0.41,
-          "beat": true,
-          "surprise_pct": 2677.0
-        }
-      },
-      "score_normalized": 55
     }
   ],
   "buzz_source": "news",
   "reddit_cards": [
     {
-      "ticker": "MSFT",
-      "mentions": 5,
-      "name": "Microsoft Corporation",
-      "sector": "Technology",
-      "current_price": 458.91,
-      "change_pct": 0.0327,
-      "high": 462.65,
-      "low": 455.3501,
-      "open": 460.495,
-      "prev_close": 458.76,
-      "market_cap": 3406840867565.9224,
-      "score": 0,
-      "signals": [
-        "News buzz (5 mentions)"
-      ],
-      "reddit_mentions": 5,
-      "is_gainer": false,
-      "is_active": false,
-      "yahoo_trending_rank": null,
-      "social": {
-        "trend_pct": -32,
-        "reddit": 13,
-        "st_bull": 56,
-        "st_msgs": 30,
-        "sources": [
-          "Reddit",
-          "StockTwits"
-        ]
-      },
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 4.89,
-          "estimate": 4.82,
-          "beat": true,
-          "surprise_pct": 1.4
-        }
-      },
-      "score_normalized": 0
-    },
-    {
-      "ticker": "BA",
-      "mentions": 4,
-      "name": "Boeing Co",
-      "sector": "Aerospace & Defense",
-      "current_price": 161.02,
-      "change_pct": -0.0993,
-      "high": 161.7599,
-      "low": 159.71,
-      "open": 160.72,
-      "prev_close": 161.18,
-      "market_cap": 127727080137.82474,
-      "score": 0,
-      "signals": [
-        "News buzz (4 mentions)"
-      ],
-      "reddit_mentions": 4,
-      "is_gainer": false,
-      "is_active": false,
-      "yahoo_trending_rank": null,
-      "social": {
-        "reddit": 4,
-        "st_bull": 83,
-        "st_msgs": 30,
-        "sources": [
-          "Reddit",
-          "StockTwits"
-        ]
-      },
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": -0.34,
-          "estimate": -0.21,
-          "beat": false,
-          "surprise_pct": -59.0
-        }
-      },
-      "score_normalized": 0
-    },
-    {
       "ticker": "NVDA",
-      "mentions": 3,
+      "mentions": 4,
       "name": "Nvidia Corp",
       "sector": "Semiconductors",
       "current_price": 134.93,
@@ -337,17 +255,17 @@
       "market_cap": 3394560029342.6406,
       "score": 0,
       "signals": [
-        "News buzz (3 mentions)",
-        "Yahoo trending (#19)"
+        "News buzz (4 mentions)",
+        "Yahoo trending (#15)"
       ],
-      "reddit_mentions": 3,
+      "reddit_mentions": 4,
       "is_gainer": false,
       "is_active": false,
-      "yahoo_trending_rank": 19,
+      "yahoo_trending_rank": 15,
       "social": {
-        "trend_pct": 24,
-        "reddit": 320,
-        "st_bull": 82,
+        "trend_pct": 27,
+        "reddit": 323,
+        "st_bull": 93,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -367,6 +285,89 @@
       "score_normalized": 0
     },
     {
+      "ticker": "MSFT",
+      "mentions": 4,
+      "name": "Microsoft Corporation",
+      "sector": "Technology",
+      "current_price": 458.91,
+      "change_pct": 0.0327,
+      "high": 462.65,
+      "low": 455.3501,
+      "open": 460.495,
+      "prev_close": 458.76,
+      "market_cap": 3406840867565.9224,
+      "score": 0,
+      "signals": [
+        "News buzz (4 mentions)"
+      ],
+      "reddit_mentions": 4,
+      "is_gainer": false,
+      "is_active": false,
+      "yahoo_trending_rank": null,
+      "social": {
+        "trend_pct": -40,
+        "reddit": 12,
+        "st_bull": 60,
+        "st_msgs": 30,
+        "sources": [
+          "Reddit",
+          "StockTwits"
+        ]
+      },
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 4.89,
+          "estimate": 4.82,
+          "beat": true,
+          "surprise_pct": 1.4
+        }
+      },
+      "score_normalized": 0
+    },
+    {
+      "ticker": "ALHC",
+      "mentions": 3,
+      "name": "Alignment Healthcare, Inc.",
+      "sector": "Health Care",
+      "current_price": 6.94,
+      "change_pct": -1.4205,
+      "high": 7.34,
+      "low": 6.91,
+      "open": 7.105,
+      "prev_close": 7.04,
+      "market_cap": 1473249406.984127,
+      "score": 0,
+      "signals": [
+        "News buzz (3 mentions)"
+      ],
+      "reddit_mentions": 3,
+      "is_gainer": false,
+      "is_active": false,
+      "yahoo_trending_rank": null,
+      "social": {
+        "reddit": 3,
+        "st_bull": 40,
+        "st_msgs": 30,
+        "sources": [
+          "Reddit",
+          "StockTwits"
+        ]
+      },
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": -0.04,
+          "estimate": -0.04,
+          "beat": false,
+          "surprise_pct": -12.4
+        }
+      },
+      "score_normalized": 0
+    },
+    {
       "ticker": "MU",
       "name": "Micron Technology, Inc",
       "sector": "Semiconductors",
@@ -378,11 +379,11 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 96,
+      "mentions": 99,
       "social": {
-        "trend_pct": -31,
-        "reddit": 96,
-        "st_bull": 94,
+        "trend_pct": -27,
+        "reddit": 99,
+        "st_bull": 85,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -415,7 +416,7 @@
       "is_active": false,
       "mentions": 63,
       "social": {
-        "trend_pct": -3,
+        "trend_pct": 0,
         "reddit": 63,
         "sources": [
           "Reddit"
@@ -434,21 +435,21 @@
       "score_normalized": 0
     },
     {
-      "ticker": "AMD",
-      "name": "Advanced Micro Devices, Inc.",
-      "sector": "Semiconductors",
-      "current_price": 475.64,
-      "change_pct": -5.8027,
-      "market_cap": 828145714668.3436,
+      "ticker": "SPCX",
+      "name": "Space Exploration Technologies Corp",
+      "sector": "Telecommunication",
+      "current_price": 150.35,
+      "change_pct": -0.9356,
+      "market_cap": 2061198008400.23,
       "score": 0,
       "signals": [],
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 55,
+      "mentions": 56,
       "social": {
-        "trend_pct": 129,
-        "reddit": 55,
+        "trend_pct": 27,
+        "reddit": 56,
         "sources": [
           "Reddit"
         ]
@@ -457,10 +458,10 @@
         "upcoming": null,
         "recent": {
           "period": "2026-09-30",
-          "actual": 2.09,
-          "estimate": 1.97,
+          "actual": 0.45,
+          "estimate": 0.14,
           "beat": true,
-          "surprise_pct": 6.1
+          "surprise_pct": 230.6
         }
       },
       "score_normalized": 0
@@ -472,8 +473,8 @@
       "name": "Xerox Holdings Corp",
       "sector": "Technology",
       "mentions": 51,
-      "prev": 13,
-      "trend_pct": 292,
+      "prev": 15,
+      "trend_pct": 240,
       "current_price": 1.25,
       "change_pct": 16.8224,
       "market_cap": 102810000.0
@@ -483,8 +484,8 @@
       "name": "enCore Energy Corp.",
       "sector": "Energy",
       "mentions": 23,
-      "prev": 6,
-      "trend_pct": 283,
+      "prev": 7,
+      "trend_pct": 229,
       "current_price": 0.4019,
       "change_pct": 5.4856,
       "market_cap": 117027999.13382417
@@ -1226,6 +1227,140 @@
   },
   "reddit_feed": [
     {
+      "id": "a8f77eb5374b2967d054858fe67464184e7a12dd1de4f12e44d621166fb3b691",
+      "title": "Kirby McInerney LLP Alerts Investors Who Acquired Alibaba Group Holding Limited BABA Securities Between May 23, 2024 and",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "BABA",
+        "NVDA"
+      ],
+      "hours_ago": 0.8,
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426525/937/en/kirby-mcinerney-llp-alerts-investors-who-acquired-alibaba-group-holding-limited-baba-securities-between-may-23-2024-and-november-11-2026-of-pending-lawsuit.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "a76e4aee5dcbea5e880a58c2af089ac28ca778fa5d2393d44248faa698e62ad2",
+      "title": "SYK INVESTOR ALERT: Hagens Berman Urges Stryker Corporation (NYSE: SYK) Investors with Substantial Losses to Contact Fir",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "SYK",
+        "ALHC",
+        "INTC"
+      ],
+      "hours_ago": 0.8,
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426522/32716/en/syk-investor-alert-hagens-berman-urges-stryker-corporation-nyse-syk-investors-with-substantial-losses-to-contact-firm-ahead-of-feb-22-2027-lead-plaintiff-deadline.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "ALHC"
+      ]
+    },
+    {
+      "id": "5380e927f65794167bcbf2323200fb406ad9d478172c302bd486d36ccf491674",
+      "title": "Stock Market Today, Dec. 22: SpaceX Falls as Tech Stocks Sell Off Amid Starship's Historic Return",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "SPCX",
+        "RKLB",
+        "ASTS"
+      ],
+      "hours_ago": 0.8,
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-spacex-falls-as-tech-stocks-sell-off-amid-starship-s-historic-return/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "SPCX"
+      ]
+    },
+    {
+      "id": "21546b539c424e929cb81b2bc0a8af2822bcf53e136c33ec9ad662f088670cfb",
+      "title": "Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "NVDA",
+        "CDNS",
+        "FLO",
+        "GILD"
+      ],
+      "hours_ago": 0.9,
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "34c4fdc6012060ae959f9419fad3b3f0ab90279e6ab3f3bc85255a47d811f691",
+      "title": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Alignment Healthcare, Inc. of Cl",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "ALHC"
+      ],
+      "hours_ago": 1.0,
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426520/1087/en/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-alignment-healthcare-inc-of-class-action-lawsuit-and-upcoming-deadlines-alhc.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "ALHC"
+      ]
+    },
+    {
+      "id": "7f24a18757a453b43bf53e30bdf59e073df93307dced60fa25b07cb5deca23f7",
+      "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO"
+      ],
+      "hours_ago": 1.5,
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "2c93161dc028cd41c273255bff9b0f16d903cd3e6f859078a99278a603c4a968",
+      "title": "Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "ANT",
+        "MSFT",
+        "GOOG",
+        "GOOGL",
+        "GOOGM"
+      ],
+      "hours_ago": 1.7,
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "MSFT"
+      ]
+    },
+    {
+      "id": "ec598138e09d7e192a2c57b2a63427edaa82b144bbaf4f27723612fff34688ec",
+      "title": "Kaplan Fox & Kilsheimer LLP Alerts Alignment Healthcare, Inc. (NASDAQ: ALHC) Investors to a Securities Class Action Dead",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "ALHC"
+      ],
+      "hours_ago": 1.8,
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426498/1020/en/kaplan-fox-kilsheimer-llp-alerts-alignment-healthcare-inc-nasdaq-alhc-investors-to-a-securities-class-action-deadline-on-february-19-2027.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "ALHC"
+      ]
+    },
+    {
       "id": "dcd6d22fc96be4037923ca8a17c9c43751d4394549e8c72496c123963e2a9077",
       "title": "AudioCodes: 3 Key Takeaways for Long-Term Investors",
       "subreddit": "The Motley Fool",
@@ -1234,7 +1369,7 @@
         "AUDC",
         "MSFT"
       ],
-      "hours_ago": 0.4,
+      "hours_ago": 2.0,
       "url": "https://www.fool.com/earnings/takeaways/2026/12/22/audiocodes-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1242,153 +1377,19 @@
       ]
     },
     {
-      "id": "b260085f0b0f21143bc821362175cad869a633777d4ea91086e564050d1a370b",
-      "title": "Bragar Eagel & Squire, P.C. Reminds The Boeing Company Investors of The Pending Class Action Lawsuit with a Lead Plainti",
-      "subreddit": "GlobeNewswire Inc.",
-      "ups": 0,
-      "tickers": [
-        "BA",
-        "BApA",
-        "INOD"
-      ],
-      "hours_ago": 1.2,
-      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426429/0/en/bragar-eagel-squire-p-c-reminds-the-boeing-company-investors-of-the-pending-class-action-lawsuit-with-a-lead-plaintiff-deadline-of-february-2nd-ba.html",
-      "is_news": true,
-      "confirmed_tickers": [
-        "BA"
-      ]
-    },
-    {
-      "id": "3f92571f328a08fa004bed593f802a621ade3314b6d35f622d82665aa5f6dec7",
-      "title": "Bragar Eagel & Squire, P.C. Reminds Guggenheim Investors of the Pending Class Action Lawsuit Filed Against Guggenheim St",
-      "subreddit": "GlobeNewswire Inc.",
-      "ups": 0,
-      "tickers": [
-        "INOD",
-        "BA",
-        "BApA"
-      ],
-      "hours_ago": 1.4,
-      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426427/0/en/bragar-eagel-squire-p-c-reminds-guggenheim-investors-of-the-pending-class-action-lawsuit-filed-against-guggenheim-strategic-opportunities-fund-and-encourages-investors-to-contact-t.html",
-      "is_news": true,
-      "confirmed_tickers": [
-        "BA"
-      ]
-    },
-    {
-      "id": "cc1164ca790d7f3eb029d9f356f578fd6dba9365379b065a08548742785ca12d",
-      "title": "Nvidia vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy Into 2027?",
+      "id": "a6e8fa15f6ee30731b1340bd11e8b83cf7914c94a30ac66d902f14cb397cb52b",
+      "title": "SpaceX's Starship Flight 16 Catches Super Heavy Booster For First Time",
       "subreddit": "The Motley Fool",
       "ups": 0,
       "tickers": [
-        "NVDA",
-        "AVGO"
+        "SPCX",
+        "RKLB"
       ],
-      "hours_ago": 1.7,
-      "url": "https://www.fool.com/investing/2026/12/22/nvidia-vs-broadcom-which-artificial-intelligence-ai-chip-stock-is-the-better-buy-into-2027/?source=iedfolrf0000001",
+      "hours_ago": 2.0,
+      "url": "https://www.fool.com/investing/2026/12/22/spacexs-starship-flight-16-catches-super-heavy-booster-for-first-time/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "e3d29913b1e924c39d45bbbeb90daa95f5003f9c92957f819aa56d59112d8859",
-      "title": "Who\u2019s the Best Sports Handicapper? Dr. Bob Akmens & BASports.com Claim #1 Spot in Las Vegas 30-Day Contest Against 200+ ",
-      "subreddit": "GlobeNewswire Inc.",
-      "ups": 0,
-      "tickers": [
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "MSFT"
-      ],
-      "hours_ago": 1.8,
-      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426423/0/en/who-s-the-best-sports-handicapper-dr-bob-akmens-basports-com-claim-1-spot-in-las-vegas-30-day-contest-against-200-entrants.html",
-      "is_news": true,
-      "confirmed_tickers": [
-        "MSFT"
-      ]
-    },
-    {
-      "id": "0a834700be9ea3832256775284a8b815cf21415754ebd1a897399c75e1deadac",
-      "title": "OpenAI Could Go Public in 2027. 3 Ways to Get Exposure Before It Does",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "MSFT",
-        "ANT"
-      ],
-      "hours_ago": 1.8,
-      "url": "https://www.fool.com/investing/2026/12/22/openai-could-go-public-in-2027-3-ways-to-get-exposure-before-it-does/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "MSFT"
-      ]
-    },
-    {
-      "id": "281efe22b616001ed560e8fd9b77da580660ef9328e071b3fd1418e6edfdb025",
-      "title": "If There's a Market Crash in 2027, Here's the Warren Buffett Advice I'm Following",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "NVDA",
-        "KO",
-        "AXP"
-      ],
-      "hours_ago": 2.2,
-      "url": "https://www.fool.com/investing/2026/12/22/if-theres-a-market-crash-in-2027-heres-the-warren-buffett-advice-im-following/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "cea0b89ea8ed9f51a51d0f848ad4ff95bf02eee8c077f0763759775223862270",
-      "title": "Deadline Alert: The Boeing Company Investors Have Until February 2, 2027 to Seek Lead Plaintiff Role in Securities Fraud",
-      "subreddit": "GlobeNewswire Inc.",
-      "ups": 0,
-      "tickers": [
-        "BA",
-        "BApA"
-      ],
-      "hours_ago": 2.4,
-      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426408/34548/en/deadline-alert-the-boeing-company-investors-have-until-february-2-2027-to-seek-lead-plaintiff-role-in-securities-fraud-class-action-glancy-prongay-wolke-rotter-llp-reminds-investor.html",
-      "is_news": true,
-      "confirmed_tickers": [
-        "BA"
-      ]
-    },
-    {
-      "id": "cd08af288454196b25c2b83720027ce8d1b3ac83417b8e647dda7916b51600c0",
-      "title": "Warren Buffett Issued a Warning About Transformative Technologies More Than 25 Years Ago. AI Investors Should Listen",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "MSFT",
-        "NBIS"
-      ],
-      "hours_ago": 2.5,
-      "url": "https://www.fool.com/investing/2026/12/22/warren-buffett-issued-a-warning-about-transformative-technologies-more-than-25-years-ago-ai-investors-should-listen/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "MSFT"
-      ]
-    },
-    {
-      "id": "cd42d41aedc192ecdbae66f307cdaa863fbe83285e5c98492f65fc02cfa6b8f1",
-      "title": "Micron Just Delivered Another Record Quarter. But Wall Street Is Looking Beyond the Numbers.",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "MU",
-        "AAPL"
-      ],
-      "hours_ago": 2.7,
-      "url": "https://www.fool.com/investing/2026/12/22/micron-just-delivered-another-record-quarter-but-wall-street-is-looking-beyond-the-numbers/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "MU"
+        "SPCX"
       ]
     }
   ]
