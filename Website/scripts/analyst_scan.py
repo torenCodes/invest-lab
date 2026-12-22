@@ -290,7 +290,7 @@ def build_homepage_leaders(analyses):
             "badge":  _num(p.get("score_normalized") or p.get("score")),
             "line1":  f"Held in {_num(p.get('etf_count')) or 0} growth ETFs",
             "line2":  "ETF-consensus leader",
-            "href":   "https://invest-the-marathon.onrender.com/?tab=tried-true",
+            "href":   "/marathon/?tab=tried-true",
         }
 
     dv = _load("TheMarathon/data/deep_value.json")
@@ -304,7 +304,7 @@ def build_homepage_leaders(analyses):
             "badge":  _num(p.get("composite_score")),
             "line1":  f"Quality {_num(p.get('quality_score'))} · Beaten-up {_num(p.get('beaten_up_score'))}",
             "line2":  (f"{dd}% from 52-week high" if dd is not None else "Deep-value nominee"),
-            "href":   "https://invest-the-marathon.onrender.com/?tab=underdogs",
+            "href":   "/marathon/?tab=underdogs",
         }
 
     ib = _load("InsiderBuying/data/results.json")
@@ -318,7 +318,7 @@ def build_homepage_leaders(analyses):
             "badge":  _num(p.get("conviction_score")),
             "line1":  sigs[0] if sigs else f"Tier {p.get('tier', '?')} insider buy",
             "line2":  sigs[1] if len(sigs) > 1 else "Open-market purchase",
-            "href":   "https://invest-insider-buying.onrender.com",
+            "href":   "/insider-buying/",
         }
 
     top = next((a for a in analyses if not a.get("error")), None)
@@ -332,7 +332,7 @@ def build_homepage_leaders(analyses):
             "badge":  top.get("verdict") or "—",
             "line1":  f"Surfaced by {n} dashboard" + ("s" if n != 1 else ""),
             "line2":  (f"Verdict score {_num(top.get('score'))}" if top.get("score") is not None else "Top all-star pick"),
-            "href":   "https://invest-the-analyst.onrender.com/?ticker=" + str(top.get("ticker") or ""),
+            "href":   "/analyst/?ticker=" + str(top.get("ticker") or ""),
         }
 
     return {"generated": datetime.now(timezone.utc).isoformat(), "leaders": leaders}

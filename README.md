@@ -16,11 +16,11 @@ Every weekday, without anyone touching it, the platform pulls market data from s
 
 | Dashboard | What it surfaces |
 |---|---|
-| **[Movers & Shakers](https://invest-movers-shakers.onrender.com)** | Day-trade candidates, sector rotation, social chatter velocity |
-| **[The Marathon](https://invest-the-marathon.onrender.com)** | Long-term holds: ETF consensus, deep value, fund scorecards |
-| **[Insider Buying](https://invest-insider-buying.onrender.com)** | Corporate insider purchases scored on a backtested model, plus a Congress tab built from House filings |
-| **[Pattern Scanner](https://invest-patterns.onrender.com)** | Coiled swing setups and constructive market leaders |
-| **[The Analyst](https://invest-the-analyst.onrender.com)** | Daily "all-star" board: top names from every dashboard, with fundamental valuation verdicts |
+| **[Movers & Shakers](https://theinvestlab.com/movers-shakers/)** | Day-trade candidates, sector rotation, social chatter velocity |
+| **[The Marathon](https://theinvestlab.com/marathon/)** | Long-term holds: ETF consensus, deep value, fund scorecards |
+| **[Insider Buying](https://theinvestlab.com/insider-buying/)** | Corporate insider purchases scored on a backtested model, plus a Congress tab built from House filings |
+| **[Pattern Scanner](https://theinvestlab.com/patterns/)** | Coiled swing setups and constructive market leaders |
+| **[The Analyst](https://theinvestlab.com/analyst/)** | Daily "all-star" board: top names from every dashboard, with fundamental valuation verdicts |
 
 ---
 
@@ -50,7 +50,7 @@ I built the insider conviction model on informed judgement, then measured it. It
 
 The result was uncomfortable. The model had been ranking names close to backwards: clusters scoring 70–84 trailed the index by 2.84% at a 39.9% win rate, worse than clusters scoring under 40. Price context, which carried **zero** weight, turned out to be the only dimension that separated outcomes consistently. Cluster size, which I had weighted most heavily, turned out to be a confound. It only looked bad because large clusters concentrate in distressed companies.
 
-So the model was rebuilt around the evidence, the weak dimensions were cut, and [the methodology panel says so publicly](https://invest-insider-buying.onrender.com). The effects are modest and drawn from a single market regime, and it says that too.
+So the model was rebuilt around the evidence, the weak dimensions were cut, and [the methodology panel says so publicly](https://theinvestlab.com/insider-buying/). The effects are modest and drawn from a single market regime, and it says that too.
 
 ---
 
@@ -99,17 +99,14 @@ GitHub Actions (11 scheduled workflows)
         └─ Commit JSON  ──────────────┐
                                       │ push triggers auto-deploy
                                       ▼
-                            Render.com (5 services)
-                            ├─ Flask app  → dashboard + CORS JSON API
-                            └─ 4 static sites → read their own data/*.json
-                                      │
-                                      ▼
-                            Static homepage (theinvestlab.com)
+                            Render.com (one static site, theinvestlab.com)
+                            ├─ homepage + blog
+                            └─ 5 dashboards → read their own data/*.json
 ```
 
 **Design note:** the scans are decoupled from the web tier entirely. Workflows write JSON into the repo, and the commit *is* the deployment trigger. There is no database and no runtime API call to fail, so dashboards load pre-computed results instantly and a vendor outage can't take them down.
 
-**Tech:** Python (pandas, yfinance, BeautifulSoup, requests) · Flask · vanilla JS + SVG (no frontend framework) · GitHub Actions · Render · GoDaddy
+**Tech:** Python (pandas, yfinance, BeautifulSoup, requests) · vanilla JS + SVG (no frontend framework) · GitHub Actions · Render
 
 ---
 
@@ -123,6 +120,7 @@ only deployment and automation config.
 │   ├── index.html              #   homepage: lab results, market reading, track record
 │   ├── blog.html  ·  Blog/     #   research write-ups (markdown + manifest)
 │   ├── styles.css              #   shared design system
+│   ├── build.sh                #   assembles the public site on each deploy
 │   ├── scripts/                #   scheduled scan engines: the data pipeline
 │   │   ├── coil_scan.py                # Coil Score, for swing setups
 │   │   ├── cadence_scan.py             # Cadence Score, for day-trade rhythm
@@ -138,18 +136,19 @@ only deployment and automation config.
 │   │   ├── capitol_flow_scan.py        # House PTR filings → congressional trades
 │   │   ├── archive_nominee.py          # records each scan's top pick
 │   │   └── calculate_outcomes.py       # grades each pick on its board's clock → track record
-│   ├── MarketDashboard/        #   Movers & Shakers (Flask app + scan)
+│   ├── MarketDashboard/        #   Movers & Shakers
 │   ├── TheMarathon/            #   Tried & True · Underdogs · ETF Scorecard
 │   ├── InsiderBuying/          #   Corporate + Politician tabs
 │   ├── PatternScanner/         #   Coil Score dashboard
 │   └── TheAnalyst/             #   daily all-star board
 ├── .github/workflows/          # the schedule that drives everything
-└── render.yaml                 # reference map of the five Render services
+└── render.yaml                 # reference copy of the Render settings
 ```
 
 Each dashboard folder is self-contained, with its own `index.html`, its `scan.py`
-where applicable, and a `data/` folder holding the JSON its scans produce. That
-is what lets Render deploy them as five independent services from one repo.
+where applicable, and a `data/` folder holding the JSON its scans produce.
+`build.sh` publishes each one under its own path, so the whole platform is one
+site on one domain.
 
 ---
 

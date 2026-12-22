@@ -39,15 +39,16 @@ Details in §6.
 
 ### The five dashboards
 
-All five are Render services. The URLs are stable and safe to link.
+All five are pages of one Render static site. The URLs are stable and safe to link. (Until Dec 2026
+each was its own `invest-*.onrender.com` service; those addresses forward here.)
 
 | Dashboard | URL | What it surfaces |
 |---|---|---|
-| Movers & Shakers | `invest-movers-shakers.onrender.com` | Day/swing candidates, sector rotation (RRG), chatter velocity |
-| The Marathon | `invest-the-marathon.onrender.com` | Long-term holds: ETF consensus, deep value, fund scorecards |
-| Insider Buying | `invest-insider-buying.onrender.com` | Corporate Form 4 clusters + a Congress tab from House filings |
-| Pattern Scanner | `invest-patterns.onrender.com` | Coiled swing setups and constructive market leaders |
-| The Analyst | `invest-the-analyst.onrender.com` | Daily cross-dashboard board with fundamental verdicts |
+| Movers & Shakers | `theinvestlab.com/movers-shakers/` | Day/swing candidates, sector rotation (RRG), chatter velocity |
+| The Marathon | `theinvestlab.com/marathon/` | Long-term holds: ETF consensus, deep value, fund scorecards |
+| Insider Buying | `theinvestlab.com/insider-buying/` | Corporate Form 4 clusters + a Congress tab from House filings |
+| Pattern Scanner | `theinvestlab.com/patterns/` | Coiled swing setups and constructive market leaders |
+| The Analyst | `theinvestlab.com/analyst/` | Daily cross-dashboard board with fundamental verdicts |
 
 **Five dashboards is the lineup.** Do not write "more coming soon" or imply expansion.
 
@@ -61,16 +62,17 @@ automation config. That split is deliberate and should be described accurately.
 ```
 invest-lab/
 ├── README.md                   # portfolio-facing
-├── render.yaml                 # reference map of the 5 Render services (NOT a live Blueprint)
+├── render.yaml                 # reference copy of the Render settings (NOT a live Blueprint)
 ├── .github/workflows/          # 11 scheduled workflows — the pipeline's clock
 ├── docs/                       # screenshots + this file
 └── Website/
-    ├── index.html              # homepage        ─┐
-    ├── blog.html  ·  Blog/     # research posts   ├─ hosted on GoDaddy, NOT Render
-    ├── styles.css              # shared design    ─┘
+    ├── index.html              # homepage
+    ├── blog.html  ·  Blog/     # research posts
+    ├── styles.css              # shared design
+    ├── build.sh                # assembles the public site into dist/ on each deploy
     ├── images/
     ├── scripts/                # the shared scan engines (10 files, see below)
-    ├── MarketDashboard/        # Movers & Shakers  (Flask web service)
+    ├── MarketDashboard/        # Movers & Shakers (static)
     ├── TheMarathon/            # Tried & True · Underdogs · ETF Scorecard (static)
     ├── InsiderBuying/          # Corporate + Politician tabs (static)
     ├── PatternScanner/         # Coil Score dashboard (static)
@@ -114,12 +116,9 @@ GitHub Actions (11 scheduled workflows)
         └─ Commit JSON  ──────────────┐
                                       │ the commit IS the deploy trigger
                                       ▼
-                            Render.com (5 services)
-                            ├─ Flask app  → dashboard + CORS JSON API
-                            └─ 4 static sites → read their own data/*.json
-                                      │
-                                      ▼
-                            Static homepage (theinvestlab.com, GoDaddy)
+                            Render.com (one static site, theinvestlab.com)
+                            ├─ homepage + blog
+                            └─ 5 dashboards → read their own data/*.json
 ```
 
 **The design decision worth highlighting:** the scans are decoupled from the web tier entirely.
@@ -128,16 +127,15 @@ servers to babysit, no runtime API calls — dashboards load pre-computed result
 cannot fail because a vendor API is down. That is a genuine engineering argument, not a
 limitation being dressed up.
 
-**Tech:** Python (pandas, yfinance, BeautifulSoup, requests) · Flask · vanilla JS + SVG ·
-GitHub Actions · Render · GoDaddy.
+**Tech:** Python (pandas, yfinance, BeautifulSoup, requests) · vanilla JS + SVG ·
+GitHub Actions · Render.
 
 ### Two architectural facts that are load-bearing
 
-1. **Only Movers is a Flask web service.** The other four are Render *static* sites. Render
-   static sites ignore `_headers` files, so they cannot send CORS headers. The Movers Flask app
-   is therefore the de-facto **CORS-enabled data API** — anything the homepage fetches
-   cross-origin must live in `MarketDashboard/data/`. This has caused real outages; don't
-   describe the five as interchangeable.
+1. **Everything is one static site on one domain** (since Dec 2026). `Website/build.sh` publishes
+   each dashboard folder under its short path, and pages load data from paths like
+   `/movers-shakers/data/results.json`. The homepage reads all its files from the Movers data
+   folder, which is why some scans save a second copy there.
 
 2. **`render.yaml` is documentation, not a live Blueprint.** The Render dashboard is the source
    of truth. Same category of trap as the workflow files in §7.
@@ -235,12 +233,10 @@ scheduler was taking four-plus hours. In the Actions tab, external runs show as
 `underdogs-scan` · `cadence-scan` · `coil-scan` · `newsstand-scan` · `market-temperature` ·
 `capitol-flow` (Tue + Fri) · `analyst-scan` · `outcomes-calc` (weekdays).
 
-### Deploy split — matters if the portfolio site ever links to a specific file
+### Deploys — matters if the portfolio site ever links to a specific file
 
-- **Dashboards** → push to `main`, Render auto-deploys. Fully automated.
-- **Homepage** (`index.html`, `styles.css`, `Blog/`) → **manual FTP upload to GoDaddy by Toren**.
-  Committing these does *not* publish them. If the live homepage and the repo disagree, this is
-  usually why.
+- **Everything** (homepage, blog and dashboards) → push to `main`, Render auto-deploys.
+- GoDaddy only holds the domain registration and its DNS records. Nothing is uploaded there.
 
 ---
 
@@ -268,9 +264,8 @@ Verified against the repo on 2026-09-22 — status noted per item.
 - [ ] 🟡 **A personal email is in two tracked files.** `toren5@gmail.com` appears in
       `Website/scripts/capitol_flow_scan.py` and `Website/scripts/insider_pulse_scan.py`, inside
       the SEC User-Agent string — **SEC requires a real contact address on every request**, so it
-      cannot simply be deleted. It also sits in the git history. Decide before going public:
-      accept it, or switch to `contact@theinvestlab.com` and confirm SEC still accepts the
-      requests. Not a security issue, a privacy one.
+      cannot simply be deleted. It also sits in the git history. Settled Dec 2026: it is now the
+      site's public contact address too, since the `contact@` mailbox was retired.
 - [x] ✅ **No hardcoded key values in tracked Python.** Searched; none found. All three keys are
       GitHub **repository** secrets read with a bare `os.environ.get(...)` and no fallback:
       `FINNHUB_KEY`, `POLYGON_KEY`, `FRED_API_KEY`.
@@ -285,8 +280,7 @@ Verified against the repo on 2026-09-22 — status noted per item.
 
 - Link the **repo root README** for the engineering story — it is written for exactly this.
 - Link **`theinvestlab.com`** for the live product.
-- Deep-link individual dashboards only if you are willing to check them; Render free-tier
-  services cold-start and can take ~30s to wake.
+- Deep-linking individual dashboards is fine; static pages have no wake-up delay.
 - Screenshots in `docs/screenshots/` are current as of the README and can be copied into the
   portfolio site rather than hot-linked.
 

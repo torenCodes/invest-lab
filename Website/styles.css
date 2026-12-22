@@ -677,6 +677,7 @@ body {
 /* ── Blog Cards ─────────────────────────────────────────────────────────── */
 .blog-grid {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);   /* lets cards shrink on phones */
   gap: 1.5rem;
 }
 
@@ -711,6 +712,8 @@ body {
   gap: 0.75rem;
   margin-bottom: 0.9rem;
 }
+/* Phones: tags move to a second line instead of running off the card */
+@media (max-width: 700px) { .blog-card-meta { flex-wrap: wrap; gap: 0.4rem 0.75rem; } }
 
 .blog-card-date {
   font-size: 0.7rem;

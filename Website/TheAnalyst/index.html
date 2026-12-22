@@ -4,7 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Invest Lab - The Analyst</title>
-<link rel="icon" type="image/png" href="https://theinvestlab.com/images/favicon.png">
+<link rel="canonical" href="https://theinvestlab.com/analyst/">
+<!-- The old onrender.com address forwards here. Remove once that Render service is deleted. -->
+<script>if (location.hostname === 'invest-the-analyst.onrender.com') location.replace('https://theinvestlab.com/analyst/' + location.search + location.hash);</script>
+<link rel="icon" type="image/png" href="/images/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Barlow+Condensed:wght@400;500;600;700&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -648,24 +651,24 @@
 </style>
 <header class="site-header">
   <nav class="site-nav">
-    <a href="https://theinvestlab.com" class="site-logo">
-      <img src="https://theinvestlab.com/images/logo.png" alt="The Invest Lab" width="521" height="521">
+    <a href="/" class="site-logo">
+      <img src="/images/logo.png" alt="The Invest Lab" width="521" height="521">
       <span class="site-logo-text">The Invest Lab</span>
     </a>
     <button class="nav-burger" aria-label="Menu" aria-expanded="false" onclick="toggleSiteNav(this)">&#9776;</button>
     <ul class="site-nav-links">
       <li class="site-nav-item">
-        <a href="https://theinvestlab.com/#dashboards" class="site-nav-link active">Dashboards <span class="site-nav-chevron">&#9662;</span></a>
+        <a href="/#dashboards" class="site-nav-link active">Dashboards <span class="site-nav-chevron">&#9662;</span></a>
         <ul class="site-dropdown">
-          <li><a href="https://invest-movers-shakers.onrender.com" class="site-dropdown-link">Movers and Shakers</a></li>
-          <li><a href="https://invest-the-marathon.onrender.com" class="site-dropdown-link">The Marathon</a></li>
-          <li><a href="https://invest-insider-buying.onrender.com" class="site-dropdown-link">Insider Buying</a></li>
-          <li><a href="https://invest-patterns.onrender.com" class="site-dropdown-link">Pattern Scanner</a></li>
-          <li><a href="https://invest-the-analyst.onrender.com" class="site-dropdown-link active">The Analyst</a></li>
+          <li><a href="/movers-shakers/" class="site-dropdown-link">Movers and Shakers</a></li>
+          <li><a href="/marathon/" class="site-dropdown-link">The Marathon</a></li>
+          <li><a href="/insider-buying/" class="site-dropdown-link">Insider Buying</a></li>
+          <li><a href="/patterns/" class="site-dropdown-link">Pattern Scanner</a></li>
+          <li><a href="/analyst/" class="site-dropdown-link active">The Analyst</a></li>
         </ul>
       </li>
-      <li class="site-nav-item"><a href="https://theinvestlab.com/blog.html" class="site-nav-link">Blog</a></li>
-      <li class="site-nav-item"><a href="https://theinvestlab.com/#about" class="site-nav-link">About</a></li>
+      <li class="site-nav-item"><a href="/blog.html" class="site-nav-link">Blog</a></li>
+      <li class="site-nav-item"><a href="/#about" class="site-nav-link">About</a></li>
     </ul>
   </nav>
 </header>
@@ -811,7 +814,7 @@ function toggleSiteNav(btn) {
     <div class="footer-grid">
       <div class="footer-brand">
         <span class="footer-logo">
-          <img src="https://theinvestlab.com/images/logo.png" alt="The Invest Lab" class="footer-logo-img" width="521" height="521" loading="lazy">
+          <img src="/images/logo.png" alt="The Invest Lab" class="footer-logo-img" width="521" height="521" loading="lazy">
           The Invest Lab
         </span>
         <p class="footer-about">A personal stock research lab. Five dashboards scan the market each weekday, and every top pick is graded against the S&amp;P 500.</p>
@@ -819,18 +822,18 @@ function toggleSiteNav(btn) {
       </div>
       <nav class="footer-col" aria-label="Dashboards">
         <div class="footer-heading">Dashboards</div>
-        <a href="https://invest-movers-shakers.onrender.com">Movers and Shakers</a>
-        <a href="https://invest-the-marathon.onrender.com">The Marathon</a>
-        <a href="https://invest-insider-buying.onrender.com">Insider Buying</a>
-        <a href="https://invest-patterns.onrender.com">Pattern Scanner</a>
-        <a href="https://invest-the-analyst.onrender.com">The Analyst</a>
+        <a href="/movers-shakers/">Movers and Shakers</a>
+        <a href="/marathon/">The Marathon</a>
+        <a href="/insider-buying/">Insider Buying</a>
+        <a href="/patterns/">Pattern Scanner</a>
+        <a href="/analyst/">The Analyst</a>
       </nav>
       <nav class="footer-col" aria-label="The lab">
         <div class="footer-heading">The Lab</div>
-        <a href="https://theinvestlab.com/#methodology">Track Record</a>
-        <a href="https://theinvestlab.com/blog.html">Research Blog</a>
-        <a href="https://theinvestlab.com/#about">About This Site</a>
-        <a href="mailto:contact@theinvestlab.com">contact<wbr>@theinvestlab.com</a>
+        <a href="/#methodology">Track Record</a>
+        <a href="/blog.html">Research Blog</a>
+        <a href="/#about">About This Site</a>
+        <a href="mailto:toren5@gmail.com">toren5@gmail.com</a>
       </nav>
       <div class="footer-col">
         <div class="footer-heading">Open Source</div>
@@ -851,7 +854,7 @@ function toggleSiteNav(btn) {
   var activeFilter = 'all';
 
   // ── Data fetch ─────────────────────────────────────────────────────────────
-  fetch('/data/results.json?t=' + Date.now())
+  fetch('/analyst/data/results.json?t=' + Date.now())
     .then(function(r) { return r.json(); })
     .then(function(data) {
       allTickers = data.tickers || [];
