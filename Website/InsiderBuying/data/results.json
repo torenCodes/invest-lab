@@ -1,7 +1,7 @@
 {
-  "scan_time": "2026-12-22T21:49:42.424913",
-  "total_transactions": 938,
-  "date_range": "2026-11-19 \u2013 2026-12-18",
+  "scan_time": "2026-12-22T22:38:03.797759",
+  "total_transactions": 941,
+  "date_range": "2026-11-19 \u2013 2026-12-21",
   "min_value": 25000,
   "nominees": [
     {
@@ -1095,6 +1095,49 @@
         "$290K total"
       ],
       "story": "AEYE: Hawkins James B (Dir) bought, $290K total."
+    },
+    {
+      "ticker": "NAT",
+      "insider": "Hansson Alexander",
+      "title": "Dir",
+      "date": "2026-12-21",
+      "price": 6.98,
+      "qty": 700000,
+      "value": 4864000.0,
+      "txn_count": 2,
+      "insider_count": 1,
+      "is_csuite": false,
+      "company": "Nordic American Tankers Limited",
+      "sector": "Energy",
+      "current_price": 7.39,
+      "change_pct": 7.57,
+      "market_cap": 1564837376,
+      "week52_high": 8.88,
+      "week52_low": 3.33,
+      "insider_avg_cost": 6.95,
+      "vs_insider_pct": 6.3,
+      "max_delta_own": 8.0,
+      "insiders": [
+        {
+          "name": "Hansson Alexander",
+          "title": "Dir",
+          "date": "2026-12-21",
+          "price": 6.98,
+          "qty": 700000,
+          "value": 4864000.0,
+          "is_csuite": false,
+          "owned": 7000000,
+          "delta_own": 8.0
+        }
+      ],
+      "conviction_score": 65.0,
+      "tier": "A",
+      "signals": [
+        "Position up 8%",
+        "Bought in the last 2 days",
+        "$4.9M total"
+      ],
+      "story": "NAT: Hansson Alexander (Dir) bought, $4.9M total."
     },
     {
       "ticker": "AZTA",
@@ -3361,6 +3404,60 @@
       "story": "BY: Two insiders bought, $100K total."
     },
     {
+      "ticker": "VRA",
+      "insider": "Meslow Andrew",
+      "title": "Dir",
+      "date": "2026-12-18",
+      "price": 5.28,
+      "qty": 25000,
+      "value": 131317.0,
+      "txn_count": 2,
+      "insider_count": 2,
+      "is_csuite": false,
+      "company": "Vera Bradley, Inc.",
+      "sector": "Consumer Cyclical",
+      "current_price": 5.465,
+      "change_pct": 8.65,
+      "market_cap": 156811488,
+      "week52_high": 8.36,
+      "week52_low": 2.1,
+      "insider_avg_cost": 5.25,
+      "vs_insider_pct": 4.1,
+      "max_delta_own": 27.0,
+      "insiders": [
+        {
+          "name": "Meslow Andrew",
+          "title": "Dir",
+          "date": "2026-12-18",
+          "price": 5.28,
+          "qty": 15000,
+          "value": 79150.0,
+          "is_csuite": false,
+          "owned": 665000,
+          "delta_own": 2.0
+        },
+        {
+          "name": "Brockman Ivan",
+          "title": "Dir",
+          "date": "2026-12-22",
+          "price": 5.22,
+          "qty": 10000,
+          "value": 52167.0,
+          "is_csuite": false,
+          "owned": 47574,
+          "delta_own": 27.0
+        }
+      ],
+      "conviction_score": 54.0,
+      "tier": "B",
+      "signals": [
+        "2 insiders buying, but the stock is well off its highs",
+        "Position up 27%",
+        "Bought in the last 2 days"
+      ],
+      "story": "VRA: Two insiders bought, $131K total."
+    },
+    {
       "ticker": "RZLT",
       "insider": "Roberts Brian Kenneth",
       "title": "Chief Medical Officer",
@@ -3793,6 +3890,49 @@
         "Trading 6% below insider cost"
       ],
       "story": "JCTC: Ajb Investment Fund Ii, LP (10%) bought, $159K total."
+    },
+    {
+      "ticker": "TEAM",
+      "insider": "Cannon-Brookes Michael",
+      "title": "CEO, Co-Founder, 10%",
+      "date": "2026-12-21",
+      "price": 129.45,
+      "qty": 281400,
+      "value": 38261215.0,
+      "txn_count": 21,
+      "insider_count": 1,
+      "is_csuite": true,
+      "company": "Atlassian Corporation",
+      "sector": "Technology",
+      "current_price": 127.43,
+      "change_pct": -1.64,
+      "market_cap": 32093624320,
+      "week52_high": 229.96,
+      "week52_low": 56.01,
+      "insider_avg_cost": 135.97,
+      "vs_insider_pct": -6.3,
+      "max_delta_own": 4.0,
+      "insiders": [
+        {
+          "name": "Cannon-Brookes Michael",
+          "title": "CEO, Co-Founder, 10%",
+          "date": "2026-12-21",
+          "price": 129.45,
+          "qty": 281400,
+          "value": 38261215.0,
+          "is_csuite": true,
+          "owned": 651140,
+          "delta_own": 4.0
+        }
+      ],
+      "conviction_score": 52.0,
+      "tier": "B",
+      "signals": [
+        "Bought in the last 2 days",
+        "$38.3M total",
+        "Trading 6% below insider cost"
+      ],
+      "story": "TEAM: The CEO, Co-Founder, 10% bought, $38.3M total."
     },
     {
       "ticker": "SJT",
@@ -4343,49 +4483,6 @@
       "story": "FRD: The Pres ,  CEO ,  Dir bought, $169K total."
     },
     {
-      "ticker": "TEAM",
-      "insider": "Cannon-Brookes Michael",
-      "title": "CEO, Co-Founder, 10%",
-      "date": "2026-12-18",
-      "price": 126.45,
-      "qty": 268000,
-      "value": 36526583.0,
-      "txn_count": 20,
-      "insider_count": 1,
-      "is_csuite": true,
-      "company": "Atlassian Corporation",
-      "sector": "Technology",
-      "current_price": 127.43,
-      "change_pct": -1.64,
-      "market_cap": 32093624320,
-      "week52_high": 229.96,
-      "week52_low": 56.01,
-      "insider_avg_cost": 136.29,
-      "vs_insider_pct": -6.5,
-      "max_delta_own": 4.0,
-      "insiders": [
-        {
-          "name": "Cannon-Brookes Michael",
-          "title": "CEO, Co-Founder, 10%",
-          "date": "2026-12-18",
-          "price": 126.45,
-          "qty": 268000,
-          "value": 36526583.0,
-          "is_csuite": true,
-          "owned": 637740,
-          "delta_own": 4.0
-        }
-      ],
-      "conviction_score": 50.0,
-      "tier": "B",
-      "signals": [
-        "Bought this week",
-        "$36.5M total",
-        "Trading 6% below insider cost"
-      ],
-      "story": "TEAM: The CEO, Co-Founder, 10% bought, $36.5M total."
-    },
-    {
       "ticker": "TEN",
       "insider": "Tsakos Nikolaos",
       "title": "CEO",
@@ -4660,47 +4757,6 @@
         "Trading 8% below insider cost"
       ],
       "story": "WHD: Rosenthal Gary L (Dir) bought, $822K total."
-    },
-    {
-      "ticker": "NAT",
-      "insider": "Hansson Alexander",
-      "title": "Dir",
-      "date": "2026-12-01",
-      "price": 6.87,
-      "qty": 200000,
-      "value": 1374000.0,
-      "txn_count": 1,
-      "insider_count": 1,
-      "is_csuite": false,
-      "company": "Nordic American Tankers Limited",
-      "sector": "Energy",
-      "current_price": 7.39,
-      "change_pct": 7.57,
-      "market_cap": 1564837376,
-      "week52_high": 8.88,
-      "week52_low": 3.33,
-      "insider_avg_cost": 6.87,
-      "vs_insider_pct": 7.6,
-      "max_delta_own": 3.0,
-      "insiders": [
-        {
-          "name": "Hansson Alexander",
-          "title": "Dir",
-          "date": "2026-12-01",
-          "price": 6.87,
-          "qty": 200000,
-          "value": 1374000.0,
-          "is_csuite": false,
-          "owned": 6500000,
-          "delta_own": 3.0
-        }
-      ],
-      "conviction_score": 50.0,
-      "tier": "B",
-      "signals": [
-        "$1.4M total"
-      ],
-      "story": "NAT: Hansson Alexander (Dir) bought, $1.4M total."
     },
     {
       "ticker": "ABSI",
@@ -6133,47 +6189,6 @@
         "Still below insider cost"
       ],
       "story": "NBBK: The Pres, CEO bought, $104K total."
-    },
-    {
-      "ticker": "VRA",
-      "insider": "Meslow Andrew",
-      "title": "Dir",
-      "date": "2026-12-18",
-      "price": 5.28,
-      "qty": 15000,
-      "value": 79150.0,
-      "txn_count": 1,
-      "insider_count": 1,
-      "is_csuite": false,
-      "company": "Vera Bradley, Inc.",
-      "sector": "Consumer Cyclical",
-      "current_price": 5.465,
-      "change_pct": 8.65,
-      "market_cap": 156811488,
-      "week52_high": 8.36,
-      "week52_low": 2.1,
-      "insider_avg_cost": 5.28,
-      "vs_insider_pct": 3.5,
-      "max_delta_own": 2.0,
-      "insiders": [
-        {
-          "name": "Meslow Andrew",
-          "title": "Dir",
-          "date": "2026-12-18",
-          "price": 5.28,
-          "qty": 15000,
-          "value": 79150.0,
-          "is_csuite": false,
-          "owned": 665000,
-          "delta_own": 2.0
-        }
-      ],
-      "conviction_score": 46.0,
-      "tier": "B",
-      "signals": [
-        "Bought this week"
-      ],
-      "story": "VRA: Meslow Andrew (Dir) bought."
     },
     {
       "ticker": "PRPO",
@@ -22469,12 +22484,54 @@
     }
   ],
   "tier_counts": {
-    "A": 30,
-    "B": 160,
+    "A": 31,
+    "B": 159,
     "W": 282,
     "total": 472
   },
   "recent_feed": [
+    {
+      "ticker": "TEAM",
+      "company": "Atlassian Corp",
+      "insider": "Cannon-Brookes Michael",
+      "title": "CEO, Co-Founder, 10%",
+      "date": "2026-12-21",
+      "price": 129.45,
+      "qty": 13400,
+      "owned": 651140,
+      "delta_own": 2.0,
+      "value": 1734632.0,
+      "filing": "2026-12-22",
+      "is_csuite": true
+    },
+    {
+      "ticker": "VRA",
+      "company": "Vera Bradley, Inc.",
+      "insider": "Brockman Ivan",
+      "title": "Dir",
+      "date": "2026-12-22",
+      "price": 5.22,
+      "qty": 10000,
+      "owned": 47574,
+      "delta_own": 27.0,
+      "value": 52167.0,
+      "filing": "2026-12-22",
+      "is_csuite": false
+    },
+    {
+      "ticker": "NAT",
+      "company": "Nordic American Tankers Ltd",
+      "insider": "Hansson Alexander",
+      "title": "Dir",
+      "date": "2026-12-21",
+      "price": 6.98,
+      "qty": 500000,
+      "owned": 7000000,
+      "delta_own": 8.0,
+      "value": 3490000.0,
+      "filing": "2026-12-22",
+      "is_csuite": false
+    },
     {
       "ticker": "MTDR",
       "company": "Matador Resources Co",
@@ -22992,48 +23049,6 @@
       "value": 1694361.0,
       "filing": "2026-12-21",
       "is_csuite": true
-    },
-    {
-      "ticker": "KNOP",
-      "company": "Knot Offshore Partners LP",
-      "insider": "Seglem Trygve",
-      "title": "Dir",
-      "date": "2026-12-21",
-      "price": 12.5,
-      "qty": 4036424,
-      "owned": 20371188,
-      "delta_own": 25.0,
-      "value": 50455300.0,
-      "filing": "2026-12-21",
-      "is_csuite": false
-    },
-    {
-      "ticker": "CRH",
-      "company": "Crh Public Ltd Co",
-      "insider": "Buckley Peter J.",
-      "title": "See Remarks",
-      "date": "2026-12-17",
-      "price": 85.01,
-      "qty": 62799,
-      "owned": 169673,
-      "delta_own": 59.0,
-      "value": 5338543.0,
-      "filing": "2026-12-21",
-      "is_csuite": false
-    },
-    {
-      "ticker": "BBT",
-      "company": "Beacon Financial Corp",
-      "insider": "Hill Willard I Jr",
-      "title": "Dir",
-      "date": "2026-12-17",
-      "price": 26.98,
-      "qty": 1000,
-      "owned": 16142,
-      "delta_own": 7.0,
-      "value": 26980.0,
-      "filing": "2026-12-21",
-      "is_csuite": false
     }
   ]
 }
