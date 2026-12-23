@@ -953,8 +953,8 @@ function toggleSiteNav(btn) {
 
     <div class="sidebar-section">
       <div class="sidebar-label">Scan Schedules</div>
-      <div class="progress-label"><strong>Tried and True:</strong> Mondays 9am ET</div>
-      <div class="progress-label"><strong>The Underdogs:</strong> Mon / Wed / Fri 9am ET</div>
+      <div class="progress-label"><strong>Tried and True:</strong> Weekdays 9:45am ET</div>
+      <div class="progress-label"><strong>The Underdogs:</strong> Weekdays 9:45am ET</div>
     </div>
 
     <div class="sidebar-section">
@@ -1087,10 +1087,14 @@ function fmtCap(n) {
 function changeClass(n) { return n > 0 ? 'change-up' : n < 0 ? 'change-down' : 'change-flat'; }
 function pctClass(n) { return n > 0 ? 'up' : n < 0 ? 'down' : ''; }
 
-function fmtScanTime(raw) {
+// A scan time saved without a zone is UTC, not the visitor's local time
+function scanDate(raw) {
   var s = raw;
   if (s && !s.includes('+') && !s.endsWith('Z')) s += 'Z';
-  var t = new Date(s);
+  return new Date(s);
+}
+function fmtScanTime(raw) {
+  var t = scanDate(raw);
   return t.toLocaleDateString('en-US', {month:'short', day:'numeric'}) + ' ' +
     t.toLocaleTimeString('en-US', {hour:'numeric', minute:'2-digit'});
 }
@@ -1559,8 +1563,8 @@ function checkReady() {
 
     // Scan time: show most recent
     var times = [];
-    if (consensusData && consensusData.scanned_at) times.push(new Date(consensusData.scanned_at));
-    if (deepValueData && deepValueData.scanned_at) times.push(new Date(deepValueData.scanned_at));
+    if (consensusData && consensusData.scanned_at) times.push(scanDate(consensusData.scanned_at));
+    if (deepValueData && deepValueData.scanned_at) times.push(scanDate(deepValueData.scanned_at));
     if (times.length) {
       times.sort(function(a,b) { return b - a; });
       document.getElementById('sidebar-scan-time').textContent = fmtScanTime(times[0].toISOString());

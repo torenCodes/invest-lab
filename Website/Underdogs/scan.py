@@ -4,7 +4,7 @@ Identifies high-quality companies with temporarily beaten-up stocks.
 Writes results to data/results.json.
 
 Run locally: python scan.py
-Invoked by GitHub Actions weekly (Mondays 9am ET).
+Invoked by GitHub Actions every weekday (9:45am ET).
 """
 
 import json
@@ -22,7 +22,7 @@ except ImportError:
 BASE_DIR       = os.path.dirname(os.path.abspath(__file__))
 OUTPUT_FILE    = os.path.join(BASE_DIR, "..", "TheMarathon", "data", "deep_value.json")
 INSIDER_FILE   = os.path.join(BASE_DIR, "..", "InsiderBuying", "data", "results.json")
-NEXT_SCAN_INFO = "Mon / Wed / Fri 9am ET"
+NEXT_SCAN_INFO = "Weekdays 9:45am ET"
 
 # Environment only — no committed fallback (see MarketDashboard/scan.py note).
 FINNHUB_KEY = os.environ.get("FINNHUB_KEY", "")

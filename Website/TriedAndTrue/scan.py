@@ -1,14 +1,14 @@
 """
 Tried and True — Standalone Scanner
 Runs once, writes results to data/results.json, then exits.
-Invoked by GitHub Actions on a weekly schedule (Mondays 9am ET).
+Invoked by GitHub Actions every weekday (9:45am ET).
 Run locally: python scan.py
 """
 
 import json
 import os
 import time
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 
 try:
     import yfinance as yf
@@ -18,7 +18,7 @@ except ImportError:
 BASE_DIR     = os.path.dirname(os.path.abspath(__file__))
 OUTPUT_FILE  = os.path.join(BASE_DIR, "..", "TheMarathon", "data", "consensus.json")
 
-NEXT_SCAN_INFO = "Mondays 9am ET"
+NEXT_SCAN_INFO = "Weekdays 9:45am ET"
 
 ETF_UNIVERSE = [
     {'symbol': 'QQQ',   'name': 'Nasdaq-100',             'provider': 'Invesco',  'category': 'Nasdaq Growth'},
@@ -158,7 +158,7 @@ def get_stock_info(symbol):
 
 def run():
     print("[scan.py] Starting Tried & True scan...")
-    start = datetime.now()
+    start = datetime.now(timezone.utc)
 
     # SPY baseline
     print("[scan.py] Fetching SPY benchmark...")
@@ -311,7 +311,7 @@ def run():
     with open(OUTPUT_FILE, 'w') as f:
         json.dump(results, f, indent=2, default=str)
 
-    elapsed = (datetime.now() - start).seconds
+    elapsed = (datetime.now(timezone.utc) - start).seconds
     print(f"[scan.py] Done in {elapsed}s — {len(top_12)} nominees from {len(etf_results)} ETFs")
     print(f"[scan.py] Results written to {OUTPUT_FILE}")
 
