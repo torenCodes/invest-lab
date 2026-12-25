@@ -1,11 +1,11 @@
 {
-  "scan_time": "2026-12-25T19:10:21.991102+00:00",
+  "scan_time": "2026-12-25T19:26:02.974572+00:00",
   "next_scan_info": "Weekdays 9:35am, 11:30am & 1:30pm ET",
   "total_scanned": 61,
   "universe_source": "Yahoo screener (custom): gainers + most active",
   "social_sources": {
     "apewisdom": 100,
-    "stocktwits_trending": 24
+    "stocktwits_trending": 22
   },
   "day_trades": [
     {
@@ -78,43 +78,6 @@
           "estimate": -0.66,
           "beat": false,
           "surprise_pct": -0.2
-        }
-      },
-      "score_normalized": 51
-    },
-    {
-      "ticker": "MGNI",
-      "name": "Magnite, Inc.",
-      "sector": "Media",
-      "current_price": 33.29,
-      "change_pct": 5.6825,
-      "high": 33.519999999999996,
-      "low": 31.825,
-      "open": 31.900000000000002,
-      "prev_close": 31.5,
-      "score": 36,
-      "signals": [
-        "Top gainer (+5.7%)",
-        "Strong move (+5.7%)",
-        "StockTwits trending (#23)",
-        "Closing strong",
-        "Sector leader (Media)"
-      ],
-      "reddit_mentions": 0,
-      "market_cap": 4522123100.0,
-      "is_gainer": true,
-      "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/MGNI.png",
-      "weburl": "https://www.magnite.com/",
-      "yahoo_trending_rank": null,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 0.33,
-          "estimate": 0.3,
-          "beat": true,
-          "surprise_pct": 9.7
         }
       },
       "score_normalized": 51
@@ -214,6 +177,42 @@
         "recent": null
       },
       "score_normalized": 48
+    },
+    {
+      "ticker": "ADIG",
+      "name": "ADI Global Distribution Inc.",
+      "sector": "Electrical Equipment",
+      "current_price": 10.5,
+      "change_pct": 7.0336,
+      "high": 10.73,
+      "low": 9.806,
+      "open": 9.91,
+      "prev_close": 9.81,
+      "score": 31,
+      "signals": [
+        "Top gainer (+7.0%)",
+        "Strong move (+7.0%)",
+        "Closing strong",
+        "Sector leader (Electrical Equipment)"
+      ],
+      "reddit_mentions": 0,
+      "market_cap": 745581213.0,
+      "is_gainer": true,
+      "is_active": false,
+      "logo": "",
+      "weburl": "https://www.adiglobaldistribution.us",
+      "yahoo_trending_rank": null,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": -8.47,
+          "estimate": 0.44,
+          "beat": false,
+          "surprise_pct": -2016.3
+        }
+      },
+      "score_normalized": 44
     }
   ],
   "buzz_source": "news",
@@ -241,7 +240,7 @@
       "social": {
         "trend_pct": -25,
         "reddit": 18,
-        "st_bull": 75,
+        "st_bull": 69,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -281,7 +280,7 @@
       "is_active": false,
       "yahoo_trending_rank": null,
       "social": {
-        "trend_pct": -73,
+        "trend_pct": -72,
         "reddit": 7,
         "st_bull": 100,
         "st_msgs": 30,
@@ -355,11 +354,11 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 46,
+      "mentions": 45,
       "social": {
         "trend_pct": -79,
-        "reddit": 46,
-        "st_bull": 87,
+        "reddit": 45,
+        "st_bull": 88,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -374,38 +373,6 @@
           "estimate": 2.14,
           "beat": true,
           "surprise_pct": 3.8
-        }
-      },
-      "score_normalized": 0
-    },
-    {
-      "ticker": "MU",
-      "name": "Micron Technology, Inc",
-      "sector": "Semiconductors",
-      "current_price": 760.23,
-      "change_pct": -1.4007,
-      "market_cap": 871769074483.0,
-      "score": 0,
-      "signals": [],
-      "reddit_mentions": 0,
-      "is_gainer": false,
-      "is_active": false,
-      "mentions": 23,
-      "social": {
-        "trend_pct": -79,
-        "reddit": 23,
-        "sources": [
-          "Reddit"
-        ]
-      },
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 33.42,
-          "estimate": 32.56,
-          "beat": true,
-          "surprise_pct": 2.6
         }
       },
       "score_normalized": 0
@@ -441,6 +408,38 @@
         }
       },
       "score_normalized": 0
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology, Inc",
+      "sector": "Semiconductors",
+      "current_price": 760.23,
+      "change_pct": -1.4007,
+      "market_cap": 871769074483.0,
+      "score": 0,
+      "signals": [],
+      "reddit_mentions": 0,
+      "is_gainer": false,
+      "is_active": false,
+      "mentions": 22,
+      "social": {
+        "trend_pct": -80,
+        "reddit": 22,
+        "sources": [
+          "Reddit"
+        ]
+      },
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 33.42,
+          "estimate": 32.56,
+          "beat": true,
+          "surprise_pct": 2.6
+        }
+      },
+      "score_normalized": 0
     }
   ],
   "chatter_emerging": [
@@ -448,9 +447,9 @@
       "ticker": "AGI",
       "name": "Alamos Gold Inc.",
       "sector": "Metals & Mining",
-      "mentions": 21,
+      "mentions": 20,
       "prev": 5,
-      "trend_pct": 320,
+      "trend_pct": 300,
       "current_price": 27.82,
       "change_pct": -0.1436,
       "market_cap": 16703305914.0
@@ -1200,7 +1199,7 @@
         "AVGO",
         "MU"
       ],
-      "hours_ago": 0.7,
+      "hours_ago": 1.0,
       "url": "https://www.fool.com/investing/2026/12/25/the-3-best-stocks-to-buy-before-the-new-year/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1219,7 +1218,7 @@
         "GOOGM",
         "GOOGN"
       ],
-      "hours_ago": 0.9,
+      "hours_ago": 1.2,
       "url": "https://www.fool.com/investing/2026/12/25/forget-alphabet-berkshire-hathaway-s-biggest-ai-opportunity-might-be-hiding-in-plain-sight/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1240,7 +1239,7 @@
         "NFLX",
         "NVDA"
       ],
-      "hours_ago": 1.5,
+      "hours_ago": 1.7,
       "url": "https://www.fool.com/investing/2026/12/25/the-best-4-stocks-to-own-for-2027-that-aren-t-nvidia/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1256,7 +1255,7 @@
         "SNDK",
         "MU"
       ],
-      "hours_ago": 1.7,
+      "hours_ago": 1.9,
       "url": "https://www.fool.com/investing/2026/12/25/1-no-brainer-ai-memory-stock-to-buy-hand-over-fist-this-month/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1272,7 +1271,7 @@
         "SPCX",
         "NVDA"
       ],
-      "hours_ago": 2.9,
+      "hours_ago": 3.2,
       "url": "https://www.fool.com/investing/2026/12/25/so-your-kid-owns-spacex-stock-in-a-trump-account-what-now/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1291,7 +1290,7 @@
         "GOOGL",
         "GOOGM"
       ],
-      "hours_ago": 2.9,
+      "hours_ago": 3.2,
       "url": "https://www.globenewswire.com/news-release/2026/12/25/3427420/0/en/westnord-shop-launches-its-own-home-shopping-show-bringing-live-product-demos-back-to-the-living-room.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1312,7 +1311,7 @@
         "GOOGM",
         "GOOGN"
       ],
-      "hours_ago": 3.8,
+      "hours_ago": 4.1,
       "url": "https://www.fool.com/investing/2026/12/25/anthropic-s-revenue-grew-1-200-in-nine-months-but-so-did-a-usd104-billion-loss-is-its-stock-worth-buying-for-2027/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1330,7 +1329,7 @@
         "PENG",
         "MU"
       ],
-      "hours_ago": 4.0,
+      "hours_ago": 4.2,
       "url": "https://www.fool.com/investing/2026/12/25/i-m-buying-this-1-ai-stock-in-2027/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1348,7 +1347,7 @@
         "GOOGM",
         "GOOGN"
       ],
-      "hours_ago": 4.7,
+      "hours_ago": 5.0,
       "url": "https://www.fool.com/investing/2026/12/25/is-berkshire-hathaway-stock-a-buy-heading-into-2027/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
