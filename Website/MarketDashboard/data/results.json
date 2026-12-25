@@ -1,13 +1,50 @@
 {
-  "scan_time": "2026-12-25T19:28:57.931336+00:00",
+  "scan_time": "2026-12-25T20:42:48.474462+00:00",
   "next_scan_info": "Weekdays 9:35am, 11:30am & 1:30pm ET",
   "total_scanned": 61,
   "universe_source": "Yahoo screener (custom): gainers + most active",
   "social_sources": {
     "apewisdom": 100,
-    "stocktwits_trending": 20
+    "stocktwits_trending": 25
   },
   "day_trades": [
+    {
+      "ticker": "XIFR",
+      "name": "XPLR Infrastructure LP",
+      "sector": "Utilities",
+      "current_price": 10.79,
+      "change_pct": 95.8258,
+      "high": 10.86,
+      "low": 10.75,
+      "open": 10.86,
+      "prev_close": 5.51,
+      "score": 46,
+      "signals": [
+        "Top gainer (+95.8%)",
+        "High volume",
+        "Strong move (+95.8%)",
+        "StockTwits trending (#3)",
+        "Unusual volume (Finviz)"
+      ],
+      "reddit_mentions": 0,
+      "market_cap": 505300000.0,
+      "is_gainer": true,
+      "is_active": true,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/NEP.png",
+      "weburl": "https://www.investor.xplrinfrastructure.com/",
+      "yahoo_trending_rank": null,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 0.54,
+          "estimate": 0.7,
+          "beat": false,
+          "surprise_pct": -22.8
+        }
+      },
+      "score_normalized": 65
+    },
     {
       "ticker": "CYPH",
       "name": "Cypherpunk Technologies Inc",
@@ -78,42 +115,6 @@
           "estimate": -0.66,
           "beat": false,
           "surprise_pct": -0.2
-        }
-      },
-      "score_normalized": 51
-    },
-    {
-      "ticker": "XIFR",
-      "name": "XPLR Infrastructure LP",
-      "sector": "Utilities",
-      "current_price": 10.79,
-      "change_pct": 95.8258,
-      "high": 10.86,
-      "low": 10.75,
-      "open": 10.86,
-      "prev_close": 5.51,
-      "score": 36,
-      "signals": [
-        "Top gainer (+95.8%)",
-        "High volume",
-        "Strong move (+95.8%)",
-        "Unusual volume (Finviz)"
-      ],
-      "reddit_mentions": 0,
-      "market_cap": 505300000.0,
-      "is_gainer": true,
-      "is_active": true,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/NEP.png",
-      "weburl": "https://www.investor.xplrinfrastructure.com/",
-      "yahoo_trending_rank": null,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 0.54,
-          "estimate": 0.7,
-          "beat": false,
-          "surprise_pct": -22.8
         }
       },
       "score_normalized": 51
@@ -218,29 +219,28 @@
   "buzz_source": "news",
   "reddit_cards": [
     {
-      "ticker": "GOOG",
-      "mentions": 6,
-      "name": "Alphabet Inc.",
-      "sector": "Media",
-      "current_price": 289.24,
-      "change_pct": 1.31,
-      "high": 289.39,
-      "low": 286.97,
-      "open": 287.23,
-      "prev_close": 285.5,
-      "market_cap": 3601035540000.0005,
+      "ticker": "DKNG",
+      "mentions": 3,
+      "name": "DraftKings Inc.",
+      "sector": "Hotels, Restaurants & Leisure",
+      "current_price": 17.68,
+      "change_pct": 2.4928,
+      "high": 17.715,
+      "low": 17.15,
+      "open": 17.23,
+      "prev_close": 17.25,
+      "market_cap": 8595521599.0,
       "score": 0,
       "signals": [
-        "News buzz (6 mentions)"
+        "News buzz (3 mentions)"
       ],
-      "reddit_mentions": 6,
+      "reddit_mentions": 3,
       "is_gainer": false,
       "is_active": false,
       "yahoo_trending_rank": null,
       "social": {
-        "trend_pct": -25,
-        "reddit": 18,
-        "st_bull": 69,
+        "reddit": 3,
+        "st_bull": 80,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -251,38 +251,73 @@
         "upcoming": null,
         "recent": {
           "period": "2026-09-30",
-          "actual": 2.67,
-          "estimate": 3.11,
+          "actual": -0.94,
+          "estimate": -0.4,
           "beat": false,
-          "surprise_pct": -14.1
+          "surprise_pct": -135.0
         }
       },
       "score_normalized": 0
     },
     {
-      "ticker": "GOOGL",
-      "mentions": 6,
-      "name": "Alphabet Inc.",
-      "sector": "Media",
-      "current_price": 292.95,
-      "change_pct": 1.2197,
-      "high": 293.52,
-      "low": 290.9,
-      "open": 291.51,
-      "prev_close": 289.42,
-      "market_cap": 3601035540000.0005,
+      "ticker": "NVEC",
+      "mentions": 3,
+      "name": "NVE Corp",
+      "sector": "Semiconductors",
+      "current_price": 81.67,
+      "change_pct": -0.922,
+      "high": 83.2744,
+      "low": 81.11,
+      "open": 82.88000000000001,
+      "prev_close": 82.43,
+      "market_cap": 399297435.0,
       "score": 0,
       "signals": [
-        "News buzz (6 mentions)"
+        "News buzz (3 mentions)"
       ],
-      "reddit_mentions": 6,
+      "reddit_mentions": 3,
       "is_gainer": false,
       "is_active": false,
       "yahoo_trending_rank": null,
       "social": {
-        "trend_pct": -72,
-        "reddit": 7,
-        "st_bull": 100,
+        "reddit": 3,
+        "st_bull": 78,
+        "st_msgs": 30,
+        "sources": [
+          "Reddit",
+          "StockTwits"
+        ]
+      },
+      "earnings_info": {
+        "upcoming": null,
+        "recent": null
+      },
+      "score_normalized": 0
+    },
+    {
+      "ticker": "MU",
+      "mentions": 3,
+      "name": "Micron Technology, Inc",
+      "sector": "Semiconductors",
+      "current_price": 760.23,
+      "change_pct": -1.4007,
+      "high": 783.35,
+      "low": 755.28,
+      "open": 765.03,
+      "prev_close": 771.03,
+      "market_cap": 871769074483.0,
+      "score": 0,
+      "signals": [
+        "News buzz (3 mentions)"
+      ],
+      "reddit_mentions": 3,
+      "is_gainer": false,
+      "is_active": false,
+      "yahoo_trending_rank": null,
+      "social": {
+        "trend_pct": -86,
+        "reddit": 15,
+        "st_bull": 62,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -293,51 +328,10 @@
         "upcoming": null,
         "recent": {
           "period": "2026-09-30",
-          "actual": 2.67,
-          "estimate": 3.11,
-          "beat": false,
-          "surprise_pct": -14.1
-        }
-      },
-      "score_normalized": 0
-    },
-    {
-      "ticker": "GOOGM",
-      "mentions": 6,
-      "name": "Alphabet Inc.",
-      "sector": "Media",
-      "current_price": 43.76,
-      "change_pct": 1.0857,
-      "high": 43.79,
-      "low": 43.5,
-      "open": 43.55,
-      "prev_close": 43.29,
-      "market_cap": 3601035540000.0005,
-      "score": 0,
-      "signals": [
-        "News buzz (6 mentions)"
-      ],
-      "reddit_mentions": 6,
-      "is_gainer": false,
-      "is_active": false,
-      "yahoo_trending_rank": null,
-      "social": {
-        "reddit": 6,
-        "st_bull": 67,
-        "st_msgs": 6,
-        "sources": [
-          "Reddit",
-          "StockTwits"
-        ]
-      },
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 2.67,
-          "estimate": 3.11,
-          "beat": false,
-          "surprise_pct": -14.1
+          "actual": 33.42,
+          "estimate": 32.56,
+          "beat": true,
+          "surprise_pct": 2.6
         }
       },
       "score_normalized": 0
@@ -354,11 +348,11 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 45,
+      "mentions": 39,
       "social": {
-        "trend_pct": -79,
-        "reddit": 45,
-        "st_bull": 94,
+        "trend_pct": -80,
+        "reddit": 39,
+        "st_bull": 93,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -389,10 +383,10 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 23,
+      "mentions": 24,
       "social": {
-        "trend_pct": 5,
-        "reddit": 23,
+        "trend_pct": 9,
+        "reddit": 24,
         "sources": [
           "Reddit"
         ]
@@ -410,21 +404,21 @@
       "score_normalized": 0
     },
     {
-      "ticker": "MU",
-      "name": "Micron Technology, Inc",
-      "sector": "Semiconductors",
-      "current_price": 760.23,
-      "change_pct": -1.4007,
-      "market_cap": 871769074483.0,
+      "ticker": "DTE",
+      "name": "DTE Energy Company",
+      "sector": "Utilities",
+      "current_price": 137.82,
+      "change_pct": 1.2415,
+      "market_cap": 28337239828.0,
       "score": 0,
       "signals": [],
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 22,
+      "mentions": 20,
       "social": {
-        "trend_pct": -80,
-        "reddit": 22,
+        "trend_pct": -59,
+        "reddit": 20,
         "sources": [
           "Reddit"
         ]
@@ -433,10 +427,10 @@
         "upcoming": null,
         "recent": {
           "period": "2026-09-30",
-          "actual": 33.42,
-          "estimate": 32.56,
+          "actual": 2.3,
+          "estimate": 2.17,
           "beat": true,
-          "surprise_pct": 2.6
+          "surprise_pct": 6.0
         }
       },
       "score_normalized": 0
@@ -448,8 +442,8 @@
       "name": "Alamos Gold Inc.",
       "sector": "Metals & Mining",
       "mentions": 20,
-      "prev": 5,
-      "trend_pct": 300,
+      "prev": 6,
+      "trend_pct": 233,
       "current_price": 27.82,
       "change_pct": -0.1436,
       "market_cap": 16703305914.0
@@ -1190,6 +1184,57 @@
   },
   "reddit_feed": [
     {
+      "id": "07293590adb5935c031f9bfbe1dfcf5bcba76ae28fde979c18fcb56d3813e01c",
+      "title": "SK hynix Inc. Investor News: If You Have Suffered Losses in SK hynix Inc. (NASDAQ: SKHY), You Are Encouraged to Contact ",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "SKHY",
+        "DKNG",
+        "NVEC"
+      ],
+      "hours_ago": 1.4,
+      "url": "https://www.globenewswire.com/news-release/2026/12/25/3427431/673/en/sk-hynix-inc-investor-news-if-you-have-suffered-losses-in-sk-hynix-inc-nasdaq-skhy-you-are-encouraged-to-contact-the-rosen-law-firm-about-your-rights.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "DKNG",
+        "NVEC"
+      ]
+    },
+    {
+      "id": "d4ceadc36cd78b86dc968856b5fb609534718cf9abfd727ddd9a650cbcefbb30",
+      "title": "Micron Is Up 225% in the Past Year. Has the Window to Buy the Stock Closed?",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "MU"
+      ],
+      "hours_ago": 1.6,
+      "url": "https://www.fool.com/investing/2026/12/25/micron-is-up-225-in-the-past-year-has-the-window-to-buy-the-stock-closed/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "MU"
+      ]
+    },
+    {
+      "id": "783237746d5b5b64c6f02913e632b97f3d0c83815a84af8134763ef34aae59a7",
+      "title": "DraftKings Inc. Investor News: If You Have Suffered Losses in DraftKings Inc. (NASDAQ: DKNG), You Are Encouraged to Cont",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "DKNG",
+        "NVEC",
+        "LKQ"
+      ],
+      "hours_ago": 2.0,
+      "url": "https://www.globenewswire.com/news-release/2026/12/25/3427430/673/en/draftkings-inc-investor-news-if-you-have-suffered-losses-in-draftkings-inc-nasdaq-dkng-you-are-encouraged-to-contact-the-rosen-law-firm-about-your-rights.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "DKNG",
+        "NVEC"
+      ]
+    },
+    {
       "id": "c3ddfcebb49317f1f70d7c7e3061a16c3f2509174646c732b2a41d5c17afe46b",
       "title": "The 3 Best Stocks to Buy Before the New Year",
       "subreddit": "The Motley Fool",
@@ -1199,7 +1244,7 @@
         "AVGO",
         "MU"
       ],
-      "hours_ago": 1.0,
+      "hours_ago": 2.2,
       "url": "https://www.fool.com/investing/2026/12/25/the-3-best-stocks-to-buy-before-the-new-year/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1208,23 +1253,21 @@
       ]
     },
     {
-      "id": "4ba4331926f60953d61be08533eda5597aa39030764ef3d629928b8671a78913",
-      "title": "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight",
-      "subreddit": "The Motley Fool",
+      "id": "7298b766905113b5e2f044f374ccb74de5352418a8414ddc39effe012f1c6d0d",
+      "title": "NVE Corporation Investor News: If You Have Suffered Losses in NVE Corporation (NASDAQ: NVEC), You Are Encouraged to Cont",
+      "subreddit": "GlobeNewswire Inc.",
       "ups": 0,
       "tickers": [
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN"
+        "NVEC",
+        "DKNG",
+        "LKQ"
       ],
-      "hours_ago": 1.2,
-      "url": "https://www.fool.com/investing/2026/12/25/forget-alphabet-berkshire-hathaway-s-biggest-ai-opportunity-might-be-hiding-in-plain-sight/?source=iedfolrf0000001",
+      "hours_ago": 2.4,
+      "url": "https://www.globenewswire.com/news-release/2026/12/25/3427425/673/en/nve-corporation-investor-news-if-you-have-suffered-losses-in-nve-corporation-nasdaq-nvec-you-are-encouraged-to-contact-the-rosen-law-firm-about-your-rights.html",
       "is_news": true,
       "confirmed_tickers": [
-        "GOOG",
-        "GOOGL",
-        "GOOGM"
+        "NVEC",
+        "DKNG"
       ]
     },
     {
@@ -1239,7 +1282,7 @@
         "NFLX",
         "NVDA"
       ],
-      "hours_ago": 1.8,
+      "hours_ago": 3.0,
       "url": "https://www.fool.com/investing/2026/12/25/the-best-4-stocks-to-own-for-2027-that-aren-t-nvidia/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1255,7 +1298,7 @@
         "SNDK",
         "MU"
       ],
-      "hours_ago": 2.0,
+      "hours_ago": 3.2,
       "url": "https://www.fool.com/investing/2026/12/25/1-no-brainer-ai-memory-stock-to-buy-hand-over-fist-this-month/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1271,89 +1314,11 @@
         "SPCX",
         "NVDA"
       ],
-      "hours_ago": 3.2,
+      "hours_ago": 4.5,
       "url": "https://www.fool.com/investing/2026/12/25/so-your-kid-owns-spacex-stock-in-a-trump-account-what-now/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
         "NVDA"
-      ]
-    },
-    {
-      "id": "ff0ba508e36b61b0f265b5555e973ec8f1bc70737283caf6ea383c782b3dab1c",
-      "title": "WestNord Shop Launches Its Own Home Shopping Show, Bringing Live Product Demos Back to the Living Room",
-      "subreddit": "GlobeNewswire Inc.",
-      "ups": 0,
-      "tickers": [
-        "META",
-        "METAM",
-        "GOOG",
-        "GOOGL",
-        "GOOGM"
-      ],
-      "hours_ago": 3.2,
-      "url": "https://www.globenewswire.com/news-release/2026/12/25/3427420/0/en/westnord-shop-launches-its-own-home-shopping-show-bringing-live-product-demos-back-to-the-living-room.html",
-      "is_news": true,
-      "confirmed_tickers": [
-        "GOOG",
-        "GOOGL",
-        "GOOGM"
-      ]
-    },
-    {
-      "id": "34a9109138e7795bbdc99b246f9cd32d0824ec7e4b440b661afe19db2c4ed7ec",
-      "title": "Anthropic\u2019s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027?",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "ANT",
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN"
-      ],
-      "hours_ago": 4.1,
-      "url": "https://www.fool.com/investing/2026/12/25/anthropic-s-revenue-grew-1-200-in-nine-months-but-so-did-a-usd104-billion-loss-is-its-stock-worth-buying-for-2027/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "GOOG",
-        "GOOGL",
-        "GOOGM"
-      ]
-    },
-    {
-      "id": "2ea39a42f85f66853fde3fb84031be6821f9a6f9cc6d88bd7ab84707d0943cd3",
-      "title": "I'm Buying This 1 AI Stock in 2027",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "PENG",
-        "MU"
-      ],
-      "hours_ago": 4.3,
-      "url": "https://www.fool.com/investing/2026/12/25/i-m-buying-this-1-ai-stock-in-2027/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "MU"
-      ]
-    },
-    {
-      "id": "0b44a5c05593c5c8c4e467ca9bff14cc9290e447bd974796d144f0c41e7164a9",
-      "title": "Is Berkshire Hathaway Stock a Buy Heading Into 2027?",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN"
-      ],
-      "hours_ago": 5.0,
-      "url": "https://www.fool.com/investing/2026/12/25/is-berkshire-hathaway-stock-a-buy-heading-into-2027/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "GOOG",
-        "GOOGL",
-        "GOOGM"
       ]
     }
   ]
