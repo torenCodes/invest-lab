@@ -1,11 +1,11 @@
 {
-  "scan_time": "2026-12-25T15:15:26.467986+00:00",
+  "scan_time": "2026-12-25T16:28:27.665210+00:00",
   "next_scan_info": "Weekdays 9:35am, 11:30am & 1:30pm ET",
   "total_scanned": 61,
   "universe_source": "Yahoo screener (custom): gainers + most active",
   "social_sources": {
     "apewisdom": 100,
-    "stocktwits_trending": 15
+    "stocktwits_trending": 27
   },
   "day_trades": [
     {
@@ -23,11 +23,11 @@
         "Top gainer (+7.3%)",
         "High volume",
         "Strong move (+7.3%)",
-        "Reddit chatter (#11, 16 mentions)",
+        "Reddit chatter (#13, 15 mentions)",
         "Closing strong",
         "Sector leader (Technology)"
       ],
-      "reddit_mentions": 1,
+      "reddit_mentions": 0,
       "market_cap": 25936780905.0,
       "is_gainer": true,
       "is_active": true,
@@ -219,52 +219,6 @@
   "buzz_source": "news",
   "reddit_cards": [
     {
-      "ticker": "NVDA",
-      "name": "Nvidia Corp",
-      "sector": "Semiconductors",
-      "current_price": 141.86,
-      "change_pct": 0.7457,
-      "high": 143.5684,
-      "low": 139.88,
-      "open": 140.03,
-      "prev_close": 140.81,
-      "score": 23,
-      "signals": [
-        "High volume",
-        "Reddit chatter (#2, 85 mentions)",
-        "Closing strong"
-      ],
-      "reddit_mentions": 6,
-      "market_cap": 3379439941406.0,
-      "is_gainer": false,
-      "is_active": true,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/942959144056.png",
-      "weburl": "https://www.nvidia.com",
-      "yahoo_trending_rank": null,
-      "mentions": 6,
-      "social": {
-        "trend_pct": -71,
-        "reddit": 85,
-        "st_bull": 75,
-        "st_msgs": 30,
-        "sources": [
-          "Reddit",
-          "StockTwits"
-        ]
-      },
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 2.22,
-          "estimate": 2.14,
-          "beat": true,
-          "surprise_pct": 3.8
-        }
-      },
-      "score_normalized": 32
-    },
-    {
       "ticker": "GOOG",
       "mentions": 5,
       "name": "Alphabet Inc.",
@@ -285,9 +239,9 @@
       "is_active": false,
       "yahoo_trending_rank": null,
       "social": {
-        "trend_pct": -54,
-        "reddit": 13,
-        "st_bull": 92,
+        "trend_pct": -40,
+        "reddit": 15,
+        "st_bull": 77,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -327,7 +281,7 @@
       "is_active": false,
       "yahoo_trending_rank": null,
       "social": {
-        "trend_pct": -85,
+        "trend_pct": -83,
         "reddit": 5,
         "st_bull": 100,
         "st_msgs": 30,
@@ -349,6 +303,82 @@
       "score_normalized": 0
     },
     {
+      "ticker": "GOOGM",
+      "mentions": 5,
+      "name": "Alphabet Inc.",
+      "sector": "Media",
+      "current_price": 43.76,
+      "change_pct": 1.0857,
+      "high": 43.79,
+      "low": 43.5,
+      "open": 43.55,
+      "prev_close": 43.29,
+      "market_cap": 3601035540000.0005,
+      "score": 0,
+      "signals": [
+        "News buzz (5 mentions)"
+      ],
+      "reddit_mentions": 5,
+      "is_gainer": false,
+      "is_active": false,
+      "yahoo_trending_rank": null,
+      "social": {
+        "reddit": 5,
+        "st_bull": 67,
+        "st_msgs": 6,
+        "sources": [
+          "Reddit",
+          "StockTwits"
+        ]
+      },
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 2.67,
+          "estimate": 3.11,
+          "beat": false,
+          "surprise_pct": -14.1
+        }
+      },
+      "score_normalized": 0
+    },
+    {
+      "ticker": "NVDA",
+      "name": "Nvidia Corp",
+      "sector": "Semiconductors",
+      "current_price": 141.86,
+      "change_pct": 0.7457,
+      "market_cap": 3379439941406.0,
+      "score": 0,
+      "signals": [],
+      "reddit_mentions": 0,
+      "is_gainer": false,
+      "is_active": false,
+      "mentions": 73,
+      "social": {
+        "trend_pct": -75,
+        "reddit": 73,
+        "st_bull": 85,
+        "st_msgs": 30,
+        "sources": [
+          "Reddit",
+          "StockTwits"
+        ]
+      },
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 2.22,
+          "estimate": 2.14,
+          "beat": true,
+          "surprise_pct": 3.8
+        }
+      },
+      "score_normalized": 0
+    },
+    {
       "ticker": "MU",
       "name": "Micron Technology, Inc",
       "sector": "Semiconductors",
@@ -360,15 +390,12 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 69,
+      "mentions": 61,
       "social": {
-        "trend_pct": -36,
-        "reddit": 69,
-        "st_bull": 75,
-        "st_msgs": 30,
+        "trend_pct": -37,
+        "reddit": 61,
         "sources": [
-          "Reddit",
-          "StockTwits"
+          "Reddit"
         ]
       },
       "earnings_info": {
@@ -395,10 +422,10 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 37,
+      "mentions": 31,
       "social": {
-        "trend_pct": -29,
-        "reddit": 37,
+        "trend_pct": -38,
+        "reddit": 31,
         "sources": [
           "Reddit"
         ]
@@ -411,38 +438,6 @@
           "estimate": 2.17,
           "beat": true,
           "surprise_pct": 6.0
-        }
-      },
-      "score_normalized": 0
-    },
-    {
-      "ticker": "IT",
-      "name": "Gartner, Inc.",
-      "sector": "Technology",
-      "current_price": 175.22,
-      "change_pct": 2.3123,
-      "market_cap": 10803312037.0,
-      "score": 0,
-      "signals": [],
-      "reddit_mentions": 0,
-      "is_gainer": false,
-      "is_active": false,
-      "mentions": 28,
-      "social": {
-        "trend_pct": 56,
-        "reddit": 28,
-        "sources": [
-          "Reddit"
-        ]
-      },
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 3.59,
-          "estimate": 2.93,
-          "beat": true,
-          "surprise_pct": 22.6
         }
       },
       "score_normalized": 0
@@ -1184,6 +1179,43 @@
   },
   "reddit_feed": [
     {
+      "id": "34a9109138e7795bbdc99b246f9cd32d0824ec7e4b440b661afe19db2c4ed7ec",
+      "title": "Anthropic\u2019s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027?",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "ANT",
+        "GOOG",
+        "GOOGL",
+        "GOOGM",
+        "GOOGN"
+      ],
+      "hours_ago": 1.1,
+      "url": "https://www.fool.com/investing/2026/12/25/anthropic-s-revenue-grew-1-200-in-nine-months-but-so-did-a-usd104-billion-loss-is-its-stock-worth-buying-for-2027/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "GOOG",
+        "GOOGL",
+        "GOOGM"
+      ]
+    },
+    {
+      "id": "2ea39a42f85f66853fde3fb84031be6821f9a6f9cc6d88bd7ab84707d0943cd3",
+      "title": "I'm Buying This 1 AI Stock in 2027",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "PENG",
+        "MU"
+      ],
+      "hours_ago": 1.3,
+      "url": "https://www.fool.com/investing/2026/12/25/i-m-buying-this-1-ai-stock-in-2027/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "MU"
+      ]
+    },
+    {
       "id": "0b44a5c05593c5c8c4e467ca9bff14cc9290e447bd974796d144f0c41e7164a9",
       "title": "Is Berkshire Hathaway Stock a Buy Heading Into 2027?",
       "subreddit": "The Motley Fool",
@@ -1194,12 +1226,13 @@
         "GOOGM",
         "GOOGN"
       ],
-      "hours_ago": 0.8,
+      "hours_ago": 2.0,
       "url": "https://www.fool.com/investing/2026/12/25/is-berkshire-hathaway-stock-a-buy-heading-into-2027/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
         "GOOG",
-        "GOOGL"
+        "GOOGL",
+        "GOOGM"
       ]
     },
     {
@@ -1214,12 +1247,13 @@
         "GOOGM",
         "GOOGN"
       ],
-      "hours_ago": 0.9,
+      "hours_ago": 2.1,
       "url": "https://www.fool.com/earnings/takeaways/2026/12/25/niq-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
         "GOOG",
-        "GOOGL"
+        "GOOGL",
+        "GOOGM"
       ]
     },
     {
@@ -1232,7 +1266,7 @@
         "MU",
         "SKHY"
       ],
-      "hours_ago": 1.0,
+      "hours_ago": 2.2,
       "url": "https://www.fool.com/investing/2026/12/25/invesco-qqq-in-5-years-what-a-usd10-000-stake-could-grow-into/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1251,12 +1285,13 @@
         "GOOGN",
         "AMZN"
       ],
-      "hours_ago": 1.2,
+      "hours_ago": 2.4,
       "url": "https://www.fool.com/investing/2026/12/25/alphabet-vs-amazon-which-ai-giant-is-the-better-buy-for-2027/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
         "GOOG",
-        "GOOGL"
+        "GOOGL",
+        "GOOGM"
       ]
     },
     {
@@ -1268,7 +1303,7 @@
         "NVDA",
         "HOOD"
       ],
-      "hours_ago": 1.9,
+      "hours_ago": 3.1,
       "url": "https://www.fool.com/investing/2026/12/25/robinhood-retail-investors-picked-favorite-stock-for-2027-its-historically-cheap-but-has-enormous-catch/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1287,12 +1322,13 @@
         "GOOGL",
         "GOOGM"
       ],
-      "hours_ago": 2.5,
+      "hours_ago": 3.7,
       "url": "https://www.fool.com/investing/2026/12/25/2-bargain-artificial-intelligence-ai-chip-stocks-to-load-up-on-before-2027/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
         "GOOG",
-        "GOOGL"
+        "GOOGL",
+        "GOOGM"
       ]
     },
     {
@@ -1304,43 +1340,8 @@
         "AMD",
         "NVDA"
       ],
-      "hours_ago": 3.0,
+      "hours_ago": 4.2,
       "url": "https://www.fool.com/investing/2026/12/25/amd-vs-nvidia-1-metric-shows-the-better-buy-for-2027/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "b652a0ed5f157c4c3ff267418b7d877f432a40e28b97b4c721dee692e5274299",
-      "title": "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Everest Group, Ltd. (NYSE: EG) \u2014 Inv",
-      "subreddit": "GlobeNewswire Inc.",
-      "ups": 0,
-      "tickers": [
-        "EG",
-        "NVDA",
-        "LULU"
-      ],
-      "hours_ago": 3.5,
-      "url": "https://www.globenewswire.com/news-release/2026/12/25/3427403/9788/en/shareholder-alert-bronstein-gewirtz-grossman-llc-announces-class-action-against-everest-group-ltd-nyse-eg-investors-who-suffered-losses-are-encouraged-to-contact-the-firm.html",
-      "is_news": true,
-      "confirmed_tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "53b71accfd760cefa5ab09eff2fe1f247bb16bf6a11ae5514e911adfb74fdb05",
-      "title": "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against NVIDIA Corporation (NASDAQ: NVDA) \u2014 ",
-      "subreddit": "GlobeNewswire Inc.",
-      "ups": 0,
-      "tickers": [
-        "NVDA",
-        "EG",
-        "LULU",
-        "TRON"
-      ],
-      "hours_ago": 3.5,
-      "url": "https://www.globenewswire.com/news-release/2026/12/25/3427402/9788/en/shareholder-alert-bronstein-gewirtz-grossman-llc-announces-class-action-against-nvidia-corporation-nasdaq-nvda-investors-who-suffered-losses-are-encouraged-to-contact-the-firm.html",
       "is_news": true,
       "confirmed_tickers": [
         "NVDA"
