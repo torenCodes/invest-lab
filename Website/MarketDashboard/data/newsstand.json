@@ -1,30 +1,30 @@
 {
-  "scan_time": "2026-12-28T17:30:37.952297+00:00",
+  "scan_time": "2026-12-28T19:30:39.416778+00:00",
   "next_scan_info": "Weekdays at 10:30am, 1pm, 4pm ET",
   "trading_conditions": {
-    "verdict": "Mixed",
-    "score": 3,
-    "headline": "The tape is sending mixed signals: some inputs lean positive, others negative, and none clearly leads.",
+    "verdict": "Favorable",
+    "score": 7,
+    "headline": "Most of the inputs are positive and they agree, with trend and momentum leaning the same way.",
     "signals": [
       {
         "label": "Today's tape",
         "sub": "Session move + breadth",
-        "value": "-0.38%",
-        "read": "Flat",
-        "tone": "neutral"
+        "value": "-0.21%",
+        "read": "Firm",
+        "tone": "good"
       },
       {
         "label": "Market trend",
         "sub": "SPY vs moving averages",
-        "value": "Below 50-day",
-        "read": "Mixed trend",
-        "tone": "neutral"
+        "value": "Above 50-day",
+        "read": "Uptrend",
+        "tone": "good"
       },
       {
         "label": "5-day momentum",
         "sub": "SPY one-week change",
-        "value": "+1.4%",
-        "read": "Firm",
+        "value": "+1.5%",
+        "read": "Strong",
         "tone": "good"
       },
       {
@@ -37,7 +37,7 @@
       {
         "label": "Volatility (VIX)",
         "sub": "Implied S&P volatility",
-        "value": "15.9",
+        "value": "15.8",
         "read": "Calm",
         "tone": "good"
       },
@@ -49,15 +49,15 @@
         "tone": "neutral"
       }
     ],
-    "updated": "2026-12-28T17:30:39.586192+00:00",
+    "updated": "2026-12-28T19:30:41.195623+00:00",
     "session": {
-      "change_pct": -0.38,
-      "from_open_pct": 0.12,
-      "range_pos": 0.904,
-      "sectors_green": 6,
+      "change_pct": -0.21,
+      "from_open_pct": 0.29,
+      "range_pos": 0.959,
+      "sectors_green": 7,
       "sectors_total": 11,
       "live": true,
-      "detail": "-0.38% vs prior close \u00b7 at the highs (90% of range) \u00b7 6/11 sectors green"
+      "detail": "-0.21% vs prior close \u00b7 at the highs (96% of range) \u00b7 7/11 sectors green"
     },
     "participation": {
       "ratio": 0.937,
