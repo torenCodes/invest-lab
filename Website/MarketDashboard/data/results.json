@@ -1,11 +1,11 @@
 {
-  "scan_time": "2026-12-29T01:10:04.774280+00:00",
+  "scan_time": "2026-12-29T02:21:25.007527+00:00",
   "next_scan_info": "Weekdays 9:35am, 11:30am & 1:30pm ET",
   "total_scanned": 62,
   "universe_source": "Yahoo screener (custom): gainers + most active",
   "social_sources": {
     "apewisdom": 100,
-    "stocktwits_trending": 27
+    "stocktwits_trending": 29
   },
   "day_trades": [
     {
@@ -18,13 +18,12 @@
       "low": 6.19,
       "open": 6.7,
       "prev_close": 6.095,
-      "score": 71,
+      "score": 59,
       "signals": [
         "Top gainer (+13.1%)",
         "High volume",
         "Strong move (+13.1%)",
-        "Reddit chatter (#10, 21 mentions)",
-        "Yahoo trending (#3)",
+        "Reddit chatter (#10, 20 mentions)",
         "Unusual volume (Finviz)",
         "Closing strong",
         "Sector leader (Metals & Mining)"
@@ -35,7 +34,7 @@
       "is_active": true,
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950850676006.png",
       "weburl": "https://www.usare.com/",
-      "yahoo_trending_rank": 3,
+      "yahoo_trending_rank": null,
       "earnings_info": {
         "upcoming": null,
         "recent": {
@@ -46,7 +45,7 @@
           "surprise_pct": -173.0
         }
       },
-      "score_normalized": 100
+      "score_normalized": 83
     },
     {
       "ticker": "NLST",
@@ -58,12 +57,11 @@
       "low": 5.2,
       "open": 5.21,
       "prev_close": 5.34,
-      "score": 61,
+      "score": 51,
       "signals": [
         "Top gainer (+17.0%)",
         "Strong move (+17.0%)",
-        "StockTwits trending (#3)",
-        "Yahoo trending (#8)",
+        "Yahoo trending (#4)",
         "Unusual volume (Finviz)",
         "Closing strong",
         "Sector leader (Electrical Equipment)"
@@ -74,7 +72,7 @@
       "is_active": false,
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/942959052476.png",
       "weburl": "https://netlist.com",
-      "yahoo_trending_rank": 8,
+      "yahoo_trending_rank": 4,
       "earnings_info": {
         "upcoming": null,
         "recent": {
@@ -85,7 +83,44 @@
           "surprise_pct": -64.1
         }
       },
-      "score_normalized": 86
+      "score_normalized": 72
+    },
+    {
+      "ticker": "YOU",
+      "name": "CLEAR Secure, Inc.",
+      "sector": "Technology",
+      "current_price": 58.12,
+      "change_pct": 6.5445,
+      "high": 58.14,
+      "low": 54.34,
+      "open": 54.35,
+      "prev_close": 54.55,
+      "score": 43,
+      "signals": [
+        "Top gainer (+6.5%)",
+        "Strong move (+6.5%)",
+        "Yahoo trending (#6)",
+        "Closing strong",
+        "Sector leader (Technology)"
+      ],
+      "reddit_mentions": 0,
+      "market_cap": 7204320000.0,
+      "is_gainer": true,
+      "is_active": false,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950802031546.png",
+      "weburl": "https://www.clearme.com",
+      "yahoo_trending_rank": 6,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 0.52,
+          "estimate": 0.49,
+          "beat": true,
+          "surprise_pct": 5.6
+        }
+      },
+      "score_normalized": 61
     },
     {
       "ticker": "NFE",
@@ -125,40 +160,41 @@
       "score_normalized": 55
     },
     {
-      "ticker": "ALOY",
-      "name": "REalloys Inc",
-      "sector": "Metals & Mining",
-      "current_price": 5.05,
-      "change_pct": 9.3074,
-      "high": 5.11,
-      "low": 4.14,
-      "open": 4.78,
-      "prev_close": 4.62,
-      "score": 36,
+      "ticker": "WHR",
+      "name": "Whirlpool Corp",
+      "sector": "Consumer products",
+      "current_price": 22.61,
+      "change_pct": 6.9031,
+      "high": 22.65,
+      "low": 20.71,
+      "open": 20.79,
+      "prev_close": 21.15,
+      "score": 39,
       "signals": [
-        "Top gainer (+9.3%)",
-        "Strong move (+9.3%)",
-        "StockTwits trending (#1)",
-        "Closing strong"
+        "Top gainer (+6.9%)",
+        "Strong move (+6.9%)",
+        "Yahoo trending (#13)",
+        "Closing strong",
+        "Sector leader (Consumer products)"
       ],
       "reddit_mentions": 0,
-      "market_cap": 321860016.0,
+      "market_cap": 1458040000.0,
       "is_gainer": true,
       "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950407597366.png",
-      "weburl": "https://realloys.com/",
-      "yahoo_trending_rank": null,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/WHR.png",
+      "weburl": "https://www.whirlpoolcorp.com/",
+      "yahoo_trending_rank": 13,
       "earnings_info": {
         "upcoming": null,
         "recent": {
           "period": "2026-09-30",
-          "actual": -0.44,
-          "estimate": -0.08,
+          "actual": -0.21,
+          "estimate": 0.8,
           "beat": false,
-          "surprise_pct": -475.2
+          "surprise_pct": -126.1
         }
       },
-      "score_normalized": 51
+      "score_normalized": 55
     },
     {
       "ticker": "ANGX",
@@ -170,11 +206,10 @@
       "low": 4.9814,
       "open": 5.06,
       "prev_close": 5.13,
-      "score": 36,
+      "score": 31,
       "signals": [
         "Top gainer (+5.8%)",
         "Strong move (+5.8%)",
-        "StockTwits trending (#26)",
         "Closing strong",
         "Sector leader (Media)"
       ],
@@ -195,71 +230,35 @@
           "surprise_pct": 69.9
         }
       },
-      "score_normalized": 51
-    },
-    {
-      "ticker": "CIFR",
-      "name": "Cipher Digital Inc",
-      "sector": "Technology",
-      "current_price": 7.28,
-      "change_pct": 5.6604,
-      "high": 7.31,
-      "low": 6.572,
-      "open": 6.65,
-      "prev_close": 6.89,
-      "score": 36,
-      "signals": [
-        "Top gainer (+5.7%)",
-        "High volume",
-        "Strong move (+5.7%)",
-        "Closing strong",
-        "Sector leader (Technology)"
-      ],
-      "reddit_mentions": 0,
-      "market_cap": 3144355563.0,
-      "is_gainer": true,
-      "is_active": true,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950763839516.png",
-      "weburl": "https://cipherdigital.com/",
-      "yahoo_trending_rank": null,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": -0.22,
-          "estimate": -0.26,
-          "beat": true,
-          "surprise_pct": 16.2
-        }
-      },
-      "score_normalized": 51
+      "score_normalized": 44
     }
   ],
   "buzz_source": "news",
   "reddit_cards": [
     {
-      "ticker": "MNTN",
-      "mentions": 4,
-      "name": "MNTN, Inc.",
-      "sector": "Media",
-      "current_price": 6.13,
-      "change_pct": -1.7628,
-      "high": 6.24,
-      "low": 6.095,
-      "open": 6.13,
-      "prev_close": 6.24,
-      "market_cap": 472927784.0,
+      "ticker": "SPCX",
+      "mentions": 3,
+      "name": "Space Exploration Technologies Corp",
+      "sector": "Telecommunication",
+      "current_price": 154.47,
+      "change_pct": -0.4383,
+      "high": 156.75,
+      "low": 152.48,
+      "open": 155.305,
+      "prev_close": 155.15,
+      "market_cap": 2107101920161.0,
       "score": 0,
       "signals": [
-        "News buzz (4 mentions)"
+        "News buzz (3 mentions)"
       ],
-      "reddit_mentions": 4,
+      "reddit_mentions": 3,
       "is_gainer": false,
       "is_active": false,
       "yahoo_trending_rank": null,
       "social": {
-        "reddit": 4,
-        "st_bull": 100,
+        "trend_pct": 120,
+        "reddit": 11,
+        "st_bull": 92,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -270,10 +269,10 @@
         "upcoming": null,
         "recent": {
           "period": "2026-09-30",
-          "actual": 0.1,
-          "estimate": 0.22,
-          "beat": false,
-          "surprise_pct": -53.7
+          "actual": 0.45,
+          "estimate": 0.14,
+          "beat": true,
+          "surprise_pct": 230.6
         }
       },
       "score_normalized": 0
@@ -372,11 +371,11 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 173,
+      "mentions": 165,
       "social": {
-        "trend_pct": 198,
-        "reddit": 173,
-        "st_bull": 82,
+        "trend_pct": 126,
+        "reddit": 165,
+        "st_bull": 83,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -407,10 +406,10 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 91,
+      "mentions": 89,
       "social": {
-        "trend_pct": 810,
-        "reddit": 91,
+        "trend_pct": 642,
+        "reddit": 89,
         "sources": [
           "Reddit"
         ]
@@ -439,10 +438,10 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 39,
+      "mentions": 41,
       "social": {
-        "trend_pct": 3800,
-        "reddit": 39,
+        "trend_pct": 1950,
+        "reddit": 41,
         "sources": [
           "Reddit"
         ]
@@ -462,37 +461,37 @@
   ],
   "chatter_emerging": [
     {
-      "ticker": "NVDA",
-      "name": "Nvidia Corp",
-      "sector": "Semiconductors",
-      "mentions": 173,
-      "prev": 58,
-      "trend_pct": 198,
-      "current_price": 141.85,
-      "change_pct": 0.0141,
-      "market_cap": 3403920043945.0
-    },
-    {
       "ticker": "MU",
       "name": "Micron Technology, Inc",
       "sector": "Semiconductors",
-      "mentions": 91,
-      "prev": 10,
-      "trend_pct": 810,
+      "mentions": 89,
+      "prev": 12,
+      "trend_pct": 642,
       "current_price": 746.26,
       "change_pct": -1.8324,
       "market_cap": 859512742278.0
     },
     {
-      "ticker": "AMZN",
-      "name": "Amazon.com Inc",
-      "sector": "Retail",
+      "ticker": "DTE",
+      "name": "DTE Energy Company",
+      "sector": "Utilities",
       "mentions": 30,
-      "prev": 3,
-      "trend_pct": 900,
-      "current_price": 274.04,
-      "change_pct": -0.062,
-      "market_cap": 2965070395034.0
+      "prev": 8,
+      "trend_pct": 275,
+      "current_price": 137.42,
+      "change_pct": -0.2685,
+      "market_cap": 28682788111.0
+    },
+    {
+      "ticker": "EU",
+      "name": "enCore Energy Corp.",
+      "sector": "Energy",
+      "mentions": 20,
+      "prev": 6,
+      "trend_pct": 233,
+      "current_price": 0.3655,
+      "change_pct": -12.0337,
+      "market_cap": 116793700.61772734
     }
   ],
   "sector_rotation": {
@@ -1243,6 +1242,22 @@
   },
   "reddit_feed": [
     {
+      "id": "2ecca70006b5ffbc132eeee0018f8f5eddaf480433d9309bdc0dc87d3dc0ae2a",
+      "title": "Should You Buy Tesla Stock Before Earnings?",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "TSLA",
+        "SPCX"
+      ],
+      "hours_ago": 0.9,
+      "url": "https://www.fool.com/investing/2026/12/28/should-you-buy-tesla-stock-before-earnings/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "SPCX"
+      ]
+    },
+    {
       "id": "dc30a946889a32df7acee96d07f6da945891e3eb04aaf3bfbc73e9a23ec86b79",
       "title": "Halper Sadeh LLC is Investigating Whether XIFR, GLND, CARS are Obtaining Fair Deals for their Shareholders",
       "subreddit": "GlobeNewswire Inc.",
@@ -1254,7 +1269,7 @@
         "CARS",
         "ARES"
       ],
-      "hours_ago": 0.8,
+      "hours_ago": 2.0,
       "url": "https://www.globenewswire.com/news-release/2026/12/29/3427888/0/en/halper-sadeh-llc-is-investigating-whether-xifr-glnd-cars-are-obtaining-fair-deals-for-their-shareholders.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1273,7 +1288,7 @@
         "GLNDW",
         "XIFR"
       ],
-      "hours_ago": 1.0,
+      "hours_ago": 2.2,
       "url": "https://www.globenewswire.com/news-release/2026/12/29/3427887/32719/en/intc-stock-drop-robbins-llp-reminds-investors-they-may-be-eligible-to-lead-the-class-action-lawsuit-against-intel-corporation.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1292,7 +1307,7 @@
         "METAM",
         "GOOG"
       ],
-      "hours_ago": 1.2,
+      "hours_ago": 2.3,
       "url": "https://www.fool.com/investing/2026/12/28/forget-gpus-for-a-moment-amazon-has-another-way-to-profit-from-the-ai-boom/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1300,22 +1315,21 @@
       ]
     },
     {
-      "id": "6cc63c23098d2c7a593df11d1ea3eaddf3350aab2402967a1eaa0e07231f183a",
-      "title": "TENX DEADLINE: ROSEN, RECOGNIZED INVESTOR COUNSEL, Encourages Tenax Therapeutics, Inc. Investors to Secure Counsel Befor",
-      "subreddit": "GlobeNewswire Inc.",
+      "id": "ee8c606fc39dbb67cfdf1d8819c1f41d2e7240d9605034112e95c309c769c9f7",
+      "title": "Rocket Lab Completed a Record 26 Launches in 2026. Its Stock Didn't Get the Memo.",
+      "subreddit": "The Motley Fool",
       "ups": 0,
       "tickers": [
-        "TENX",
-        "MNTN",
-        "PCT",
-        "PCTTU",
-        "PCTTW"
+        "RKLB",
+        "SPCX",
+        "PL",
+        "FLY"
       ],
-      "hours_ago": 1.5,
-      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427886/673/en/tenx-deadline-rosen-recognized-investor-counsel-encourages-tenax-therapeutics-inc-investors-to-secure-counsel-before-important-december-28-deadline-in-securities-class-action-tenx.html",
+      "hours_ago": 2.6,
+      "url": "https://www.fool.com/investing/2026/12/28/rocket-lab-completed-a-record-26-launches-in-2026-its-stock-didn-t-get-the-memo/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
-        "MNTN"
+        "SPCX"
       ]
     },
     {
@@ -1330,45 +1344,11 @@
         "NEEpS",
         "NEEpT"
       ],
-      "hours_ago": 2.1,
+      "hours_ago": 3.3,
       "url": "https://www.globenewswire.com/news-release/2026/12/28/3427885/0/en/xifr-unitholders-amparo-law-firm-pllc-is-investigating-whether-xplr-infrastructure-s-11-00-per-unit-sale-to-ares-delivers-the-best-value-for-unitholders.html",
       "is_news": true,
       "confirmed_tickers": [
         "XIFR"
-      ]
-    },
-    {
-      "id": "61322b89d016c86d6e6ad9c7e6bba13c0bcf71b3a2b6e30e7b45a07eea9ad0b8",
-      "title": "MNTN, INC. DEADLINE: ROSEN, LEADING INVESTOR COUNSEL, Encourages MNTN, Inc. Investors to Secure Counsel Before Important",
-      "subreddit": "GlobeNewswire Inc.",
-      "ups": 0,
-      "tickers": [
-        "MNTN"
-      ],
-      "hours_ago": 2.2,
-      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427883/673/en/mntn-inc-deadline-rosen-leading-investor-counsel-encourages-mntn-inc-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-first-filed-by-the-firm-mntn.html",
-      "is_news": true,
-      "confirmed_tickers": [
-        "MNTN"
-      ]
-    },
-    {
-      "id": "f62647d08feb6bd536535a35d216dc03c45b5c87e15410ad51c000adb9a33016",
-      "title": "ROSEN, TRUSTED INVESTOR COUNSEL, Encourages SRX Global Inc. f/k/a SRx Health Solutions, Inc. Investors to Secure Counsel",
-      "subreddit": "GlobeNewswire Inc.",
-      "ups": 0,
-      "tickers": [
-        "SRXH",
-        "MNTN",
-        "PCT",
-        "PCTTU",
-        "PCTTW"
-      ],
-      "hours_ago": 2.4,
-      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427881/673/en/rosen-trusted-investor-counsel-encourages-srx-global-inc-f-k-a-srx-health-solutions-inc-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-srxh.html",
-      "is_news": true,
-      "confirmed_tickers": [
-        "MNTN"
       ]
     },
     {
@@ -1383,7 +1363,7 @@
         "INOD",
         "RUSHA"
       ],
-      "hours_ago": 3.2,
+      "hours_ago": 4.4,
       "url": "https://www.globenewswire.com/news-release/2026/12/28/3427877/0/en/bragar-eagel-squire-p-c-reminds-the-boeing-company-investors-of-the-pending-class-action-lawsuit-with-a-lead-plaintiff-deadline-of-february-2nd-ba.html",
       "is_news": true,
       "confirmed_tickers": [
