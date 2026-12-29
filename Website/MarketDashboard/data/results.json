@@ -1,11 +1,11 @@
 {
-  "scan_time": "2026-12-28T23:32:50.557638+00:00",
+  "scan_time": "2026-12-29T00:14:26.530792+00:00",
   "next_scan_info": "Weekdays 9:35am, 11:30am & 1:30pm ET",
   "total_scanned": 62,
   "universe_source": "Yahoo screener (custom): gainers + most active",
   "social_sources": {
     "apewisdom": 100,
-    "stocktwits_trending": 30
+    "stocktwits_trending": 28
   },
   "day_trades": [
     {
@@ -18,23 +18,24 @@
       "low": 6.19,
       "open": 6.7,
       "prev_close": 6.095,
-      "score": 58,
+      "score": 66,
       "signals": [
         "Top gainer (+13.1%)",
         "High volume",
         "Strong move (+13.1%)",
-        "Reddit chatter (#13, 19 mentions)",
-        "Yahoo trending (#3)",
+        "Trending buzz (16)",
+        "Yahoo trending (#5)",
+        "Unusual volume (Finviz)",
         "Closing strong",
         "Sector leader (Metals & Mining)"
       ],
-      "reddit_mentions": 1,
-      "market_cap": 2190880000.0,
+      "reddit_mentions": 16,
+      "market_cap": 2624936432.0,
       "is_gainer": true,
       "is_active": true,
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950850676006.png",
       "weburl": "https://www.usare.com/",
-      "yahoo_trending_rank": 3,
+      "yahoo_trending_rank": 5,
       "earnings_info": {
         "upcoming": null,
         "recent": {
@@ -45,7 +46,7 @@
           "surprise_pct": -173.0
         }
       },
-      "score_normalized": 82
+      "score_normalized": 93
     },
     {
       "ticker": "NLST",
@@ -57,16 +58,17 @@
       "low": 5.2,
       "open": 5.21,
       "prev_close": 5.34,
-      "score": 44,
+      "score": 57,
       "signals": [
         "Top gainer (+17.0%)",
         "Strong move (+17.0%)",
-        "StockTwits trending (#26)",
+        "Trending buzz (10)",
         "Yahoo trending (#11)",
+        "Unusual volume (Finviz)",
         "Closing strong",
         "Sector leader (Electrical Equipment)"
       ],
-      "reddit_mentions": 0,
+      "reddit_mentions": 10,
       "market_cap": 2072142179.0,
       "is_gainer": true,
       "is_active": false,
@@ -83,44 +85,119 @@
           "surprise_pct": -64.1
         }
       },
-      "score_normalized": 62
+      "score_normalized": 80
     },
     {
-      "ticker": "UUUU",
-      "name": "Energy Fuels Inc.",
-      "sector": "Energy",
-      "current_price": 7.14,
-      "change_pct": 5.7778,
-      "high": 7.3,
-      "low": 6.93,
-      "open": 7.25,
-      "prev_close": 6.75,
-      "score": 43,
+      "ticker": "ANGX",
+      "name": "Angel Studios, Inc.",
+      "sector": "Media",
+      "current_price": 5.43,
+      "change_pct": 5.848,
+      "high": 5.545,
+      "low": 4.9814,
+      "open": 5.06,
+      "prev_close": 5.13,
+      "score": 41,
       "signals": [
         "Top gainer (+5.8%)",
-        "High volume",
         "Strong move (+5.8%)",
-        "StockTwits trending (#6)",
-        "Sector leader (Energy)"
+        "StockTwits trending (#3)",
+        "Closing strong",
+        "Sector leader (Media)"
       ],
       "reddit_mentions": 0,
-      "market_cap": 1549710000.0,
+      "market_cap": 1008077848.0,
       "is_gainer": true,
-      "is_active": true,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/EFR.TO.png",
-      "weburl": "https://www.energyfuels.com",
+      "is_active": false,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950433350366.png",
+      "weburl": "https://www.angel.com",
       "yahoo_trending_rank": null,
       "earnings_info": {
         "upcoming": null,
         "recent": {
           "period": "2026-09-30",
-          "actual": -0.2,
-          "estimate": -0.05,
-          "beat": false,
-          "surprise_pct": -320.2
+          "actual": -0.02,
+          "estimate": -0.07,
+          "beat": true,
+          "surprise_pct": 69.9
         }
       },
-      "score_normalized": 61
+      "score_normalized": 58
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel Corp",
+      "sector": "Semiconductors",
+      "current_price": 58.44,
+      "change_pct": 2.4006,
+      "high": 58.7399,
+      "low": 55.91,
+      "open": 55.99,
+      "prev_close": 57.07,
+      "score": 40,
+      "signals": [
+        "High volume",
+        "Moderate move (+2.4%)",
+        "Trending buzz (13)",
+        "Yahoo trending (#8)",
+        "Closing strong",
+        "Sector leader (Semiconductors)"
+      ],
+      "reddit_mentions": 13,
+      "market_cap": 303327048378.0,
+      "is_gainer": false,
+      "is_active": true,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/INTC.png",
+      "weburl": "https://www.intel.com/",
+      "yahoo_trending_rank": 8,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 0.52,
+          "estimate": 0.4,
+          "beat": true,
+          "surprise_pct": 28.6
+        }
+      },
+      "score_normalized": 56
+    },
+    {
+      "ticker": "NFE",
+      "name": "New Fortress Energy Inc.",
+      "sector": "Energy",
+      "current_price": 5.56,
+      "change_pct": 26.6515,
+      "high": 5.7499,
+      "low": 4.48,
+      "open": 4.6,
+      "prev_close": 4.39,
+      "score": 39,
+      "signals": [
+        "Top gainer (+26.7%)",
+        "Strong move (+26.7%)",
+        "Unusual volume (Finviz)",
+        "Closing strong",
+        "Sector leader (Energy)"
+      ],
+      "reddit_mentions": 0,
+      "market_cap": 71651621.0,
+      "is_gainer": true,
+      "is_active": false,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950567025286.png",
+      "weburl": "https://www.newfortressenergy.com/",
+      "yahoo_trending_rank": null,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 4.7,
+          "estimate": -0.42,
+          "beat": true,
+          "surprise_pct": 1213.0
+        }
+      },
+      "score_normalized": 55
     },
     {
       "ticker": "ALOY",
@@ -157,106 +234,34 @@
         }
       },
       "score_normalized": 51
-    },
-    {
-      "ticker": "CIFR",
-      "name": "Cipher Digital Inc",
-      "sector": "Technology",
-      "current_price": 7.28,
-      "change_pct": 5.6604,
-      "high": 7.31,
-      "low": 6.572,
-      "open": 6.65,
-      "prev_close": 6.89,
-      "score": 36,
-      "signals": [
-        "Top gainer (+5.7%)",
-        "High volume",
-        "Strong move (+5.7%)",
-        "Closing strong",
-        "Sector leader (Technology)"
-      ],
-      "reddit_mentions": 0,
-      "market_cap": 3144355563.0,
-      "is_gainer": true,
-      "is_active": true,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950763839516.png",
-      "weburl": "https://cipherdigital.com/",
-      "yahoo_trending_rank": null,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": -0.22,
-          "estimate": -0.26,
-          "beat": true,
-          "surprise_pct": 16.2
-        }
-      },
-      "score_normalized": 51
-    },
-    {
-      "ticker": "ANGX",
-      "name": "Angel Studios, Inc.",
-      "sector": "Media",
-      "current_price": 5.43,
-      "change_pct": 5.848,
-      "high": 5.545,
-      "low": 4.9814,
-      "open": 5.06,
-      "prev_close": 5.13,
-      "score": 31,
-      "signals": [
-        "Top gainer (+5.8%)",
-        "Strong move (+5.8%)",
-        "Closing strong",
-        "Sector leader (Media)"
-      ],
-      "reddit_mentions": 0,
-      "market_cap": 1008077848.0,
-      "is_gainer": true,
-      "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950433350366.png",
-      "weburl": "https://www.angel.com",
-      "yahoo_trending_rank": null,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": -0.02,
-          "estimate": -0.07,
-          "beat": true,
-          "surprise_pct": 69.9
-        }
-      },
-      "score_normalized": 44
     }
   ],
-  "buzz_source": "news",
+  "buzz_source": "trending",
   "reddit_cards": [
     {
-      "ticker": "MNTN",
-      "mentions": 5,
-      "name": "MNTN, Inc.",
-      "sector": "Media",
-      "current_price": 6.13,
-      "change_pct": -1.7628,
-      "high": 6.24,
-      "low": 6.095,
-      "open": 6.13,
-      "prev_close": 6.24,
-      "market_cap": 472927784.0,
+      "ticker": "GPRO",
+      "mentions": 20,
+      "name": "GoPro Inc",
+      "sector": "Consumer products",
+      "current_price": 0.8964,
+      "change_pct": 25.8635,
+      "high": 0.997,
+      "low": 0.763,
+      "open": 0.8005,
+      "prev_close": 0.7122,
+      "market_cap": 159159614.0,
       "score": 0,
       "signals": [
-        "News buzz (5 mentions)"
+        "Trending buzz (20 mentions)",
+        "Yahoo trending (#1)"
       ],
-      "reddit_mentions": 5,
+      "reddit_mentions": 20,
       "is_gainer": false,
       "is_active": false,
-      "yahoo_trending_rank": null,
+      "yahoo_trending_rank": 1,
       "social": {
-        "reddit": 5,
-        "st_bull": 100,
+        "reddit": 20,
+        "st_bull": 83,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -267,92 +272,10 @@
         "upcoming": null,
         "recent": {
           "period": "2026-09-30",
-          "actual": 0.1,
-          "estimate": 0.22,
+          "actual": -0.24,
+          "estimate": -0.14,
           "beat": false,
-          "surprise_pct": -53.7
-        }
-      },
-      "score_normalized": 0
-    },
-    {
-      "ticker": "LULU",
-      "mentions": 3,
-      "name": "lululemon athletica inc.",
-      "sector": "Textiles, Apparel & Luxury Goods",
-      "current_price": 99.08,
-      "change_pct": 3.0152,
-      "high": 99.35,
-      "low": 95.575,
-      "open": 95.78,
-      "prev_close": 96.18,
-      "market_cap": 10871573653.0,
-      "score": 0,
-      "signals": [
-        "News buzz (3 mentions)"
-      ],
-      "reddit_mentions": 3,
-      "is_gainer": false,
-      "is_active": false,
-      "yahoo_trending_rank": null,
-      "social": {
-        "reddit": 3,
-        "st_bull": 73,
-        "st_msgs": 30,
-        "sources": [
-          "Reddit",
-          "StockTwits"
-        ]
-      },
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 2.06,
-          "estimate": 1.83,
-          "beat": true,
-          "surprise_pct": 12.5
-        }
-      },
-      "score_normalized": 0
-    },
-    {
-      "ticker": "MNTK",
-      "mentions": 3,
-      "name": "Montauk Renewables, Inc",
-      "sector": "Utilities",
-      "current_price": 0.6891,
-      "change_pct": -5.3434,
-      "high": 0.7898,
-      "low": 0.6731,
-      "open": 0.73,
-      "prev_close": 0.728,
-      "market_cap": 103624348.0,
-      "score": 0,
-      "signals": [
-        "News buzz (3 mentions)"
-      ],
-      "reddit_mentions": 3,
-      "is_gainer": false,
-      "is_active": false,
-      "yahoo_trending_rank": null,
-      "social": {
-        "reddit": 3,
-        "st_bull": 57,
-        "st_msgs": 30,
-        "sources": [
-          "Reddit",
-          "StockTwits"
-        ]
-      },
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-09-30",
-          "actual": 0.01,
-          "estimate": 0.04,
-          "beat": false,
-          "surprise_pct": -73.3
+          "surprise_pct": -68.1
         }
       },
       "score_normalized": 0
@@ -363,17 +286,29 @@
       "sector": "Semiconductors",
       "current_price": 141.85,
       "change_pct": 0.0141,
+      "high": 142.29,
+      "low": 137.71,
+      "open": 138.655,
+      "prev_close": 141.83,
+      "score": 35,
+      "signals": [
+        "High volume",
+        "Reddit chatter (#2, 180 mentions)",
+        "Yahoo trending (#2)",
+        "Closing strong"
+      ],
+      "reddit_mentions": 19,
       "market_cap": 3403920043945.0,
-      "score": 0,
-      "signals": [],
-      "reddit_mentions": 0,
       "is_gainer": false,
-      "is_active": false,
-      "mentions": 182,
+      "is_active": true,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/942959144056.png",
+      "weburl": "https://www.nvidia.com",
+      "yahoo_trending_rank": 2,
+      "mentions": 19,
       "social": {
-        "trend_pct": 304,
-        "reddit": 182,
-        "st_bull": 88,
+        "trend_pct": 275,
+        "reddit": 180,
+        "st_bull": 93,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -390,6 +325,48 @@
           "surprise_pct": 3.8
         }
       },
+      "score_normalized": 49
+    },
+    {
+      "ticker": "IONQ",
+      "mentions": 18,
+      "name": "IonQ, Inc.",
+      "sector": "Semiconductors",
+      "current_price": 29.57,
+      "change_pct": -4.6744,
+      "high": 30.58,
+      "low": 28.93,
+      "open": 30,
+      "prev_close": 31.02,
+      "market_cap": 14358596656.0,
+      "score": 0,
+      "signals": [
+        "Trending buzz (18 mentions)",
+        "Yahoo trending (#3)"
+      ],
+      "reddit_mentions": 18,
+      "is_gainer": false,
+      "is_active": false,
+      "yahoo_trending_rank": 3,
+      "social": {
+        "reddit": 18,
+        "st_bull": 100,
+        "st_msgs": 30,
+        "sources": [
+          "Reddit",
+          "StockTwits"
+        ]
+      },
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": -0.29,
+          "estimate": -0.39,
+          "beat": true,
+          "surprise_pct": 25.3
+        }
+      },
       "score_normalized": 0
     },
     {
@@ -404,12 +381,15 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 92,
+      "mentions": 91,
       "social": {
-        "trend_pct": 1050,
-        "reddit": 92,
+        "trend_pct": 911,
+        "reddit": 91,
+        "st_bull": 75,
+        "st_msgs": 30,
         "sources": [
-          "Reddit"
+          "Reddit",
+          "StockTwits"
         ]
       },
       "earnings_info": {
@@ -420,6 +400,38 @@
           "estimate": 32.56,
           "beat": true,
           "surprise_pct": 2.6
+        }
+      },
+      "score_normalized": 0
+    },
+    {
+      "ticker": "XRX",
+      "name": "Xerox Holdings Corp",
+      "sector": "Technology",
+      "current_price": 1.77,
+      "change_pct": 35.1145,
+      "market_cap": 102810000.0,
+      "score": 0,
+      "signals": [],
+      "reddit_mentions": 0,
+      "is_gainer": false,
+      "is_active": false,
+      "mentions": 35,
+      "social": {
+        "trend_pct": 3400,
+        "reddit": 35,
+        "sources": [
+          "Reddit"
+        ]
+      },
+      "earnings_info": {
+        "upcoming": null,
+        "recent": {
+          "period": "2026-09-30",
+          "actual": 0.02,
+          "estimate": -0.04,
+          "beat": true,
+          "surprise_pct": 154.2
         }
       },
       "score_normalized": 0
@@ -436,10 +448,10 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 32,
+      "mentions": 31,
       "social": {
-        "trend_pct": 3100,
-        "reddit": 32,
+        "trend_pct": 1450,
+        "reddit": 31,
         "sources": [
           "Reddit"
         ]
@@ -462,9 +474,9 @@
       "ticker": "NVDA",
       "name": "Nvidia Corp",
       "sector": "Semiconductors",
-      "mentions": 182,
-      "prev": 45,
-      "trend_pct": 304,
+      "mentions": 180,
+      "prev": 48,
+      "trend_pct": 275,
       "current_price": 141.85,
       "change_pct": 0.0141,
       "market_cap": 3403920043945.0
@@ -473,23 +485,23 @@
       "ticker": "MU",
       "name": "Micron Technology, Inc",
       "sector": "Semiconductors",
-      "mentions": 92,
-      "prev": 8,
-      "trend_pct": 1050,
+      "mentions": 91,
+      "prev": 9,
+      "trend_pct": 911,
       "current_price": 746.26,
       "change_pct": -1.8324,
       "market_cap": 859512742278.0
     },
     {
-      "ticker": "MSTR",
-      "name": "Strategy Inc",
-      "sector": "Technology",
-      "mentions": 23,
-      "prev": 5,
-      "trend_pct": 360,
-      "current_price": 63.6,
-      "change_pct": -3.4901,
-      "market_cap": 27833152670.0
+      "ticker": "DTE",
+      "name": "DTE Energy Company",
+      "sector": "Utilities",
+      "mentions": 27,
+      "prev": 8,
+      "trend_pct": 238,
+      "current_price": 137.42,
+      "change_pct": -0.2685,
+      "market_cap": 28682788111.0
     }
   ],
   "sector_rotation": {
@@ -1240,177 +1252,229 @@
   },
   "reddit_feed": [
     {
-      "id": "61322b89d016c86d6e6ad9c7e6bba13c0bcf71b3a2b6e30e7b45a07eea9ad0b8",
-      "title": "MNTN, INC. DEADLINE: ROSEN, LEADING INVESTOR COUNSEL, Encourages MNTN, Inc. Investors to Secure Counsel Before Important",
-      "subreddit": "GlobeNewswire Inc.",
+      "id": "144930679",
+      "title": "Why Vera Therapeutics Stock Topped the Market Today",
+      "subreddit": "Yahoo",
       "ups": 0,
       "tickers": [
-        "MNTN"
+        "NVDA"
       ],
-      "hours_ago": 0.5,
-      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427883/673/en/mntn-inc-deadline-rosen-leading-investor-counsel-encourages-mntn-inc-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-first-filed-by-the-firm-mntn.html",
-      "is_news": true,
       "confirmed_tickers": [
-        "MNTN"
-      ]
-    },
-    {
-      "id": "f62647d08feb6bd536535a35d216dc03c45b5c87e15410ad51c000adb9a33016",
-      "title": "ROSEN, TRUSTED INVESTOR COUNSEL, Encourages SRX Global Inc. f/k/a SRx Health Solutions, Inc. Investors to Secure Counsel",
-      "subreddit": "GlobeNewswire Inc.",
-      "ups": 0,
-      "tickers": [
-        "SRXH",
-        "MNTN",
-        "PCT",
-        "PCTTU",
-        "PCTTW"
+        "NVDA"
       ],
       "hours_ago": 0.8,
-      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427881/673/en/rosen-trusted-investor-counsel-encourages-srx-global-inc-f-k-a-srx-health-solutions-inc-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-srxh.html",
-      "is_news": true,
-      "confirmed_tickers": [
-        "MNTN"
-      ]
+      "url": "https://finnhub.io/api/news?id=b32a30ffb666010c40006d2479c38062eebefb717b787d7536afd5cdc381743f",
+      "is_news": true
     },
     {
-      "id": "60eae7272fae5170f324521249e18dee57e8e5b8c4c76b68c44fbfc97f1fcd13",
-      "title": "Bragar Eagel & Squire, P.C. Reminds The Boeing Company Investors of The Pending Class Action Lawsuit with a Lead Plainti",
-      "subreddit": "GlobeNewswire Inc.",
-      "ups": 0,
-      "tickers": [
-        "BA",
-        "BApA",
-        "LULU",
-        "INOD",
-        "RUSHA"
-      ],
-      "hours_ago": 1.5,
-      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427877/0/en/bragar-eagel-squire-p-c-reminds-the-boeing-company-investors-of-the-pending-class-action-lawsuit-with-a-lead-plaintiff-deadline-of-february-2nd-ba.html",
-      "is_news": true,
-      "confirmed_tickers": [
-        "LULU"
-      ]
-    },
-    {
-      "id": "d03ab2e2fa994cd2396908527a4f59498ecacb6611b4f20dd982daffd1b1ed93",
-      "title": "Amazon Web Services Is Losing Market Share, but This Expected Problem Hasn't Shown Up Yet (and Maybe It Never Will)",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "AMZN",
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN"
-      ],
-      "hours_ago": 2.0,
-      "url": "https://www.fool.com/investing/2026/12/28/amazon-web-services-is-losing-market-share-but-this-expected-problem-hasn-t-shown-up-yet-and-maybe-it-never-will/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "AMZN"
-      ]
-    },
-    {
-      "id": "e06f3a62ac6702149a821da8add6883495970088c7d98318023c9adcf26ecd2e",
-      "title": "LULU DEADLINE ONE WEEK AWAY: Lululemon Athletica Inc. Investors Have Until January 4th to Contact Bragar Eagel & Squire,",
-      "subreddit": "GlobeNewswire Inc.",
-      "ups": 0,
-      "tickers": [
-        "LULU"
-      ],
-      "hours_ago": 2.0,
-      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427876/0/en/lulu-deadline-one-week-away-lululemon-athletica-inc-investors-have-until-january-4th-to-contact-bragar-eagel-squire-p-c-seeking-lead-plaintiff-role.html",
-      "is_news": true,
-      "confirmed_tickers": [
-        "LULU"
-      ]
-    },
-    {
-      "id": "b6a1b884a66a4af01fcf9f77ca0465faaba4ba4ffe1db447f2a0229cce759a87",
-      "title": "MDLN ALERT: Bragar Eagel & Squire, P.C. Reminds Medline Inc. Investors of the Pending Class Action Lawsuit With a Lead P",
-      "subreddit": "GlobeNewswire Inc.",
-      "ups": 0,
-      "tickers": [
-        "MDLN",
-        "BA",
-        "BApA",
-        "LULU",
-        "RUSHA"
-      ],
-      "hours_ago": 2.1,
-      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427870/0/en/mdln-alert-bragar-eagel-squire-p-c-reminds-medline-inc-investors-of-the-pending-class-action-lawsuit-with-a-lead-plaintiff-deadline-of-january-25th.html",
-      "is_news": true,
-      "confirmed_tickers": [
-        "LULU"
-      ]
-    },
-    {
-      "id": "25f962c2fb97a81524640ff279b3520dcafb1d7f126ac9cba9802e00b45109e5",
-      "title": "Nvidia Stock Is Down 41% From Its Peak. Here's the Price I'd Start Buying More.",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "NVDA",
-        "SPCX"
-      ],
-      "hours_ago": 2.5,
-      "url": "https://www.fool.com/investing/2026/12/28/nvidia-stock-is-down-41-from-its-peak-here-s-the-price-i-d-start-buying-more/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "e41e972fb13c6b9f33905c269efe64be321d1067cf640ce093c149587a8fb74b",
-      "title": "Bragar Eagel & Squire, P.C. Reminds MNTN, Inc. Investors that a Class Action Lawsuit Has Been Filed Against MNTN, Inc. a",
-      "subreddit": "GlobeNewswire Inc.",
-      "ups": 0,
-      "tickers": [
-        "MNTN",
-        "MNTK",
-        "FMC"
-      ],
-      "hours_ago": 2.6,
-      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427856/0/en/bragar-eagel-squire-p-c-reminds-mntn-inc-investors-that-a-class-action-lawsuit-has-been-filed-against-mntn-inc-and-encourages-investors-to-contact-the-firm-before-january-19th-mntn.html",
-      "is_news": true,
-      "confirmed_tickers": [
-        "MNTN",
-        "MNTK"
-      ]
-    },
-    {
-      "id": "3f5e192f3883b13d37d39392e511d5f53c0168e9ed4d32f4afa0d7c9471b35c6",
-      "title": "MNTK ALERT: Bragar Eagel & Squire, P.C. Reminds Montauk Renewables, Inc. Investors to Contact the Firm Regarding Their R",
-      "subreddit": "GlobeNewswire Inc.",
-      "ups": 0,
-      "tickers": [
-        "MNTK",
-        "MNTN",
-        "FMC"
-      ],
-      "hours_ago": 2.7,
-      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427854/0/en/mntk-alert-bragar-eagel-squire-p-c-reminds-montauk-renewables-inc-investors-to-contact-the-firm-regarding-their-rights-before-the-pending-class-action-lead-plaintiff-deadline-of-ja.html",
-      "is_news": true,
-      "confirmed_tickers": [
-        "MNTK",
-        "MNTN"
-      ]
-    },
-    {
-      "id": "4bb2b25fa7bf9646eab6c8907bbbcd539631b05b3adf1af22ffd14fdc6c3f869",
-      "title": "NVDA INVESTOR ALERT: Bragar Eagel & Squire, P.C. is Investigating NVIDIA Corporation on Behalf of Long-Term Stockholders",
-      "subreddit": "GlobeNewswire Inc.",
+      "id": "144930670",
+      "title": "Would Warren Buffett Buy Nvidia Right Now?",
+      "subreddit": "Yahoo",
       "ups": 0,
       "tickers": [
         "NVDA"
       ],
-      "hours_ago": 2.7,
-      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427853/0/en/nvda-investor-alert-bragar-eagel-squire-p-c-is-investigating-nvidia-corporation-on-behalf-of-long-term-stockholders-and-encourages-investors-to-contact-the-firm.html",
-      "is_news": true,
       "confirmed_tickers": [
         "NVDA"
-      ]
+      ],
+      "hours_ago": 1.0,
+      "url": "https://finnhub.io/api/news?id=af83ddb672376ad2362ec9bf969a191a6bc0e55863e4b0c685d5ba558e8ecd64",
+      "is_news": true
+    },
+    {
+      "id": "144930680",
+      "title": "SITM Stock's Dip Pays Only If The Cash Follows",
+      "subreddit": "Yahoo",
+      "ups": 0,
+      "tickers": [
+        "NVDA"
+      ],
+      "confirmed_tickers": [
+        "NVDA"
+      ],
+      "hours_ago": 1.4,
+      "url": "https://finnhub.io/api/news?id=aa30236d9f23f5bdf0206f6efea092e704eeb72a4bba3cf6d8c9bf9e06309598",
+      "is_news": true
+    },
+    {
+      "id": "144930661",
+      "title": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?",
+      "subreddit": "Yahoo",
+      "ups": 0,
+      "tickers": [
+        "NVDA"
+      ],
+      "confirmed_tickers": [
+        "NVDA"
+      ],
+      "hours_ago": 1.4,
+      "url": "https://finnhub.io/api/news?id=b99fb996ba92f50735372e9f426c9fa186079c6eeba5ed3fc0e23b84fbd9ae58",
+      "is_news": true
+    },
+    {
+      "id": "144930678",
+      "title": "Risky business: Amazon\u2019s purported $80B chip loan deal with Nvidia set to open",
+      "subreddit": "Yahoo",
+      "ups": 0,
+      "tickers": [
+        "NVDA"
+      ],
+      "confirmed_tickers": [
+        "NVDA"
+      ],
+      "hours_ago": 1.6,
+      "url": "https://finnhub.io/api/news?id=fdfe0ffefd0a1e96f7e01118c4432fd20281024555eff4cec1362a2ad9c8747a",
+      "is_news": true
+    },
+    {
+      "id": "144925583",
+      "title": "Premarket Movers on Dec. 28: Australian Oilseeds Leads Gainers, RETO Leads Decliners",
+      "subreddit": "ChartMill",
+      "ups": 0,
+      "tickers": [
+        "GPRO"
+      ],
+      "confirmed_tickers": [
+        "GPRO"
+      ],
+      "hours_ago": 10.8,
+      "url": "https://finnhub.io/api/news?id=f24f4620b5530222aad8fa13fcd41addcc608878f118062079c4f10a95535693",
+      "is_news": true
+    },
+    {
+      "id": "144901790",
+      "title": "Not IonQ. Not Rigetti. This Is the Quantum Stock I'd Buy for 2027 and Beyond.",
+      "subreddit": "Yahoo",
+      "ups": 0,
+      "tickers": [
+        "IONQ"
+      ],
+      "confirmed_tickers": [
+        "IONQ"
+      ],
+      "hours_ago": 22.0,
+      "url": "https://finnhub.io/api/news?id=a16ccc01e765960eb485a63ae23657f09a1bcb26dbf71d451cdec222cac1fafc",
+      "is_news": true
+    },
+    {
+      "id": "144890751",
+      "title": "Down 25% and 50%, Quantum Computing Leaders Quantinuum and IonQ Could Be Worth This Much by Year-End 2027",
+      "subreddit": "Yahoo",
+      "ups": 0,
+      "tickers": [
+        "IONQ"
+      ],
+      "confirmed_tickers": [
+        "IONQ"
+      ],
+      "hours_ago": 53.7,
+      "url": "https://finnhub.io/api/news?id=0e8872345cf1fa7ae2412cb68c17ff93619a36175c3f649c5a6ee1ed1e519111",
+      "is_news": true
+    },
+    {
+      "id": "144887100",
+      "title": "Quantinuum vs. IonQ: Which Quantum Computing Stock Is the Better Buy?",
+      "subreddit": "Yahoo",
+      "ups": 0,
+      "tickers": [
+        "IONQ"
+      ],
+      "confirmed_tickers": [
+        "IONQ"
+      ],
+      "hours_ago": 58.8,
+      "url": "https://finnhub.io/api/news?id=7f04e98dbbe6b8407ea2f5bfc12ddb975590b82dcc81bed77c15522a6fdad63c",
+      "is_news": true
+    },
+    {
+      "id": "144881053",
+      "title": "IonQ Is Up 38% in a Month After Cloudflare\u2019s CEO Called the Post-Quantum Switch \u201cUrgent.\u201d Take Profits, or Buy More?",
+      "subreddit": "Yahoo",
+      "ups": 0,
+      "tickers": [
+        "IONQ"
+      ],
+      "confirmed_tickers": [
+        "IONQ"
+      ],
+      "hours_ago": 80.7,
+      "url": "https://finnhub.io/api/news?id=dd8d25ed4e49529f37da1670e8c56fa6b13fcac1390815d72281cbd19879e3e7",
+      "is_news": true
+    },
+    {
+      "id": "144868817",
+      "title": "Rigetti Stock (RGTI) Is Still a Leap of Faith, Even with 10x Revenue Growth",
+      "subreddit": "Yahoo",
+      "ups": 0,
+      "tickers": [
+        "IONQ"
+      ],
+      "confirmed_tickers": [
+        "IONQ"
+      ],
+      "hours_ago": 98.6,
+      "url": "https://finnhub.io/api/news?id=d614aef50de6baed52de5ac1df93ca3bdea9bf459f9bba27c1a1eebe65c05b4e",
+      "is_news": true
+    },
+    {
+      "id": "144864494",
+      "title": "BC-Most Active Stocks",
+      "subreddit": "Yahoo",
+      "ups": 0,
+      "tickers": [
+        "GPRO"
+      ],
+      "confirmed_tickers": [
+        "GPRO"
+      ],
+      "hours_ago": 104.8,
+      "url": "https://finnhub.io/api/news?id=c87dafede2dfde4e94068c73ad2d576f452b370b5b03c6ca2acf2b4c20868e1f",
+      "is_news": true
+    },
+    {
+      "id": "144877591",
+      "title": "GoPro Stock Extends Rally: What's Driving the Move?",
+      "subreddit": "Benzinga",
+      "ups": 0,
+      "tickers": [
+        "GPRO"
+      ],
+      "confirmed_tickers": [
+        "GPRO"
+      ],
+      "hours_ago": 108.4,
+      "url": "https://finnhub.io/api/news?id=5ccce49a4dab2e85cf34e9cb5969379dc3d76c2c4aa7209f7aa34c0ceac3fbd8",
+      "is_news": true
+    },
+    {
+      "id": "144863449",
+      "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Rise on Trade Truce Extension With China \u2014 BLIN, SPCX, CTRX in Focus (U",
+      "subreddit": "Benzinga",
+      "ups": 0,
+      "tickers": [
+        "GPRO"
+      ],
+      "confirmed_tickers": [
+        "GPRO"
+      ],
+      "hours_ago": 110.7,
+      "url": "https://finnhub.io/api/news?id=42c8fba3ab9896acbaf3cbfdd1f79ae6056058ff8afa04a440b088b5867e5158",
+      "is_news": true
+    },
+    {
+      "id": "144861937",
+      "title": "Bay Area-based camera company sees huge stock surges after influencer buys major stake",
+      "subreddit": "Yahoo",
+      "ups": 0,
+      "tickers": [
+        "GPRO"
+      ],
+      "confirmed_tickers": [
+        "GPRO"
+      ],
+      "hours_ago": 118.3,
+      "url": "https://finnhub.io/api/news?id=02933a85fd9806540f3a6ce5644d88e2f98d54c5e57494c69ffe1ae310efe715",
+      "is_news": true
     }
   ]
 }
