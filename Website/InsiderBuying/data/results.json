@@ -1,7 +1,7 @@
 {
-  "scan_time": "2026-12-30T22:41:16.110198",
-  "total_transactions": 762,
-  "date_range": "2026-11-27 \u2013 2026-12-29",
+  "scan_time": "2026-12-30T23:05:09.872412",
+  "total_transactions": 763,
+  "date_range": "2026-11-27 \u2013 2026-12-28",
   "min_value": 25000,
   "nominees": [
     {
@@ -1391,6 +1391,49 @@
       "story": "HSIC: Daniel William K (Dir) bought, $833K total."
     },
     {
+      "ticker": "KYMR",
+      "insider": "Baker Bros. Advisors LP",
+      "title": "Dir, 10%",
+      "date": "2026-12-28",
+      "price": 152.14,
+      "qty": 131460,
+      "value": 19999863.0,
+      "txn_count": 1,
+      "insider_count": 1,
+      "is_csuite": false,
+      "company": "Kymera Therapeutics, Inc.",
+      "sector": "Healthcare",
+      "current_price": 151.94,
+      "change_pct": 0.92,
+      "market_cap": 15004849152,
+      "week52_high": 182.26,
+      "week52_low": 66.205,
+      "insider_avg_cost": 152.14,
+      "vs_insider_pct": -0.1,
+      "max_delta_own": 1.0,
+      "insiders": [
+        {
+          "name": "Baker Bros. Advisors LP",
+          "title": "Dir, 10%",
+          "date": "2026-12-28",
+          "price": 152.14,
+          "qty": 131460,
+          "value": 19999863.0,
+          "is_csuite": false,
+          "owned": 12945116,
+          "delta_own": 1.0
+        }
+      ],
+      "conviction_score": 58.0,
+      "tier": "B",
+      "signals": [
+        "Bought in the last 2 days",
+        "$20.0M total",
+        "Still below insider cost"
+      ],
+      "story": "KYMR: Baker Bros. Advisors LP (Dir, 10%) bought, $20.0M total."
+    },
+    {
       "ticker": "VTS",
       "insider": "Henderson James P",
       "title": "CFO",
@@ -2403,7 +2446,7 @@
       "sector": "Energy",
       "current_price": 5.09,
       "change_pct": 2.41,
-      "market_cap": 237238784,
+      "market_cap": 0,
       "week52_high": 6.27,
       "week52_low": 2.37,
       "insider_avg_cost": 4.68,
@@ -4762,7 +4805,7 @@
       "sector": "Consumer Defensive",
       "current_price": 14.27,
       "change_pct": 4.54,
-      "market_cap": 46939222016,
+      "market_cap": 15281898496,
       "week52_high": 18.65,
       "week52_low": 10.61,
       "insider_avg_cost": 12.35,
@@ -7468,7 +7511,7 @@
       "sector": "Consumer Defensive",
       "current_price": 2.62,
       "change_pct": -1.87,
-      "market_cap": 260992480,
+      "market_cap": 0,
       "week52_high": 4.45,
       "week52_low": 2.58,
       "insider_avg_cost": 2.77,
@@ -8660,7 +8703,7 @@
       "sector": "Financial Services",
       "current_price": 11.05,
       "change_pct": -0.63,
-      "market_cap": 84884120,
+      "market_cap": 86430696,
       "week52_high": 16.16,
       "week52_low": 9.09,
       "insider_avg_cost": 9.71,
@@ -18019,7 +18062,7 @@
       "txn_count": 1,
       "insider_count": 1,
       "is_csuite": false,
-      "company": "ADI Global Distribution Inc.",
+      "company": "ADI Global Distribution Inc",
       "sector": "Technology",
       "current_price": 10.14,
       "change_pct": -2.22,
@@ -18590,11 +18633,25 @@
   ],
   "tier_counts": {
     "A": 17,
-    "B": 132,
+    "B": 133,
     "W": 244,
-    "total": 393
+    "total": 394
   },
   "recent_feed": [
+    {
+      "ticker": "KYMR",
+      "company": "Kymera Therapeutics, Inc.",
+      "insider": "Baker Bros. Advisors LP",
+      "title": "Dir, 10%",
+      "date": "2026-12-28",
+      "price": 152.14,
+      "qty": 131460,
+      "owned": 12945116,
+      "delta_own": 1.0,
+      "value": 19999863.0,
+      "filing": "2026-12-30",
+      "is_csuite": false
+    },
     {
       "ticker": "TEAM",
       "company": "Atlassian Corp",
@@ -19140,20 +19197,6 @@
       "value": 1681884.0,
       "filing": "2026-12-28",
       "is_csuite": true
-    },
-    {
-      "ticker": "XBP",
-      "company": "Xbp Global Holdings, Inc.",
-      "insider": "Gates Capital Management, Inc.",
-      "title": "10%",
-      "date": "2026-12-22",
-      "price": 2.88,
-      "qty": 23814,
-      "owned": 8452837,
-      "delta_own": 0.0,
-      "value": 68680.0,
-      "filing": "2026-12-28",
-      "is_csuite": false
     }
   ]
 }
