@@ -1,30 +1,30 @@
 {
-  "scan_time": "2026-12-30T02:16:52.308109+00:00",
+  "scan_time": "2026-12-30T15:30:50.353781+00:00",
   "next_scan_info": "Weekdays at 10:30am, 1pm, 4pm ET",
   "trading_conditions": {
-    "verdict": "Favorable",
-    "score": 5,
-    "headline": "Most of the inputs are positive and they agree, with trend and momentum leaning the same way. Volume is under its 50-day norm, though that is ordinary for late December. It points to a slow tape rather than a warning sign.",
+    "verdict": "Cautious",
+    "score": -1,
+    "headline": "Today's tape is working against the longer-term trend: SPY -0.16% and holding near the session low, with only 1 of 11 sectors green. More of the inputs lean negative than positive, so the backdrop reads as choppy and unsettled. Volume is under its 50-day norm, though that is ordinary for late December. It points to a slow tape rather than a warning sign.",
     "signals": [
       {
         "label": "Today's tape",
         "sub": "Session move + breadth",
-        "value": "-0.22%",
-        "read": "Firm",
-        "tone": "good"
+        "value": "-0.16%",
+        "read": "Weak",
+        "tone": "bad"
       },
       {
         "label": "Market trend",
         "sub": "SPY vs moving averages",
-        "value": "Above 50-day",
-        "read": "Uptrend",
-        "tone": "good"
+        "value": "Below 50-day",
+        "read": "Mixed trend",
+        "tone": "neutral"
       },
       {
         "label": "5-day momentum",
         "sub": "SPY one-week change",
-        "value": "+1.5%",
-        "read": "Strong",
+        "value": "+0.9%",
+        "read": "Firm",
         "tone": "good"
       },
       {
@@ -37,34 +37,34 @@
       {
         "label": "Volatility (VIX)",
         "sub": "Implied S&P volatility",
-        "value": "15.6",
+        "value": "15.4",
         "read": "Calm",
         "tone": "good"
       },
       {
         "label": "10-year yield",
         "sub": "Rate pressure on growth",
-        "value": "5.06%",
+        "value": "5.07%",
         "read": "Stable",
         "tone": "neutral"
       }
     ],
-    "updated": "2026-12-30T02:17:02.646737+00:00",
+    "updated": "2026-12-30T15:30:51.866486+00:00",
     "session": {
-      "change_pct": -0.22,
-      "from_open_pct": 0.28,
-      "range_pos": 0.876,
-      "sectors_green": null,
-      "sectors_total": null,
-      "live": false,
-      "detail": "-0.22% vs prior close \u00b7 at the highs (88% of range) \u00b7 last completed session"
+      "change_pct": -0.16,
+      "from_open_pct": -0.18,
+      "range_pos": 0.042,
+      "sectors_green": 1,
+      "sectors_total": 11,
+      "live": true,
+      "detail": "-0.16% vs prior close \u00b7 at the lows (4% of range) \u00b7 1/11 sectors green"
     },
     "participation": {
-      "ratio": 0.65,
+      "ratio": 0.651,
       "expected": null,
       "adjusted": null,
       "direction": "fading",
-      "drift_pct": -52.4,
+      "drift_pct": -52.3,
       "detail": "35M vs 54M avg"
     }
   }
