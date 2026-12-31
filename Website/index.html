@@ -615,7 +615,7 @@
   function cadenceCard(n) {
     if (!n) {
       return '<div class="pv-type">Top Cadence</div>' +
-        '<div class="pv-empty">Watchlist refreshes pre-market on weekdays.</div>' +
+        '<div class="pv-empty">Watchlist refreshes weekdays around 10:10am ET.</div>' +
         cta('View watchlist');
     }
     return '<div class="pv-type">Top Cadence</div>' +
@@ -637,7 +637,7 @@
   function coilCard(n) {
     if (!n) {
       return '<div class="pv-type">Top Coil</div>' +
-        '<div class="pv-empty">Setups refresh pre-market on weekdays.</div>' +
+        '<div class="pv-empty">Setups refresh weekdays around 10:35am ET.</div>' +
         cta('View setups');
     }
     return '<div class="pv-type">Top Coil</div>' +
@@ -683,7 +683,7 @@
       document.getElementById('preview-ts').textContent = 'unavailable';
     });
 
-  // Top Cadence (day) — cadence.json, refreshed pre-market daily
+  // Top Cadence (day) — cadence.json, refreshed weekdays ~10:10am ET
   cachedFetch(CADENCE_URL, 'il_cadence')
     .then(function (res) {
       var top = res.data && res.data.names && res.data.names[0];
@@ -692,11 +692,11 @@
     .catch(function () {
       document.getElementById('pc-cadence').innerHTML =
         '<div class="pv-type">Top Cadence</div>' +
-        '<div class="pv-empty">Watchlist refreshes pre-market on weekdays.</div>' +
+        '<div class="pv-empty">Watchlist refreshes weekdays around 10:10am ET.</div>' +
         cta('View watchlist');
     });
 
-  // Top Coil (swing) — coil.json from the Pattern Scanner, refreshed pre-market
+  // Top Coil (swing) — coil.json from the Pattern Scanner, refreshed weekdays ~10:35am ET
   cachedFetch(COIL_URL, 'il_coil')
     .then(function (res) {
       var top = res.data && res.data.coiled && res.data.coiled[0];
@@ -705,7 +705,7 @@
     .catch(function () {
       document.getElementById('pc-coil').innerHTML =
         '<div class="pv-type">Top Coil</div>' +
-        '<div class="pv-empty">Setups refresh pre-market on weekdays.</div>' +
+        '<div class="pv-empty">Setups refresh weekdays around 10:35am ET.</div>' +
         cta('View setups');
     });
 }());
@@ -859,7 +859,7 @@
     })
     .catch(function () {
       grid.innerHTML = '<div class="pv-empty" style="grid-column:1/-1">' +
-        'Board leaders unavailable. They refresh pre-market on weekdays.' +
+        'Board leaders unavailable. They refresh weekdays around 10:45am ET.' +
         '</div>';
     });
 }());

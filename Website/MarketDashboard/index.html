@@ -1889,7 +1889,7 @@ function loadCadence() {
     })
     .catch(() => {
       $('cadence-body').innerHTML =
-        '<div class="empty-state">Watchlist unavailable. The Cadence scan runs pre-market on weekdays.</div>';
+        '<div class="empty-state">Watchlist unavailable. The Cadence scan runs weekdays around 10:10am ET.</div>';
     });
 }
 
@@ -1948,7 +1948,7 @@ function syncCadencePills() {
 function renderCadence() {
   const el = $('cadence-body');
   if (!cadenceData.length) {
-    el.innerHTML = '<div class="empty-state">No watchlist yet. The Cadence scan runs pre-market on weekdays.</div>';
+    el.innerHTML = '<div class="empty-state">No watchlist yet. The Cadence scan runs weekdays around 10:10am ET.</div>';
     return;
   }
 

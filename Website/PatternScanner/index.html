@@ -698,7 +698,7 @@ function toggleSiteNav(btn) {
       </div>
       <div class="sidebar-stat">
         <span>Schedule</span>
-        <span class="sidebar-stat-val">Weekdays, pre-market</span>
+        <span class="sidebar-stat-val">Weekdays 10:35am ET</span>
       </div>
     </div>
 
@@ -738,7 +738,7 @@ function toggleSiteNav(btn) {
     <section class="scan-section" id="sec-leaders" style="display:none;">
       <div class="section-head">
         <div class="section-title">Market <span class="tt-accent">Leaders</span></div>
-        <div class="section-subtitle">The strongest trends that are still in a buyable spot: high relative strength, an orderly range, and price near support rather than stretched above it. Ranked by Leader Score.</div>
+        <div class="section-subtitle">The strongest trends still trading close to their 20-day average: high relative strength and an orderly range, without price stretched far above it. Ranked by Leader Score.</div>
         <div class="section-count" id="count-leaders">—</div>
       </div>
       <div class="setups-grid" id="grid-leaders"></div>
@@ -749,7 +749,7 @@ function toggleSiteNav(btn) {
       <div class="glossary-label">How to read this dashboard</div>
       <div class="glossary-intro">
         Two complementary swing lists, built entirely from daily price action across the liquid US market. News and social chatter play no part in either, and leveraged or inverse funds are excluded.
-        <strong>Coiled</strong> surfaces tight setups before they go. <strong>Leaders</strong> surfaces the strongest names that still offer a sensible entry. A name can earn a place on both.
+        <strong>Coiled</strong> surfaces uptrending stocks trading in a tight, narrow range. <strong>Leaders</strong> surfaces the strongest trends still close to their 20-day average. A name can earn a place on both.
       </div>
       <div class="glossary-grid">
         <div><strong style="color:var(--accent-dark);">Coil Score</strong> (0–100): trend stack (30) + relative strength (25) + range tightness (25) + volume dry-up (20). Higher = more wound-up.</div>
@@ -767,7 +767,7 @@ function toggleSiteNav(btn) {
         <div><strong>RS %ile:</strong> Relative strength: 3-month return ranked against the whole universe. 90+ = top decile.</div>
         <div><strong>10-day range:</strong> Width of the recent consolidation as a % of price. Tighter = more coiled.</div>
         <div><strong>Vol vs base:</strong> Recent 10-day volume against its 50-day average. Below 100% = volume drying up.</div>
-        <div><strong>vs 20-day:</strong> How far price sits above (or below) its 20-day average. Near zero = entry in range, not extended.</div>
+        <div><strong>vs 20-day:</strong> How far price sits above (or below) its 20-day average. Near zero = trading close to its average, not stretched.</div>
       </div>
     </div>
 
@@ -856,7 +856,7 @@ function toggleSiteNav(btn) {
       document.getElementById('loading').outerHTML =
         '<div class="empty-state"><div class="empty-icon">&#9888;</div>' +
         '<div class="empty-title">Could not load scan data</div>' +
-        '<div class="empty-sub">The scanner runs weekdays before the open.</div></div>';
+        '<div class="empty-sub">The scanner runs weekdays around 10:35am ET.</div></div>';
     });
 
   // ── Render both sections ─────────────────────────────────────────────────────
@@ -917,7 +917,7 @@ function toggleSiteNav(btn) {
     else if (s.band_pct < 12) out.push('Tightening range — ' + s.band_pct + '% over 10 days');
     if (s.contraction < 0.8)  out.push('Range contracting vs the base (VCP)');
     if (s.vol_ratio < 0.8)    out.push('Volume dried up to ' + Math.round(s.vol_ratio * 100) + '% of its base');
-    if (s.extension >= -3 && s.extension <= 6) out.push('Near the 20-day: entry in range');
+    if (s.extension >= -3 && s.extension <= 6) out.push('Near the 20-day average, not stretched');
     else if (s.extension > 12) out.push('Extended ' + s.extension + '% above the 20-day');
     if (s.ret63 >= 20)        out.push('Up ' + Math.round(s.ret63) + '% over the last 3 months');
     if (!out.length)          out.push('Constructive structure across the board');
