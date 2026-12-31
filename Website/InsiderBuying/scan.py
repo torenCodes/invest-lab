@@ -730,13 +730,12 @@ def run():
     enrichment = enrich_tickers(unique_tickers)
 
     # Every rule in the screen needs a price and a 52-week range. If the price
-    # source is refusing requests the board would come out thin or empty, so keep
-    # the last good file instead.
+    # source is refusing requests the board would come out thin or empty, so stop
+    # before writing: the last good file stays up and the run shows as failed.
     priced = sum(1 for e in enrichment.values() if e.get("current_price") and e.get("week52_high"))
     if priced < MIN_PRICED_SHARE * len(unique_tickers):
-        print(f"[scan.py] Only {priced} of {len(unique_tickers)} tickers priced — "
-              "keeping the previous results.")
-        return
+        raise SystemExit(f"[scan.py] Only {priced} of {len(unique_tickers)} tickers priced, "
+                         "keeping the previous results")
 
     nominees, standouts, tier_counts, screen = build_nominees(transactions, enrichment)
     recent_feed = transactions[:40]
