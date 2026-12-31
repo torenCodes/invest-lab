@@ -1,14 +1,19 @@
 """
 Underdogs — Standalone Scanner
-Identifies high-quality companies with temporarily beaten-up stocks.
-Writes results to data/results.json.
+Screens the S&P 500 for high-quality companies with temporarily beaten-up
+stocks. Writes TheMarathon/data/deep_value.json.
+
+Until Dec 31 2026 the universe was the top holdings of four ETFs. Yahoo returns
+only ten per fund, so the scan chose its 12 names from about 35 mega-caps.
 
 Run locally: python scan.py
 Invoked by GitHub Actions every weekday (9:45am ET).
 """
 
 import json
+import math
 import os
+import sys
 import time
 from datetime import datetime, timezone
 
@@ -16,7 +21,10 @@ try:
     import requests
     import yfinance as yf
 except ImportError:
-    raise SystemExit("Required packages missing. Run: pip install yfinance requests")
+    raise SystemExit("Required packages missing. Run: pip install -r requirements-scan.txt")
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
+from market_temperature_scan import _fetch_sp500_tickers, _json_safe  # noqa: E402
 
 # ── Config ────────────────────────────────────────────────────────────────────
 BASE_DIR       = os.path.dirname(os.path.abspath(__file__))
@@ -27,12 +35,14 @@ NEXT_SCAN_INFO = "Weekdays 9:45am ET"
 # Environment only — no committed fallback (see MarketDashboard/scan.py note).
 FINNHUB_KEY = os.environ.get("FINNHUB_KEY", "")
 
-ETF_UNIVERSE = [
-    {'symbol': 'QUAL', 'name': 'MSCI USA Quality Factor', 'provider': 'iShares', 'category': 'Quality'},
-    {'symbol': 'MOAT', 'name': 'Morningstar Wide Moat',   'provider': 'VanEck',  'category': 'Quality'},
-    {'symbol': 'COWZ', 'name': 'US Cash Cows 100',         'provider': 'Pacer',   'category': 'Cash Flow'},
-    {'symbol': 'QQQ',  'name': 'Nasdaq-100',               'provider': 'Invesco', 'category': 'Nasdaq Growth'},
-]
+# The S&P 500 lists both share classes of three companies. Keep one of each so
+# the same business cannot take two of the 12 places.
+SECOND_SHARE_CLASSES = {'GOOG', 'FOX', 'NWS'}
+
+# A list built from half the index would look normal on the page, so the scan
+# stops, and yesterday's list stays up, if this much of the data is missing.
+MIN_UNIVERSE = 450
+MIN_COVERAGE = 0.90
 
 # Sectors that use financial scoring path
 FINANCIAL_SECTORS = {'financial services', 'financials', 'finance', 'banks', 'insurance'}
@@ -43,81 +53,84 @@ MIN_BEATEN_UP_SCORE = 20
 TOP_N               = 12
 
 
-# ── ETF Holdings ──────────────────────────────────────────────────────────────
+# ── Universe ──────────────────────────────────────────────────────────────────
 
-def get_holdings(symbol):
-    """
-    Fetch top ETF holdings via yfinance.
-    Returns list of {'ticker', 'name', 'weight'} sorted by weight desc.
-    Weight is expressed as a percentage (e.g. 7.2 means 7.2%).
-    """
-    try:
-        t = yf.Ticker(symbol)
+def fetch_universe():
+    """S&P 500 tickers, one share class per company."""
+    tickers = [t for t in _fetch_sp500_tickers() if t not in SECOND_SHARE_CLASSES]
+    if len(tickers) < MIN_UNIVERSE:
+        raise SystemExit(f"[scan.py] Only {len(tickers)} S&P 500 tickers found, stopping")
+    return tickers
 
-        # Primary: funds_data.top_holdings (yfinance >= 0.2.x)
+
+def fetch_prices(tickers):
+    """{ticker: one year of daily bars}, downloaded in bulk.
+
+    A handful of the 500 fail on most runs for no lasting reason, so whatever is
+    missing gets a second try."""
+    prices = {}
+    for attempt in range(2):
+        missing = [t for t in tickers if t not in prices]
+        if not missing:
+            break
+        if attempt:
+            print(f"[scan.py] Retrying {len(missing)} without prices...")
+            time.sleep(5)
+        data = yf.download(missing, period='1y', auto_adjust=True, group_by='ticker',
+                           progress=False, threads=True)
+        found = set(data.columns.get_level_values(0))
+        for t in missing:
+            if t in found:
+                bars = data[t].dropna(subset=['Close'])
+                if len(bars) >= 50:
+                    prices[t] = bars
+    if len(prices) < MIN_COVERAGE * len(tickers):
+        raise SystemExit(f"[scan.py] Prices for only {len(prices)} of {len(tickers)}, stopping")
+    return prices
+
+
+def fetch_info(ticker_sym):
+    """Company fundamentals, or None after three tries. The waits are long
+    enough for Yahoo's rate limit to ease."""
+    for wait in (10, 30, 0):
         try:
-            fd = t.funds_data
-            if fd is not None:
-                df = fd.top_holdings
-                if df is not None and not df.empty:
-                    result = []
-                    for idx, row in df.iterrows():
-                        # yfinance column is 'Holding Percent' (decimal); also
-                        # accept legacy camelCase key in case API changes again
-                        raw = row.get('Holding Percent', row.get('holdingPercent', 0))
-                        try:
-                            pct = float(raw) * 100
-                        except (TypeError, ValueError):
-                            continue
-                        sym = str(idx).strip()
-                        if not sym or len(sym) > 6:
-                            continue
-                        result.append({
-                            'ticker': sym,
-                            'name':   str(row.get('Name', row.get('holdingName', sym))).strip(),
-                            'weight': round(pct, 2),
-                        })
-                    if result:
-                        return sorted(result, key=lambda x: x['weight'], reverse=True)[:60]
+            info = yf.Ticker(ticker_sym).info
+            if info and info.get('marketCap'):
+                return info
+            problem = "no market cap"
         except Exception as e:
-            print(f"  [{symbol}] funds_data err: {e}")
+            problem = str(e)[:80]
+        time.sleep(wait)
+    print(f"  [{ticker_sym}] info err: {problem}")
+    return None
 
-        # Fallback: info dict
-        try:
-            info     = t.info
-            raw_list = info.get('holdings', [])
-            if raw_list:
-                result = []
-                for h in raw_list[:60]:
-                    raw = h.get('holdingPercent', 0)
-                    try:
-                        pct = float(raw) * 100
-                    except (TypeError, ValueError):
-                        continue
-                    sym = str(h.get('symbol', '')).strip()
-                    if not sym:
-                        continue
-                    result.append({
-                        'ticker': sym,
-                        'name':   str(h.get('holdingName', sym)).strip(),
-                        'weight': round(pct, 2),
-                    })
-                if result:
-                    return sorted(result, key=lambda x: x['weight'], reverse=True)
-        except Exception as e:
-            print(f"  [{symbol}] info fallback err: {e}")
 
-        return []
-
-    except Exception as e:
-        print(f"[{symbol}] get_holdings outer err: {e}")
-        return []
+def fetch_fundamentals(tickers):
+    """{ticker: info}, one request at a time. Four at once got refused by Yahoo
+    in testing; the Insider scan reads about 390 a day at this pace."""
+    infos, failed = {}, 0
+    for i, t in enumerate(tickers, 1):
+        info = fetch_info(t)
+        if info:
+            infos[t] = info
+        else:
+            failed += 1
+            if failed > (1 - MIN_COVERAGE) * len(tickers):
+                raise SystemExit(f"[scan.py] {failed} of the first {i} companies have no "
+                                 f"fundamentals, stopping")
+        if i % 50 == 0:
+            print(f"  Progress: {i}/{len(tickers)}...")
+        time.sleep(0.5)
+    return infos
 
 
 # ── Quality Scoring ───────────────────────────────────────────────────────────
 
-def score_quality(info, etf_count):
-    """Standard quality score for non-financial companies (0-100)."""
+def score_quality(info):
+    """Standard quality score for non-financial companies (0-85).
+
+    The other 15 points used to reward ETF membership. With only each fund's top
+    ten visible, that scored size rather than quality."""
     pts = 0
 
     # Gross margin (20 pts)
@@ -158,16 +171,11 @@ def score_quality(info, etf_count):
         if de < 50:    pts += 8   # < 0.5×
         elif de < 150: pts += 4   # < 1.5×
 
-    # ETF consensus (15 pts)
-    if etf_count >= 3:   pts += 15
-    elif etf_count == 2: pts += 10
-    elif etf_count == 1: pts += 5
-
     return min(pts, 100)
 
 
-def score_quality_financial(info, etf_count):
-    """Quality score for financial-sector companies — ROE-primary path (0-100)."""
+def score_quality_financial(info):
+    """Quality score for financial-sector companies — ROE-primary path (0-90)."""
     pts = 0
 
     # ROE — primary signal for financials (30 pts)
@@ -201,11 +209,6 @@ def score_quality_financial(info, etf_count):
     if fcf is not None and fcf > 0:
         pts += 5
 
-    # ETF consensus (10 pts)
-    if etf_count >= 3:   pts += 10
-    elif etf_count == 2: pts += 7
-    elif etf_count == 1: pts += 3
-
     return min(pts, 100)
 
 
@@ -235,19 +238,15 @@ def calc_rsi(closes, period=14):
         return None
 
 
-def score_beaten_up(ticker_sym):
+def score_beaten_up(ticker_sym, hist):
     """
-    Fetch 1-year price history and compute beaten-up score (0-100).
+    Compute beaten-up score (0-100) from one year of daily bars.
     Returns (score, signals_dict) with raw values for the frontend.
     """
     pts     = 0
     signals = {}
 
     try:
-        hist = yf.Ticker(ticker_sym).history(period='1y', auto_adjust=True)
-        if hist.empty:
-            return 0, signals
-
         closes  = list(hist['Close'])
         current = closes[-1]
 
@@ -327,6 +326,9 @@ def get_finnhub_earnings_surprise(ticker_sym):
             f"?symbol={ticker_sym}&limit=4&token={FINNHUB_KEY}"
         )
         r = requests.get(url, timeout=10)
+        if r.status_code == 429:          # free tier: 60 calls a minute
+            time.sleep(20)
+            r = requests.get(url, timeout=10)
         if r.status_code != 200:
             return None
         data = r.json()
@@ -342,9 +344,10 @@ def get_finnhub_earnings_surprise(ticker_sym):
         return None
 
 
-def score_recovery_bonus(ticker_sym, insider_tickers):
+def score_recovery_bonus(ticker_sym, insider_tickers, hist, surprise):
     """
-    Compute recovery bonus (0-30, capped).
+    Compute recovery bonus (0-30, capped). `surprise` is the latest earnings
+    surprise in percent, or None.
     Returns (bonus_pts, signals_list).
     """
     pts     = 0
@@ -356,24 +359,16 @@ def score_recovery_bonus(ticker_sym, insider_tickers):
         signals.append('Insider buying detected')
 
     # Finnhub earnings surprise (10 pts)
-    surprise = get_finnhub_earnings_surprise(ticker_sym)
     if surprise is not None and surprise > 0:
         pts += 10
         signals.append(f'Earnings beat +{surprise}%')
 
-    # Price stabilization: 30-day range < 10% of low (5 pts)
-    try:
-        hist = yf.Ticker(ticker_sym).history(period='1mo', auto_adjust=True)
-        if not hist.empty and len(hist) >= 15:
-            lo = float(hist['Low'].min())
-            hi = float(hist['High'].max())
-            if lo > 0:
-                range_pct = (hi - lo) / lo * 100
-                if range_pct < 10:
-                    pts += 5
-                    signals.append('Price stabilizing')
-    except Exception:
-        pass
+    # Price stabilization: one-month range < 10% of low (5 pts)
+    month = hist.tail(21)
+    lo, hi = float(month['Low'].min()), float(month['High'].max())
+    if lo > 0 and (hi - lo) / lo * 100 < 10:
+        pts += 5
+        signals.append('Price stabilizing')
 
     return min(pts, 30), signals
 
@@ -387,157 +382,118 @@ def composite_score(quality, beaten_up, recovery):
 
 # ── Main ──────────────────────────────────────────────────────────────────────
 
+def build_candidate(t_sym, info, hist):
+    """Score one company before its earnings check. None if it does not qualify."""
+    price  = info.get('currentPrice') or info.get('regularMarketPrice')
+    sector = info.get('sector', '') or ''
+    if not price or price <= 0:
+        return None
+
+    is_financial = sector.lower() in FINANCIAL_SECTORS
+    q_score = score_quality_financial(info) if is_financial else score_quality(info)
+    b_score, b_signals = score_beaten_up(t_sym, hist)
+    if q_score < MIN_QUALITY_SCORE or b_score < MIN_BEATEN_UP_SCORE:
+        return None
+
+    # Build human-readable signal strings for display
+    quality_signals = []
+    roe = info.get('returnOnEquity')
+    if is_financial:
+        if roe is not None:
+            quality_signals.append(f'ROE {round(roe * 100, 1)}%')
+        pb = info.get('priceToBook')
+        if pb is not None:
+            quality_signals.append(f'P/B {round(pb, 1)}×')
+    else:
+        gm = info.get('grossMargins')
+        if gm is not None:
+            quality_signals.append(f'Gross margin {round(gm * 100, 0):.0f}%')
+        if roe is not None:
+            quality_signals.append(f'ROE {round(roe * 100, 1)}%')
+    rg = info.get('revenueGrowth')
+    if rg is not None:
+        quality_signals.append(f'Rev growth {rg * 100:+.1f}%')
+
+    beaten_signals = []
+    if b_signals.get('drawdown_pct') is not None:
+        beaten_signals.append(f"{b_signals['drawdown_pct']}% off 52w high")
+    if b_signals.get('change_1y_pct') is not None:
+        beaten_signals.append(f"12-month {b_signals['change_1y_pct']:+.1f}%")
+    if b_signals.get('rsi') is not None:
+        beaten_signals.append(f"RSI {b_signals['rsi']}")
+
+    return {
+        'ticker':           t_sym,
+        'name':             info.get('longName') or info.get('shortName') or t_sym,
+        'sector':           sector,
+        'industry':         info.get('industry', ''),
+        'price':            round(float(price), 2),
+        'market_cap':       info.get('marketCap'),
+        'pe':               info.get('trailingPE'),
+        'pb':               info.get('priceToBook'),
+        'roe':              roe,
+        'gross_margin':     info.get('grossMargins'),
+        'revenue_growth':   rg,
+        'is_financial':     is_financial,
+        'quality_score':    q_score,
+        'beaten_up_score':  b_score,
+        'quality_signals':  quality_signals,
+        'beaten_signals':   beaten_signals,
+        'rsi':              b_signals.get('rsi'),
+        'drawdown_pct':     b_signals.get('drawdown_pct'),
+        'change_1y_pct':    b_signals.get('change_1y_pct'),
+        'high_52w':         b_signals.get('high_52w'),
+    }
+
+
+def add_recovery(candidates, insider_tickers, prices):
+    """Fill in the recovery bonus and composite, best prospects first.
+
+    Finnhub allows 60 calls a minute, so earnings are only looked up while a beat
+    (10 points) could still lift a company into the top 12. Every company that
+    could make the list is checked, so the 12 come out the same as checking all.
+    """
+    def apply(c, surprise):
+        c['recovery_bonus'], c['recovery_signals'] = score_recovery_bonus(
+            c['ticker'], insider_tickers, prices[c['ticker']], surprise)
+        c['composite_score'] = composite_score(
+            c['quality_score'], c['beaten_up_score'], c['recovery_bonus'])
+
+    for c in candidates:
+        apply(c, None)
+    candidates.sort(key=lambda c: c['composite_score'], reverse=True)
+
+    checked = 0
+    for i, c in enumerate(candidates):
+        cutoff = sorted((x['composite_score'] for x in candidates[:i]), reverse=True)[:TOP_N]
+        if len(cutoff) == TOP_N and c['composite_score'] + 10 < cutoff[-1]:
+            break
+        apply(c, get_finnhub_earnings_surprise(c['ticker']))
+        checked += 1
+        time.sleep(1.05)
+    print(f"[scan.py] Checked earnings for {checked} of {len(candidates)}")
+
+
 def run():
     print("[scan.py] Starting Underdogs scan...")
     start = datetime.now(timezone.utc)
 
-    # Step 1: Collect ETF holdings universe
-    print("[scan.py] Fetching ETF holdings...")
-    stock_map = {}  # ticker -> {name, etf_count, total_weight, etfs_holding}
-
-    for etf in ETF_UNIVERSE:
-        sym = etf['symbol']
-        print(f"  Fetching {sym}...")
-        holdings = get_holdings(sym)
-        print(f"  {sym}: {len(holdings)} holdings")
-
-        for h in holdings:
-            t_sym = h['ticker']
-            # Skip non-standard symbols
-            if not t_sym or len(t_sym) > 6 or not t_sym.replace('-', '').replace('.', '').isalpha():
-                continue
-            if t_sym not in stock_map:
-                stock_map[t_sym] = {
-                    'ticker':       t_sym,
-                    'name':         h['name'],
-                    'etf_count':    0,
-                    'total_weight': 0.0,
-                    'etfs_holding': [],
-                }
-            stock_map[t_sym]['etf_count']   += 1
-            stock_map[t_sym]['total_weight']  = round(stock_map[t_sym]['total_weight'] + h['weight'], 2)
-            stock_map[t_sym]['etfs_holding'].append({
-                'symbol':   sym,
-                'provider': etf['provider'],
-                'weight':   h['weight'],
-            })
-
-        time.sleep(1.5)
-
-    total_tickers = len(stock_map)
-    print(f"[scan.py] Universe: {total_tickers} unique tickers across {len(ETF_UNIVERSE)} ETFs")
+    # Step 1: S&P 500 and a year of prices
+    universe = fetch_universe()
+    prices   = fetch_prices(universe)
+    print(f"[scan.py] Universe: {len(universe)} S&P 500 companies, {len(prices)} with prices")
 
     # Step 2: Load insider tickers for recovery bonus
     print("[scan.py] Loading insider buying data...")
     insider_tickers = load_insider_tickers()
 
-    # Step 3: Score all candidates
-    print("[scan.py] Scoring candidates (quality + beaten-up + recovery)...")
-    candidates = []
+    # Step 3: Fundamentals, only for stocks that are down enough to qualify
+    beaten = [t for t in prices if score_beaten_up(t, prices[t])[0] >= MIN_BEATEN_UP_SCORE]
+    print(f"[scan.py] {len(beaten)} beaten up, fetching fundamentals...")
+    infos  = fetch_fundamentals(beaten)
 
-    for i, (t_sym, entry) in enumerate(stock_map.items()):
-        if (i + 1) % 25 == 0:
-            print(f"  Progress: {i+1}/{total_tickers}...")
-        try:
-            ticker_obj = yf.Ticker(t_sym)
-            info       = ticker_obj.info
-
-            price  = info.get('currentPrice') or info.get('regularMarketPrice')
-            mktcap = info.get('marketCap')
-
-            # Skip if no price / market cap
-            if not price or price <= 0 or not mktcap:
-                continue
-
-            # Sector-aware quality scoring
-            sector       = info.get('sector', '') or ''
-            is_financial = sector.lower() in FINANCIAL_SECTORS
-
-            q_score = (
-                score_quality_financial(info, entry['etf_count'])
-                if is_financial
-                else score_quality(info, entry['etf_count'])
-            )
-
-            if q_score < MIN_QUALITY_SCORE:
-                continue
-
-            # Beaten-up score
-            b_score, b_signals = score_beaten_up(t_sym)
-
-            if b_score < MIN_BEATEN_UP_SCORE:
-                continue
-
-            # Recovery bonus
-            r_bonus, r_signals = score_recovery_bonus(t_sym, insider_tickers)
-            time.sleep(0.3)  # Finnhub rate limit buffer
-
-            c_score = composite_score(q_score, b_score, r_bonus)
-
-            # Build human-readable signal strings for display
-            quality_signals = []
-            if is_financial:
-                roe = info.get('returnOnEquity')
-                if roe is not None:
-                    quality_signals.append(f'ROE {round(roe * 100, 1)}%')
-                pb = info.get('priceToBook')
-                if pb is not None:
-                    quality_signals.append(f'P/B {round(pb, 1)}×')
-            else:
-                gm = info.get('grossMargins')
-                if gm is not None:
-                    quality_signals.append(f'Gross margin {round(gm * 100, 0):.0f}%')
-                roe = info.get('returnOnEquity')
-                if roe is not None:
-                    quality_signals.append(f'ROE {round(roe * 100, 1)}%')
-            rg = info.get('revenueGrowth')
-            if rg is not None:
-                quality_signals.append(f'Rev growth {rg * 100:+.1f}%')
-
-            beaten_signals = []
-            dp = b_signals.get('drawdown_pct')
-            if dp is not None:
-                beaten_signals.append(f'{dp}% off 52w high')
-            yp = b_signals.get('change_1y_pct')
-            if yp is not None:
-                beaten_signals.append(f'12-month {yp:+.1f}%')
-            rsi_val = b_signals.get('rsi')
-            if rsi_val is not None:
-                beaten_signals.append(f'RSI {rsi_val}')
-
-            candidates.append({
-                'ticker':           t_sym,
-                'name':             info.get('longName') or info.get('shortName') or entry['name'],
-                'sector':           sector,
-                'industry':         info.get('industry', ''),
-                'price':            round(float(price), 2),
-                'market_cap':       mktcap,
-                'pe':               info.get('trailingPE'),
-                'pb':               info.get('priceToBook'),
-                'roe':              info.get('returnOnEquity'),
-                'gross_margin':     info.get('grossMargins'),
-                'revenue_growth':   info.get('revenueGrowth'),
-                'is_financial':     is_financial,
-                'quality_score':    q_score,
-                'beaten_up_score':  b_score,
-                'recovery_bonus':   r_bonus,
-                'composite_score':  c_score,
-                'quality_signals':  quality_signals,
-                'beaten_signals':   beaten_signals,
-                'recovery_signals': r_signals,
-                'rsi':              b_signals.get('rsi'),
-                'drawdown_pct':     b_signals.get('drawdown_pct'),
-                'change_1y_pct':    b_signals.get('change_1y_pct'),
-                'high_52w':         b_signals.get('high_52w'),
-                'etf_count':        entry['etf_count'],
-                'total_weight':     entry['total_weight'],
-                'etfs_holding':     entry['etfs_holding'],
-            })
-
-        except Exception as e:
-            print(f"  [{t_sym}] scoring err: {e}")
-
-        time.sleep(0.5)
+    candidates = [c for c in (build_candidate(t, i, prices[t]) for t, i in infos.items()) if c]
+    add_recovery(candidates, insider_tickers, prices)
 
     # Step 4: Rank by composite score, take top N
     candidates.sort(key=lambda x: x['composite_score'], reverse=True)
@@ -552,15 +508,18 @@ def run():
         'next_scan_info': NEXT_SCAN_INFO,
         'nominees':      top,
         'meta': {
-            'etfs_scanned':         len(ETF_UNIVERSE),
-            'total_tickers_found':  total_tickers,
+            'universe':             'S&P 500',
+            'total_tickers_found':  len(universe),
             'candidates_qualified': len(candidates),
         },
     }
 
     os.makedirs(os.path.dirname(OUTPUT_FILE), exist_ok=True)
+    # Serialize first: browsers reject a bare NaN, and a failed write must not
+    # leave half a file behind.
+    text = json.dumps(_json_safe(results), indent=2, default=str, allow_nan=False)
     with open(OUTPUT_FILE, 'w') as f:
-        json.dump(results, f, indent=2, default=str)
+        f.write(text)
 
     elapsed = (datetime.now(timezone.utc) - start).seconds
     print(f"[scan.py] Done in {elapsed}s — {len(top)} nominees written to {OUTPUT_FILE}")

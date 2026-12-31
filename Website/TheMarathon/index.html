@@ -968,7 +968,7 @@ function toggleSiteNav(btn) {
       <div class="sidebar-label">About</div>
       <div class="sidebar-note">
         <strong>Tried and True</strong> surfaces stocks held with conviction across multiple top growth ETFs. Breadth of agreement matters most.<br><br>
-        <strong>The Underdogs</strong> finds quality companies whose stock prices have been beaten down, with signals of potential recovery.
+        <strong>The Underdogs</strong> screens the S&amp;P 500 for quality companies whose stock prices have been beaten down, with signals of potential recovery.
       </div>
     </div>
 
@@ -1220,7 +1220,6 @@ function renderDeepValueCards(items) {
     else { grade = 'Watch'; gradeClass = 'grade-w'; badgeClass = 'badge-grade-w'; }
 
     var badges = '<span class="badge ' + badgeClass + '">Grade ' + grade + '</span>';
-    if (s.etf_count > 0) badges += '<span class="badge badge-etf">' + s.etf_count + ' ETF' + (s.etf_count > 1 ? 's' : '') + '</span>';
     if (s.is_financial) badges += '<span class="badge badge-financial">Financial</span>';
     badges += '<span class="badge badge-sector">' + esc(s.sector) + '</span>';
 
@@ -1241,14 +1240,6 @@ function renderDeepValueCards(items) {
     (s.quality_signals || []).forEach(function(sig) { allSignals += '<li class="signal-item"><span class="signal-dot quality"></span>' + esc(sig) + '</li>'; });
     (s.beaten_signals || []).forEach(function(sig) { allSignals += '<li class="signal-item"><span class="signal-dot beaten"></span>' + esc(sig) + '</li>'; });
     (s.recovery_signals || []).forEach(function(sig) { allSignals += '<li class="signal-item"><span class="signal-dot recover"></span>' + esc(sig) + '</li>'; });
-
-    var etfDetail = '';
-    if (s.etfs_holding && s.etfs_holding.length) {
-      etfDetail = '<div class="detail-etfs"><div class="detail-etfs-title">ETF Holdings</div>' +
-        s.etfs_holding.map(function(e) {
-          return '<div class="detail-etf-row"><span><span class="detail-etf-sym">' + esc(e.symbol) + '</span> <span class="detail-etf-provider">' + esc(e.provider) + '</span></span><span class="detail-etf-weight">' + Number(e.weight).toFixed(2) + '%</span></div>';
-        }).join('') + '</div>';
-    }
 
     return '<div class="stock-card ' + gradeClass + '" onclick="toggleCard(\'' + detailId + '\')">' +
       '<div class="card-top">' +
@@ -1299,7 +1290,6 @@ function renderDeepValueCards(items) {
           '<div style="font-size:0.62rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink-3);margin-bottom:6px">All Signals</div>' +
           '<ul class="signal-list">' + allSignals + '</ul>' +
         '</div>' +
-        etfDetail +
       '</div>' +
     '</div>';
   }).join('') + '</div>';
@@ -1414,7 +1404,7 @@ var LEGEND_DEEPVALUE =
     '<div class="legend-title">Understanding the Results</div>' +
     '<div class="legend-grid">' +
       '<div class="legend-section" style="margin-top:0;padding-top:0;border-top:none">The Underdog Factor</div>' +
-      '<div class="legend-item"><strong>Quality Score (0-100)</strong> &mdash; Fundamental business strength: gross margin, operating margin, ROE, revenue growth, free cash flow, debt levels, and ETF consensus.</div>' +
+      '<div class="legend-item"><strong>Quality Score (0-100)</strong> &mdash; Fundamental business strength: gross margin, operating margin, ROE, revenue growth, free cash flow, and debt levels.</div>' +
       '<div class="legend-item"><strong>Beaten-Up Score (0-100)</strong> &mdash; How far the stock has fallen: 52-week drawdown, 12-month loss, RSI oversold reading, and price below 200-day moving average.</div>' +
       '<div class="legend-item"><strong>Recovery Bonus (0-30)</strong> &mdash; Catalysts suggesting a rebound: insider buying, recent earnings beats, and price stabilization.</div>' +
       '<div class="legend-item"><strong>Composite Score</strong> &mdash; Quality &times; 45% + Beaten-Up &times; 40% + Recovery Bonus. The best underdogs score high on both quality AND beaten-up.</div>' +
