@@ -395,7 +395,7 @@
       </div>
 
       <p class="track-record-footnote" style="margin-top:1.5rem;">
-        Each board is graded on the clock it's built for. A Top Day Trade runs from the price when it was flagged to that day's close, or the next day's if it was flagged after the bell. Pattern Scanner setups get 20 trading days. Underdogs, Tried &amp; True and Insider Buying get 60, about three months. The S&amp;P 500 is measured over the same days. <strong>Typical pick</strong> is the median, so one huge winner can't carry a board. Insider Buying is split at its August 2026 rebuild, so the new model is judged on its own picks. Every result is recorded once and never revised, so older entries show how a pick did then, not where it trades today. Rows with fewer than 15 results are marked early. Past performance doesn't predict future results, and none of this is investment advice.
+        Each board is graded on the clock it's built for. A Top Day Trade runs from the price when it was flagged to that day's close, or the next day's if it was flagged after the bell. Pattern Scanner setups get 20 trading days. Underdogs, Tried &amp; True and Insider Buying get 60, about three months. The S&amp;P 500 is measured over the same days. <strong>Typical pick</strong> is the median, so one huge winner can't carry a board. The table counts picks from the past 12 months. Methods improve over time, and each pick is graded as it was made that day. Every result is recorded once and never revised, so older entries show how a pick did then, not where it trades today. Rows with fewer than 15 results are marked early. Past performance doesn't predict future results, and none of this is investment advice.
       </p>
 
     </div>
@@ -876,10 +876,9 @@
 // stays out of the public record.
 (function () {
   var ARCHIVE_URL = '/movers-shakers/data/nominees_archive.json';
-  var INSIDER_REBUILD = '2026-08-20';   // conviction model rebuilt from backtest evidence
-  var MIN_SAMPLE = 15;                  // below this a row is marked early
-
-  function isInsider(n) { return n.source_key === 'insider'; }
+  var MIN_SAMPLE = 15;      // below this a row is marked early
+  var WINDOW_MONTHS = 12;   // rows count picks flagged in this span, so old ones age out.
+                            // One row per board: model changes never split a record.
   var BOARDS = [
     { name: 'Movers &amp; Shakers', sub: 'Top Day Trade', clock: 'That day’s close', sessions: 1,
       key: 'movers', test: function (n) { return n.source_key === 'movers'; } },
@@ -889,10 +888,8 @@
       key: 'underdogs', test: function (n) { return n.source_key === 'underdogs'; } },
     { name: 'Tried &amp; True', sub: 'The Marathon · ETF consensus', clock: '60 trading days', sessions: 60,
       key: 'tried-true', test: function (n) { return n.source_key === 'tried-true'; } },
-    { name: 'Insider Buying', sub: 'Current model, since Aug 20, 2026', clock: '60 trading days', sessions: 60,
-      key: 'insider', test: function (n) { return isInsider(n) && n.date_flagged >= INSIDER_REBUILD; } },
-    { name: 'Insider Buying', sub: 'Earlier model, before Aug 20, 2026', clock: '60 trading days', sessions: 60,
-      key: 'insider', test: function (n) { return isInsider(n) && n.date_flagged < INSIDER_REBUILD; } }
+    { name: 'Insider Buying', sub: 'Top corporate purchase', clock: '60 trading days', sessions: 60,
+      key: 'insider', test: function (n) { return n.source_key === 'insider'; } }
   ];
   var SHORT_NAME  = { 'movers': 'Movers', 'patterns': 'Patterns', 'underdogs': 'Underdogs',
                       'tried-true': 'Tried &amp; True', 'insider': 'Insider' };
@@ -942,16 +939,21 @@
     return 'First results due ' + part + '-' + d.toLocaleDateString('en-US', { month: 'long', timeZone: 'UTC' });
   }
 
-  function renderScorecard(all) {
+  function windowStart() {
+    var d = new Date();
+    d.setUTCMonth(d.getUTCMonth() - WINDOW_MONTHS);
+    return d.toISOString().slice(0, 10);
+  }
+
+  function renderScorecard(everything) {
+    var from = windowStart();
+    var all = everything.filter(function (n) { return n.date_flagged >= from; });
     var rowsEl = document.getElementById('bsc-rows');
     var sumEl  = document.getElementById('bsc-summary');
     var graded = all.filter(isGraded);
     var waiting = all.filter(function (n) { return !isGraded(n) && !n.graded_unavailable; });
-    var first = all.map(function (n) { return n.date_flagged; }).sort()[0];
-    var since = first ? new Date(first + 'T12:00:00Z').toLocaleDateString('en-US',
-                  { month: 'long', year: 'numeric', timeZone: 'UTC' }) : '';
     sumEl.textContent = graded.length
-      ? all.length + ' top picks logged since ' + since + ' · ' + graded.length +
+      ? all.length + ' top picks logged in the past ' + WINDOW_MONTHS + ' months · ' + graded.length +
         ' graded · ' + waiting.length + ' still inside their clock'
       : 'Grading in progress. Results appear after the next outcomes run.';
 

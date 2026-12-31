@@ -189,8 +189,8 @@ Two supporting stories, both real and both safe to tell:
   scheduled job grades it *once*, on its own board's clock (a day trade at that day's close, a
   swing setup after 20 trading sessions, the long-term boards after 60), next to the S&P 500
   over the same sessions, as a fixed snapshot never revisited or quietly revised. The homepage
-  shows a scorecard per board and no pooled number, using medians, with Insider Buying split at
-  its model rebuild. Since Sep 2026 it is fair to say the lab grades each board on the question
+  shows a scorecard per board and no pooled number, using medians, over the past 12 months of
+  picks. Model changes never split a record. Since Sep 2026 it is fair to say the lab grades each board on the question
   that board asks; the headline results are modest and mostly trail the index, and the site
   shows that plainly.
 - **Unproven signals stay out of the published numbers.** A chatter-velocity experiment is
