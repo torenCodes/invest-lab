@@ -63,17 +63,27 @@ def _write_json(path, payload):
     with open(path, "w") as f:
         f.write(text)
 
-# Dashboard "families" for cross-source dedup, so two lenses from the same
-# dashboard (Pattern Scanner's coil + leaders, Insider's cluster + csuite)
-# don't double-count toward the "surfaced by N dashboards" tally.
+# Which dashboard each list belongs to. Two lists from one dashboard count as one
+# in the "surfaced by N dashboards" tally. The Marathon's two were counted apart
+# until Dec 31 2026: that made up 77% of all "2 dashboards" labels and put NVDA,
+# MSFT or AVGO on top most days.
 DASHBOARD_FAMILY = {
     "movers_day":      "movers",
-    "tried_true":      "tried_true",
-    "underdogs":       "underdogs",
+    "tried_true":      "marathon",
+    "underdogs":       "marathon",
     "insider":         "insider",
     "patterns_coil":   "patterns",
     "patterns_leader": "patterns",
 }
+# Whose turn a name uses when the 15 seats are shared out. Same as above, except
+# that Tried & True and Underdogs each keep a turn: they look for opposite things,
+# and sharing one left Underdogs about one name a day.
+SEAT = {**DASHBOARD_FAMILY, "tried_true": "tried_true", "underdogs": "underdogs"}
+
+
+def dashboards_of(tags):
+    """The distinct dashboards behind a name's tags."""
+    return {DASHBOARD_FAMILY.get(t.get("source_key"), t.get("source_key")) for t in tags or []}
 
 # ── Source ingestion ──────────────────────────────────────────────────────────
 
@@ -197,17 +207,19 @@ def rank_and_select(surface):
 
       Tier 1 — names surfaced by 2+ distinct dashboards, the highest-conviction
                all-stars, sorted by dashboard count then best score.
-      Tier 2 — single-dashboard names, filled round-robin across dashboards so
-               every dashboard earns a seat before any dashboard gets a second.
+      Tier 2 — single-dashboard names, filled round-robin across the lists in
+               SEAT so each earns a seat before any gets a second.
+
+    This only chooses the 15. order_for_page() decides how they are shown.
     """
     rows = []
     for ticker, tags in surface.items():
-        families  = {DASHBOARD_FAMILY.get(t["source_key"], t["source_key"]) for t in tags}
-        max_score = max((t.get("score", 0) for t in tags), default=0)
+        best      = max(tags, key=lambda t: t.get("score") or 0)
+        max_score = best.get("score") or 0
         rows.append({
             "ticker":     ticker,
-            "families":   families,
-            "n_dash":     len(families),
+            "seat":       SEAT.get(best["source_key"], best["source_key"]),
+            "n_dash":     len(dashboards_of(tags)),
             "max_score":  max_score,
             "tags":       tags,
         })
@@ -215,11 +227,11 @@ def rank_and_select(surface):
     multi = sorted([r for r in rows if r["n_dash"] >= 2],
                    key=lambda r: (-r["n_dash"], -r["max_score"]))
 
-    # Bucket single-dashboard names by their one family, best score first.
+    # Bucket single-dashboard names by seat, best score first.
     buckets = defaultdict(list)
     for r in rows:
         if r["n_dash"] == 1:
-            buckets[next(iter(r["families"]))].append(r)
+            buckets[r["seat"]].append(r)
     for fam in buckets:
         buckets[fam].sort(key=lambda r: -r["max_score"])
 
@@ -236,6 +248,15 @@ def rank_and_select(surface):
                     break
 
     return selected[:TARGET_COUNT]
+
+
+def order_for_page(analyses):
+    """Names on more than one dashboard first, then by The Analyst's own verdict
+    score. The order used to follow the source boards' raw scores, and Tried &
+    True's #1 always scores 100, so it would lead on any day without a
+    cross-dashboard name."""
+    return sorted(analyses, key=lambda a: (-len(dashboards_of(a.get("cross_dashboard_tags"))),
+                                           -(a["score"] if a.get("score") is not None else -999)))
 
 
 # ── Per-ticker analysis ───────────────────────────────────────────────────────
@@ -323,14 +344,17 @@ def build_homepage_leaders(analyses):
 
     top = next((a for a in analyses if not a.get("error")), None)
     if top:
-        fams  = {t.get("source_key", "").split("_")[0] for t in (top.get("cross_dashboard_tags") or [])}
-        n     = len(fams)
+        tags  = top.get("cross_dashboard_tags") or []
+        n     = len(dashboards_of(tags))
+        lists = sorted({t.get("label") for t in tags if t.get("label")})
+        # One dashboard: name it, or The Marathon when the name is on both its lists.
+        where = f"{n} dashboards" if n > 1 else lists[0] if len(lists) == 1 else "The Marathon"
         leaders["analyst"] = {
             "board":  "The Analyst",
             "ticker": top.get("ticker"),
             "name":   top.get("company") or top.get("ticker"),
             "badge":  top.get("verdict") or "—",
-            "line1":  f"Surfaced by {n} dashboard" + ("s" if n != 1 else ""),
+            "line1":  f"Surfaced by {where}",
             "line2":  (f"Verdict score {_num(top.get('score'))}" if top.get("score") is not None else "Top all-star pick"),
             "href":   "/analyst/?ticker=" + str(top.get("ticker") or ""),
         }
@@ -367,7 +391,7 @@ def run():
     if failed:
         print(f"[analyst-scan] Dropping {len(failed)} card(s) that failed to "
               f"analyze: {', '.join(a['ticker'] for a in failed)}")
-    analyses = [a for a in analyses if not a.get("error")]
+    analyses = order_for_page([a for a in analyses if not a.get("error")])
 
     output = {
         "scan_time":        start.isoformat(),
