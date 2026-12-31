@@ -16,7 +16,7 @@ Components (each scored 0-100):
   - Fear & Greed (CNN sentiment composite)        — 15%  used directly (already 0-100)
   - Fast breadth (% S&P 500 above 50-DMA)         — 10%  used directly
   - Net new highs (near 52wk high − near low)     — 10%  derived from breadth download
-  - Credit spreads (ICE BofA HY OAS, FRED)        — 10%  inverted percentile over 10yr
+  - Credit spreads (Moody's Baa − 10Y, FRED)      — 10%  inverted percentile over 10yr
   - Growth vs Value (IWF / IWD style ratio)       — 10%  level + momentum percentile, 3yr
   - Structural breadth (% S&P 500 above 200-DMA)  —  5%  fixed thresholds
   - Insider breadth (SEC Form 4, buying vs sell)  —  5%  INVERTED percentile over 5yr
@@ -336,15 +336,21 @@ def compute_trend_heat():
 # ── Component: Credit spreads (ICE BofA US High Yield OAS) ───────────────────
 
 def compute_credit_spreads():
-    """High-yield credit spread — the extra yield investors demand to hold junk
-    bonds over Treasuries. TIGHT spreads = risk-on complacency (frothy); WIDE
-    spreads = stress/fear (cheap). Percentile-ranked over ~10yr then INVERTED so
-    a tight spread maps to a high (hot) score. A genuinely dynamic risk-appetite
-    read — it widens fast in selloffs."""
-    print("[market-temp] Credit spreads (HY OAS)...")
-    series = fred_series("BAMLH0A0HYM2", CALIB_YEARS)
-    if len(series) < 250:
-        print("[market-temp] Credit spreads: insufficient history")
+    """Corporate credit spread — the extra yield investors demand to hold Baa
+    (lowest investment grade) bonds over 10-year Treasuries. TIGHT spreads =
+    risk-on complacency (frothy); WIDE spreads = stress/fear (cheap).
+    Percentile-ranked over ~10yr then INVERTED so a tight spread maps to a high
+    (hot) score.
+
+    Used the ICE high-yield spread (BAMLH0A0HYM2) until Dec 31 2026. FRED cut
+    that series to its last three years, so an ordinary spread was being ranked
+    against an unusually calm stretch and scored "Cold". The length check below
+    makes a shortened history drop out instead of quietly skewing the score."""
+    print("[market-temp] Credit spreads (Baa - 10Y)...")
+    series = fred_series("BAA10Y", CALIB_YEARS)
+    if len(series) < 200 * CALIB_YEARS:      # ~250 readings a year when complete
+        print(f"[market-temp] Credit spreads: only {len(series)} readings, "
+              f"not {CALIB_YEARS} years - skipped")
         return None
     current    = series[-1][1]
     historical = [v for _, v in series[:-1]]
@@ -354,12 +360,13 @@ def compute_credit_spreads():
     score = round(clamp(100.0 - pct, 0.0, 100.0), 1)   # invert: tight → hot
     return {
         "raw":         round(current, 2),
-        "raw_label":   f"{current:.2f}% HY OAS",
+        "raw_label":   f"{current:.2f}% Baa spread",
         "percentile":  pct,
         "score":       score,
         "label":       label_for(score),
-        "description": "Extra yield demanded to hold junk bonds over Treasuries. Tight means "
-                       "complacency, wide means stress. Inverted, so tight scores hot.",
+        "description": "Extra yield demanded to hold Baa corporate bonds over 10-year Treasuries, "
+                       "ranked against ten years. Tight means complacency, wide means stress. "
+                       "Inverted, so tight scores hot.",
     }
 
 
@@ -563,7 +570,7 @@ COMPONENT_META = {
     "new_highs":    {"title": "Net New Highs",      "subtitle": "52wk highs − lows"},
     "fear_greed":   {"title": "Fear & Greed",       "subtitle": "CNN Sentiment Index"},
     "breadth":      {"title": "Structural Breadth", "subtitle": "% S&P 500 > 200-DMA"},
-    "credit":       {"title": "Credit Spreads",     "subtitle": "High-Yield OAS"},
+    "credit":       {"title": "Credit Spreads",     "subtitle": "Baa Corporates vs 10Y"},
     "yield_curve":  {"title": "Yield Curve",        "subtitle": "10Y − 2Y Treasury"},
 }
 
