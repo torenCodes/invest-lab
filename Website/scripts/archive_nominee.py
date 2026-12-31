@@ -20,6 +20,8 @@ import os
 import sys
 from datetime import datetime, timezone, timedelta
 
+from market_calendar import session_at, to_eastern
+
 WEBSITE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 ARCHIVE_PATH = os.path.join(WEBSITE_DIR, 'MarketDashboard', 'data', 'nominees_archive.json')
@@ -37,6 +39,12 @@ RESULTS_PATHS = {
 }
 
 DEDUP_DAYS = 14  # Don't re-archive the same ticker+source within N days
+
+# A day trade only exists while the market is open. GitHub starts its own scheduled
+# scans hours late, so they also ran after the close, overnight and on Christmas,
+# and each logged a pick nobody could have traded that day. Since Dec 31 2026 only
+# scans that read their prices in regular hours log one.
+MARKET_HOURS_ONLY = {'movers'}
 
 
 # ── Archive helpers ────────────────────────────────────────────────────────────
@@ -303,6 +311,18 @@ def main():
               f'({nominee.get("entry_price")!r}) — skipping')
         sys.exit(0)
 
+    when = datetime.now(timezone.utc)
+    if args.source in MARKET_HOURS_ONLY:
+        # The scan's own clock, not this step's: it is when the price was read, and
+        # it stops a file left by an earlier scan being logged as a new pick.
+        when = _scan_time(results_path)
+        today = to_eastern(datetime.now(timezone.utc)).date()
+        if when is None or to_eastern(when).date() != today or session_at(when) != 'open':
+            stamp = f'{to_eastern(when):%a %b %d %H:%M} ET' if when else 'time unknown'
+            print(f'[archive] {nominee["ticker"]} ({nominee["source_key"]}) scanned outside '
+                  f'market hours ({stamp}) — not logged')
+            sys.exit(0)
+
     archive = load_archive()
 
     if is_duplicate(archive, nominee['source_key'], nominee['ticker']):
@@ -310,7 +330,7 @@ def main():
               f'{nominee["ticker"]} ({nominee["source_key"]}) — skipping')
         sys.exit(0)
 
-    today, flagged_at, session = _flag_stamp()
+    today, flagged_at, session = _flag_stamp(when)
     entry = {
         'id':            f'{nominee["source_key"]}-{nominee["ticker"]}-{today}',
         'source':        nominee['source'],
@@ -335,42 +355,30 @@ def main():
           f'at ${entry["entry_price"]} on {today}')
 
 
-def _flag_stamp():
-    """(date_flagged, flagged_at, flagged_session) for a pick recorded now.
+def _scan_time(path):
+    """UTC time the results file's scan started, or None if it has no usable one."""
+    try:
+        with open(path) as f:
+            t = datetime.fromisoformat(json.load(f)['scan_time'].replace('Z', '+00:00'))
+        return t if t.tzinfo else t.replace(tzinfo=timezone.utc)
+    except Exception:
+        return None
+
+
+def _flag_stamp(when):
+    """(date_flagged, flagged_at, flagged_session) for a pick priced at `when` (UTC).
 
     date_flagged is the US/Eastern trading date. It used to be the UTC date,
     so any run landing after 8pm ET was stamped with tomorrow's date - and
     GitHub's scheduler has been observed running hours late.
 
-    flagged_session records WHERE in the trading day the entry price was taken.
-    The archive used to hold only the date, and the entry price is whatever the
-    scan saw at run time: intraday for most runs, but exactly the close for any
-    run that landed after 4pm. 37 of 347 Movers picks had an entry equal to the
-    day's close to the cent, which made a same-day outcome meaningless for them
-    and was indistinguishable from the rest. calculate_outcomes skips the
-    same-day read for 'after' and 'closed'.
+    flagged_session records WHERE in the trading day the entry price was taken:
+    'pre', 'open', 'after', or 'closed' for weekends and holidays. Early closes
+    count. Before Dec 31 2026 holidays read as normal days, so two picks from
+    Dec 25 are marked 'open'. calculate_outcomes skips the same-day read for
+    'after' and 'closed'.
     """
-    now_utc = datetime.now(timezone.utc)
-    try:
-        from zoneinfo import ZoneInfo
-        now_et = now_utc.astimezone(ZoneInfo('America/New_York'))
-    except Exception:
-        # No tz database (rare; the Actions runner has one). Fixed EDT offset is
-        # wrong by an hour in winter, which only matters within an hour of the
-        # open or close, so say so rather than fail.
-        print('[archive] zoneinfo unavailable - using a fixed UTC-4 offset')
-        now_et = now_utc - timedelta(hours=4)
-
-    mins = now_et.hour * 60 + now_et.minute
-    if now_et.weekday() >= 5:
-        session = 'closed'
-    elif mins < 9 * 60 + 30:
-        session = 'pre'
-    elif mins < 16 * 60:
-        session = 'open'
-    else:
-        session = 'after'
-    return now_et.strftime('%Y-%m-%d'), now_utc.isoformat(timespec='seconds'), session
+    return to_eastern(when).strftime('%Y-%m-%d'), when.isoformat(timespec='seconds'), session_at(when)
 
 
 if __name__ == '__main__':
