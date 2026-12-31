@@ -37,6 +37,7 @@ from datetime import date, timedelta, datetime, timezone
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from cadence_scan import (fetch_grouped, build_series, fetch_name_map, clean_name, clamp,  # noqa: E402
                           drop_leveraged)
+from deal_targets import DealChecker  # noqa: E402
 
 # ── Config ────────────────────────────────────────────────────────────────────
 BASE_DIR    = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # Website/
@@ -265,14 +266,28 @@ def run():
     show("LEADERS (constructive strength)", leaders, "leader_score")
 
     # ── Output: enrich the top TOP_N of each list with company names ──
+    # Companies that have agreed to be bought are passed over here and the next
+    # name moves up. The band rule above only catches deals pinned to a cash price;
+    # ROKU, VRNS, QRVO and RXO all got past it. See deal_targets.py.
     name_map = fetch_name_map()
+    deals    = DealChecker()
+    if not deals.working:
+        print("::warning::[coil] Yahoo filings unavailable - buyout check skipped this run")
     def enrich(rows):
         out = []
-        for s in rows[:TOP_N]:
+        for s in rows:
+            if len(out) == TOP_N:
+                break
             s2 = {k: v for k, v in s.items() if not k.startswith("_")}
             s2["name"] = clean_name(name_map.get(s2["ticker"], ""))
+            if deals.deal(s2["ticker"], s2["name"]):
+                continue
             out.append(s2)
         return out
+    coiled_out, leaders_out = enrich(coiled), enrich(leaders)
+    bought = {t: f"{d[0]} {d[1]}" for t, d in sorted(deals.answers.items()) if d}
+    print(f"[coil] Buyout check: {len(deals.answers)} names, {len(bought)} passed over {bought}"
+          + (f", {len(set(deals.unread))} could not be read: {sorted(set(deals.unread))}" if deals.unread else ""))
 
     os.makedirs(os.path.dirname(OUTPUT_FILE), exist_ok=True)
     with open(OUTPUT_FILE, "w") as f:
@@ -282,8 +297,9 @@ def run():
         json.dump({"generated":  max(days),
                    "scanned_at": datetime.now(timezone.utc).isoformat(),
                    "universe":   len(scored),
-                   "coiled":  enrich(coiled),
-                   "leaders": enrich(leaders)}, f, indent=2)
+                   "buyouts_passed_over": sorted(bought),
+                   "coiled":  coiled_out,
+                   "leaders": leaders_out}, f, indent=2)
     print(f"\n[coil] Wrote {OUTPUT_FILE} (coiled + leaders)")
 
 
