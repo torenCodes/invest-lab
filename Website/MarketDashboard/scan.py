@@ -810,7 +810,9 @@ def categorize(results, buzz_lookup, universe, yahoo_cats=None, buzz_label="Redd
 
 def enrich_with_earnings(nominees, earnings_cal):
     """Adds earnings_info dict to each nominee card in-place."""
-    upcoming_by_ticker = {e["ticker"]: e for e in (earnings_cal or [])}
+    upcoming_by_ticker = {}
+    for e in sorted(earnings_cal or [], key=lambda e: e["date"]):
+        upcoming_by_ticker.setdefault(e["ticker"], e)      # the nearest date wins
 
     for card in nominees:
         ticker = card.get("ticker", "")
@@ -1108,30 +1110,34 @@ def get_market_news():
 
 
 def get_earnings_calendar():
-    try:
-        today       = datetime.now().strftime("%Y-%m-%d")
-        five_days   = (datetime.now() + timedelta(days=5)).strftime("%Y-%m-%d")
-        url = f"https://finnhub.io/api/v1/calendar/earnings?from={today}&to={five_days}&token={FINNHUB_API_KEY}"
-        # Was resp.json().get("earningsCalendar", []) — on a 401 the error
-        # envelope has no such key, so this returned [] and the calendar simply
-        # vanished with no error anywhere. Keeps the original 8s timeout.
-        data = _finnhub_get(url, timeout=8)
-        if not isinstance(data, dict):
-            return []
-        items = data.get("earningsCalendar", [])[:30]
-        earnings = []
-        for item in items:
-            earnings.append({
-                "ticker":  item.get("symbol", ""),
-                "date":    item.get("date", ""),
-                "hour":    item.get("hour", ""),
-                "eps_est": item.get("epsEstimate"),
-                "rev_est": item.get("revenueEstimate"),
-            })
-        return earnings
-    except Exception as e:
-        print(f"[Earnings] Error: {e}")
-        return []
+    """Every company reporting today through five days out.
+
+    Kept only the first 30 rows until Dec 31 2026. A busy week has hundreds, so
+    the upcoming-earnings tag reached 17 of 2,917 cards. Asks for one day at a
+    time so a row limit on Finnhub's side cannot quietly cut the list again."""
+    earnings = []
+    now = datetime.now()
+    for ahead in range(6):
+        day = now + timedelta(days=ahead)
+        if day.weekday() >= 5:
+            continue
+        d = day.strftime("%Y-%m-%d")
+        # _finnhub_get logs a failure and returns None; the other days still count.
+        data = _finnhub_get(f"https://finnhub.io/api/v1/calendar/earnings"
+                            f"?from={d}&to={d}&token={FINNHUB_API_KEY}", timeout=8)
+        rows = data.get("earningsCalendar") if isinstance(data, dict) else None
+        for item in rows or []:
+            if item.get("symbol") and item.get("date"):
+                earnings.append({
+                    "ticker":  item["symbol"],
+                    "date":    item["date"],
+                    "hour":    item.get("hour", ""),
+                    "eps_est": item.get("epsEstimate"),
+                    "rev_est": item.get("revenueEstimate"),
+                })
+        time.sleep(1.05)          # 60 calls a minute on the free tier
+    print(f"[Earnings] {len(earnings)} companies report in the next five days")
+    return earnings
 
 
 def get_finviz_movers():
