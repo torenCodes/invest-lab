@@ -126,7 +126,11 @@ def compute_verdict(info, price, graham):
     revenue     = info.get("totalRevenue")
 
     sector_pe  = SECTOR_PE.get(sector, 20)
+    # A negative forward P/E means analysts expect a loss. It is not a low price,
+    # so it earns no valuation points in either direction.
     pe         = pe_fwd or pe_trail
+    if pe is not None and pe <= 0:
+        pe = None
     score      = 0
     signals    = []   # bullish observations
     cautions   = []   # bearish observations
@@ -399,6 +403,34 @@ def _yf_fetch(ticker):
     raise last_exc
 
 
+def _fcf_to_trading_currency(info):
+    """Restate free cash flow in the currency the stock trades in.
+
+    Yahoo reports a foreign filer's statements in its home currency but the
+    market cap in dollars. Dividing one by the other gave PAYP (yen) a 447%
+    cash flow yield. Revenue is converted by the same rate, so the FCF margin
+    is unchanged. If the rate cannot be fetched, FCF is dropped rather than
+    published in the wrong currency.
+    """
+    home, trading = info.get("financialCurrency"), info.get("currency")
+    if not home or not trading or home == trading:
+        return info
+    if info.get("freeCashflow") is None and info.get("totalRevenue") is None:
+        return info
+    try:
+        rate = float(yf.Ticker(f"{home}{trading}=X").fast_info["lastPrice"])
+        if not (math.isfinite(rate) and rate > 0):
+            raise ValueError(f"unusable rate {rate}")
+    except Exception as e:
+        print(f"[analyst] {info.get('symbol')}: no {home}/{trading} rate ({e}), dropping FCF")
+        rate = None
+    out = dict(info)
+    for key in ("freeCashflow", "totalRevenue"):
+        if info.get(key) is not None:
+            out[key] = info[key] * rate if rate else None
+    return out
+
+
 # ── Core analysis function ─────────────────────────────────────────────────────
 
 def analyze_ticker(ticker):
@@ -415,6 +447,7 @@ def analyze_ticker(ticker):
         info = _yf_fetch(ticker)
     except Exception as e:
         return {"error": f"Could not fetch data for {ticker}: {e}", "ticker": ticker}
+    info = _fcf_to_trading_currency(info)
 
     price = info.get("currentPrice") or info.get("regularMarketPrice")
     if not price:
