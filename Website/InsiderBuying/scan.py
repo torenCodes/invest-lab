@@ -61,6 +61,21 @@ def parse_float(s):
         return 0.0
 
 
+# OpenInsider abbreviates titles ("Dir", "Pres, COB"), but the role matching and
+# the C-suite flag look for the full words. Until Dec 31 2026 that scored every
+# director as an unknown role (8 points, or 4 for "Dir, 10%", instead of 14).
+_TITLE_WORDS = [(re.compile(r"\bDir\b", re.I),  "Director"),
+                (re.compile(r"\bPres\b", re.I), "President"),
+                (re.compile(r"\bCOB\b", re.I),  "Chairman")]
+
+
+def expand_title(title):
+    """'Dir, 10%' -> 'Director, 10%'. Full titles pass through unchanged."""
+    for pattern, word in _TITLE_WORDS:
+        title = pattern.sub(word, title or "")
+    return title
+
+
 def is_csuite(title):
     """True if the title is a true C-suite role (CEO, CFO, COO, CTO,
     President, Chairman, or any 'Chief X' role). Uses word boundaries to
@@ -143,7 +158,7 @@ def fetch_transactions():
             ticker  = m.group(1).upper()
             trade   = _cell(cells[2])                       # already ISO: 2026-08-18
             insider = _cell(cells[5])
-            title   = _cell(cells[6])
+            title   = expand_title(_cell(cells[6]))
             ttype   = _cell(cells[7])
             if not ttype.upper().startswith("P"):           # purchases only
                 continue
@@ -404,6 +419,14 @@ def _parse_trade_date(s):
     return None
 
 
+# Whole words only: "DIRECTOR" contains "CTO", so a plain substring test scores
+# every director as an officer. The short forms are how OpenInsider writes
+# officers; the backtest counted them all through the SEC's own Officer flag.
+_OFFICER_RE = re.compile(
+    r"\b(COO|CTO|CAO|CIO|CBO|GC|S?EVP|SVP|VP|VICE PRESIDENT|TREASURER|SECRETARY|OFFICER)\b"
+    r"|CHIEF (OPERATING|TECHNOLOGY|BANKING)")
+
+
 def _conviction_score(row, today=None):
     """Score a deduped ticker row 0-100 and return (score, signal tags).
 
@@ -489,8 +512,7 @@ def _conviction_score(row, today=None):
     for i in row["insiders"]:
         t = (i.get("title") or "").upper()
         if   any(k in t for k in ("CHIEF FINANCIAL", "CFO")):        pts = 20
-        elif any(k in t for k in ("CHIEF OPERATING", "COO", "CHIEF TECHNOLOGY",
-                                  "CTO", "CHIEF BANKING", "OFFICER")): pts = 16
+        elif _OFFICER_RE.search(t):                                  pts = 16
         elif "DIRECTOR" in t:                                        pts = 14
         elif any(k in t for k in ("CHAIRMAN", "CHAIR", "PRESIDENT")): pts = 11
         elif any(k in t for k in ("CHIEF EXECUTIVE", "CEO")):        pts = 10
