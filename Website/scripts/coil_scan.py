@@ -48,7 +48,7 @@ MIN_BARS       = 55          # need ~50 for the 50-DMA + base windows
 MIN_PRICE      = 10.0
 MAX_PRICE      = 1000.0      # swings run higher than day names (NVDA/AVGO/DELL)
 MIN_DOLLAR_VOL = 20_000_000
-MIN_BAND_PCT   = 1.5         # reject implausibly-flat names (frozen / merger-arb, see note in score_ticker)
+MIN_BAND_PCT   = 2.5         # reject implausibly-flat names (frozen / merger-arb, see note in score_ticker)
 TOP_N          = 24          # names published per list (Coiled / Leaders)
 
 # Names to spotlight in the sanity print (user's swing names + known leaders)
@@ -118,6 +118,9 @@ def score_ticker(ticker, bars):
     # (max tightness + volume dry-up) and rockets to the top of the list, but it
     # will never break out — it's done. A real setup still breathes; require a
     # minimally realistic 10-day range so these can't masquerade as coils.
+    # Raised from 1.5 to 2.5 on Dec 31 2026. Checked on all 6,816 cards published
+    # since June: 2.5 removes 292 of the 403 that were pinned or stopped trading
+    # (1.5 caught 123) and 40 of the 6,047 that kept moving, many of them funds.
     if band < MIN_BAND_PCT:
         return None
 
@@ -207,6 +210,10 @@ def run():
     # Before scoring, not after: relative strength below is a percentile across
     # the whole field, and a 3x fund's return distorts every stock's rank.
     series = drop_leveraged(series, "coil")
+    # A finished buyout stops trading but keeps enough old bars to score. QRVO sat
+    # in the Leaders list for three weeks that way, at the same price every day.
+    latest = max(days)
+    series = {t: bars for t, bars in series.items() if bars[-1]["d"] == latest}
 
     scored = []
     for t, bars in series.items():
