@@ -887,10 +887,6 @@ function toggleSiteNav(btn) {
         <span class="nav-icon">◆</span> Tier B
         <span class="nav-badge" id="badge-B">—</span>
       </div>
-      <div class="nav-item" onclick="setFilter('W')" id="nav-W">
-        <span class="nav-icon">△</span> Watch List
-        <span class="nav-badge" id="badge-W">—</span>
-      </div>
       <a class="nav-item" href="#feed">
         <span class="nav-icon">📋</span> Recent Feed
       </a>
@@ -919,13 +915,15 @@ function toggleSiteNav(btn) {
     <div class="sidebar-section">
       <div class="sidebar-label" id="side-how-label">How it works</div>
       <div class="sidebar-note" id="side-how-corporate">
-        Every ticker is scored 0-100 across seven dimensions. The weights come from testing the old model against <strong>22,600 historical insider buying clusters</strong> over five years of SEC filings, measured at 60 days against a small-cap benchmark.
+        <strong>The screen comes first.</strong> A company needs an open-market purchase by an officer or director, made while the stock was within 25% of its 52-week high. One buyer has to put in $100,000 or more, while two or more buyers can put in less. Share price must be at least $3 and market value at least $300 million. Purchases by outside 10% holders, group deals at one set price, and people who buy on four or more days a month don't count. The 20 highest scores make the page.
         <br><br>
-        That test found the previous model ranked names almost backwards, so it was rebuilt. <strong>Price context (35)</strong> carries the most weight because it was the only dimension that separated winners from losers consistently. Purchases near 52-week highs beat the index, and purchases in stocks down more than 50% trailed it badly. <strong>Cluster size (15)</strong> is gated on that: several insiders buying together was the only group in the whole study to beat a coin flip, but only while the stock was holding up. It counts for far less when the chart is broken. <strong>Role (20)</strong> follows the evidence, so CFO purchases score above CEO ones. Position growth (10), recency (10), size (5) and entry price (5) round it out.
+        Those that pass are scored 0-100 across seven dimensions. The weights come from testing the old model against <strong>22,600 historical insider buying clusters</strong> over five years of SEC filings, measured at 60 days against a small-cap benchmark.
         <br><br>
-        Tier A is roughly the top 15%. Open-market purchases only, so option exercises and scheduled sales are excluded, as are blank-check vehicles and anything without a real quote.
+        That test found the previous model ranked names almost backwards, so it was rebuilt. <strong>Price context (35)</strong> carries the most weight because it was the only dimension that separated winners from losers consistently. Purchases near 52-week highs held up best, and purchases in stocks down more than 50% trailed the index badly. <strong>Cluster size (15)</strong> is gated on that: several insiders buying together was the only group in the whole study to beat a coin flip, but only while the stock was holding up. It counts for far less when the chart is broken. <strong>Role (20)</strong> follows the evidence, so CFO purchases score above CEO ones. Position growth (10), recency (10), size (5) and entry price (5) round it out.
         <br><br>
-        <em>The measured effects are modest and come from a single market regime. It ranks candidates for your own research. It does not forecast returns.</em>
+        Tier A is a score of 62 or higher. Open-market purchases only, so option exercises and scheduled sales are excluded, as are blank-check vehicles and anything without a real quote.
+        <br><br>
+        <em>The measured effects are modest. Replayed over five years of filings, the typical stock on this short list about matched a small-cap index over 60 trading days, while the typical insider buy trailed it by one to three points. This ranks candidates for your own research. It does not forecast returns.</em>
       </div>
       <div class="sidebar-note" id="side-how-politician" hidden>
         Periodic Transaction Reports filed with the Clerk of the House, parsed straight from the PDFs. Names are ranked by how many different members traded them rather than by dollars, because members disclose only a broad range and a midpoint is a poor measure of size.
@@ -1056,8 +1054,8 @@ function toggleCard(id) {
 
 // ── Nominees (Phase C) ──────────────────────────────────────────────────────
 // Single ranked list of unique tickers with a conviction tier. Sidebar
-// filter chips narrow the visible set; the same render fn handles all 4
-// states (All / A / B / Watch).
+// filter chips narrow the visible set; the same render fn handles all 3
+// states (All / A / B). scan.py has already cut the list to the top 20.
 
 let allNominees = [];
 let activeFilter = 'all';
@@ -1155,7 +1153,7 @@ function renderNominees(filter) {
 
 function setFilter(tier) {
   activeFilter = tier;
-  ['all', 'A', 'B', 'W'].forEach(t => {
+  ['all', 'A', 'B'].forEach(t => {
     const el = document.getElementById('nav-' + t);
     if (el) el.classList.toggle('active', t === tier);
   });
@@ -1235,11 +1233,10 @@ function render(d) {
   allNominees = d.nominees || [];
 
   // Sidebar tier-count badges
-  const tc = d.tier_counts || { A: 0, B: 0, W: 0, total: 0 };
+  const tc = d.tier_counts || { A: 0, B: 0, total: 0 };
   document.getElementById('badge-all').textContent = tc.total || allNominees.length;
   document.getElementById('badge-A').textContent   = tc.A;
   document.getElementById('badge-B').textContent   = tc.B;
-  document.getElementById('badge-W').textContent   = tc.W;
 
   // Main content
   document.getElementById('main').innerHTML = `
@@ -1259,8 +1256,10 @@ function render(d) {
     <section id="nominees">
       <div class="section-header">
         <h2 class="section-title">All Nominees</h2>
-        <span class="section-subtitle">Ranked by conviction score across every dimension</span>
-        <span class="section-badge">${allNominees.length} found</span>
+        <span class="section-subtitle">${d.screen
+          ? `${d.screen.companies} companies had insider buying in the past 30 days. ${d.screen.passed} passed the screen, and these ${d.screen.shown} score highest.`
+          : 'Ranked by conviction score across every dimension'}</span>
+        <span class="section-badge">${allNominees.length} shown</span>
       </div>
       <div id="nominees-section">${renderNominees(activeFilter)}</div>
     </section>

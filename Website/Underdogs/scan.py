@@ -29,7 +29,6 @@ from market_temperature_scan import _fetch_sp500_tickers, _json_safe  # noqa: E4
 # ── Config ────────────────────────────────────────────────────────────────────
 BASE_DIR       = os.path.dirname(os.path.abspath(__file__))
 OUTPUT_FILE    = os.path.join(BASE_DIR, "..", "TheMarathon", "data", "deep_value.json")
-INSIDER_FILE   = os.path.join(BASE_DIR, "..", "InsiderBuying", "data", "results.json")
 NEXT_SCAN_INFO = "Weekdays 9:45am ET"
 
 # Environment only — no committed fallback (see MarketDashboard/scan.py note).
@@ -296,28 +295,6 @@ def score_beaten_up(ticker_sym, hist):
 
 # ── Recovery Bonus ────────────────────────────────────────────────────────────
 
-def load_insider_tickers():
-    """Return set of tickers with recent insider buying from InsiderBuying results.json."""
-    try:
-        path = os.path.abspath(INSIDER_FILE)
-        if not os.path.exists(path):
-            print("[insider] File not found — skipping cross-reference")
-            return set()
-        with open(path, 'r') as f:
-            data = json.load(f)
-        tickers = set()
-        for key in ('cluster_buys', 'csuite_buys', 'big_money', 'recent_feed'):
-            for entry in data.get(key, []):
-                t = entry.get('ticker', '')
-                if t:
-                    tickers.add(t.upper())
-        print(f"  Loaded {len(tickers)} insider tickers")
-        return tickers
-    except Exception as e:
-        print(f"[insider] load err: {e}")
-        return set()
-
-
 def get_finnhub_earnings_surprise(ticker_sym):
     """Fetch most recent quarterly earnings surprise from Finnhub. Returns % surprise or None."""
     try:
@@ -344,19 +321,21 @@ def get_finnhub_earnings_surprise(ticker_sym):
         return None
 
 
-def score_recovery_bonus(ticker_sym, insider_tickers, hist, surprise):
+def score_recovery_bonus(hist, surprise):
     """
-    Compute recovery bonus (0-30, capped). `surprise` is the latest earnings
-    surprise in percent, or None.
+    Compute recovery bonus (0-15). `surprise` is the latest earnings surprise in
+    percent, or None.
     Returns (bonus_pts, signals_list).
+
+    Insider buying used to add 15 points here. Removed Dec 31 2026: across 477
+    insider purchases in S&P 500 stocks that were 20%+ below their highs (Jul
+    2021 - Mar 2026), the stock did no better over the next 60 sessions than the
+    other S&P 500 stocks that far down (mean -0.7%, median 0.0%). Larger buys,
+    several buyers, CEO/CFO buys and stocks back above their 50-day average were
+    tested too, and none of them beat the comparison.
     """
     pts     = 0
     signals = []
-
-    # Insider buying cross-reference (15 pts)
-    if ticker_sym.upper() in insider_tickers:
-        pts += 15
-        signals.append('Insider buying detected')
 
     # Finnhub earnings surprise (10 pts)
     if surprise is not None and surprise > 0:
@@ -370,7 +349,7 @@ def score_recovery_bonus(ticker_sym, insider_tickers, hist, surprise):
         pts += 5
         signals.append('Price stabilizing')
 
-    return min(pts, 30), signals
+    return pts, signals
 
 
 # ── Composite Score ───────────────────────────────────────────────────────────
@@ -446,7 +425,7 @@ def build_candidate(t_sym, info, hist):
     }
 
 
-def add_recovery(candidates, insider_tickers, prices):
+def add_recovery(candidates, prices):
     """Fill in the recovery bonus and composite, best prospects first.
 
     Finnhub allows 60 calls a minute, so earnings are only looked up while a beat
@@ -455,7 +434,7 @@ def add_recovery(candidates, insider_tickers, prices):
     """
     def apply(c, surprise):
         c['recovery_bonus'], c['recovery_signals'] = score_recovery_bonus(
-            c['ticker'], insider_tickers, prices[c['ticker']], surprise)
+            prices[c['ticker']], surprise)
         c['composite_score'] = composite_score(
             c['quality_score'], c['beaten_up_score'], c['recovery_bonus'])
 
@@ -483,19 +462,15 @@ def run():
     prices   = fetch_prices(universe)
     print(f"[scan.py] Universe: {len(universe)} S&P 500 companies, {len(prices)} with prices")
 
-    # Step 2: Load insider tickers for recovery bonus
-    print("[scan.py] Loading insider buying data...")
-    insider_tickers = load_insider_tickers()
-
-    # Step 3: Fundamentals, only for stocks that are down enough to qualify
+    # Step 2: Fundamentals, only for stocks that are down enough to qualify
     beaten = [t for t in prices if score_beaten_up(t, prices[t])[0] >= MIN_BEATEN_UP_SCORE]
     print(f"[scan.py] {len(beaten)} beaten up, fetching fundamentals...")
     infos  = fetch_fundamentals(beaten)
 
     candidates = [c for c in (build_candidate(t, i, prices[t]) for t, i in infos.items()) if c]
-    add_recovery(candidates, insider_tickers, prices)
+    add_recovery(candidates, prices)
 
-    # Step 4: Rank by composite score, take top N
+    # Step 3: Rank by composite score, take top N
     candidates.sort(key=lambda x: x['composite_score'], reverse=True)
     top = candidates[:TOP_N]
     for i, c in enumerate(top):

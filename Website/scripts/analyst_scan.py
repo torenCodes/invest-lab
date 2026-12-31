@@ -296,14 +296,14 @@ def build_homepage_leaders(analyses):
     dv = _load("TheMarathon/data/deep_value.json")
     if dv and (dv.get("nominees") or []):
         p = dv["nominees"][0]
-        dd = _num(p.get("drawdown_52w"), 1)
+        dd = _num(p.get("drawdown_pct"), 1)
         leaders["underdogs"] = {
             "board":  "The Underdogs",
             "ticker": p.get("ticker"),
             "name":   p.get("name") or p.get("ticker"),
             "badge":  _num(p.get("composite_score")),
             "line1":  f"Quality {_num(p.get('quality_score'))} · Beaten-up {_num(p.get('beaten_up_score'))}",
-            "line2":  (f"{dd}% from 52-week high" if dd is not None else "Deep-value nominee"),
+            "line2":  (f"{abs(dd)}% below its 52-week high" if dd is not None else "Deep-value nominee"),
             "href":   "/marathon/?tab=underdogs",
         }
 

@@ -744,7 +744,7 @@
     var etfTags = (nom.etf_tags || []).slice(0, 3).map(function (t) {
       return '<span class="ud-etf-tag">' + t + '</span>';
     }).join('');
-    var drawdown = nom.drawdown_52w ? '<li>' + fmt(nom.drawdown_52w, 1) + '% from 52w high</li>' : '';
+    var drawdown = nom.drawdown_pct ? '<li>' + fmt(Math.abs(nom.drawdown_pct), 1) + '% below 52w high</li>' : '';
     return '<div class="pv-type">' + typeLabel + '</div>' +
       '<div class="pv-ticker-row">' +
         '<span class="pv-ticker">' + nom.ticker + '</span>' +

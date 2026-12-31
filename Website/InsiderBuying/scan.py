@@ -1,11 +1,11 @@
 """
 InsiderBuying -- Standalone Scanner
-Scrapes Finviz insider trading page for recent open-market purchases >= $25k.
-Builds a single ranked nominees list with conviction tier (A / B / Watch)
-plus a 'standouts' top-3 callout. Writes results to data/results.json.
+Reads the last 30 days of open-market insider purchases >= $25k from OpenInsider,
+screens them down to the ones worth a look, ranks those by conviction score and
+keeps the top 20 (tiers A / B) plus a 'standouts' top 3. Writes data/results.json.
 
-Conviction score combines four dimensions: distinct insider count, C-suite
-presence, dollar volume tier, and recency. See build_nominees() below.
+The screen and the evidence for it are in the config block; the score is in
+_conviction_score().
 
 Run locally: python scan.py
 Invoked by GitHub Actions on schedule (weekdays, matches MarketDashboard cadence).
@@ -15,7 +15,7 @@ import json
 import os
 import re
 import time
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import datetime
 
 import requests
@@ -26,6 +26,29 @@ BASE_DIR    = os.path.dirname(os.path.abspath(__file__))
 OUTPUT_FILE = os.path.join(BASE_DIR, "data", "results.json")
 MIN_VALUE   = 25_000
 LOOKBACK_DAYS = 30
+
+# The screen (Dec 31 2026). The board used to list every company with a $25K
+# purchase, 394 of them on one day. The rules were checked on SEC purchases filed
+# Jul 2021 - Mar 2026: buy the session after filing, hold 60 sessions, against
+# IWM. Each group left out trailed it in both halves (to Jun 2024 / after):
+#     only a 10% holder bought                 -1.0% / -2.6%
+#     several insiders, same day, same price   -2.5% / -4.2%   (a set-price deal)
+#     bought on 4+ days in a month             -1.8% / -3.1%   (a programme)
+#     stock 25%+ below its high                -1.8% / -1.3%
+# Then this file's own code was replayed on 243 weekly lists. Median stock:
+#     the old full list                        -1.4% / -3.4%
+#     the 20 shown                             +0.2% / -0.8%
+# So this is a filter, not an edge: the short list about matches the index and
+# the long one lags it. Averages do not separate the two, because the long list
+# has a few huge small-stock winners. MIN_MARKET_CAP is a liquidity choice; the
+# replay had no market caps, so it is untested.
+MAX_NOMINEES     = 20
+MIN_SHARE_PRICE  = 3.0
+MIN_MARKET_CAP   = 300_000_000
+MAX_BELOW_HIGH   = 0.25       # at the purchase and today
+STEADY_DAYS      = 4          # this many buying days in the window = a programme
+MIN_SOLO_VALUE   = 100_000    # a lone buyer needs this much; two or more do not
+MIN_PRICED_SHARE = 0.60       # below this the price source failed, keep the old file
 
 # Purchases only (xp=1). cnt must be large: the default page size truncates.
 OPENINSIDER_URL = (
@@ -364,6 +387,48 @@ def _roll_up_by_ticker(transactions, enrichment):
     return rows
 
 
+# ── The screen ────────────────────────────────────────────────────────────────
+
+def _runs_the_company(title):
+    """False for a pure 10% holder: usually a fund, not someone inside."""
+    return bool(re.sub(r"10%|[\s,]", "", title or ""))
+
+
+def qualifying_buys(transactions):
+    """The purchases that say something: made by an officer or director, on the
+    open market, and not one instalment of a steady buying programme."""
+    same_deal   = defaultdict(set)      # (ticker, day, price) -> insiders
+    buying_days = defaultdict(set)      # (ticker, insider)    -> days
+    for t in transactions:
+        same_deal[(t["ticker"], t["date"], round(t["price"], 2))].add(t["insider"])
+        buying_days[(t["ticker"], t["insider"])].add(t["date"])
+    return [t for t in transactions
+            if _runs_the_company(t["title"])
+            and len(same_deal[(t["ticker"], t["date"], round(t["price"], 2))]) == 1
+            and len(buying_days[(t["ticker"], t["insider"])]) < STEADY_DAYS]
+
+
+def screen_out_reason(row):
+    """Why a company with qualifying buys still does not make the board, or ''."""
+    price, cost = row.get("current_price") or 0, row.get("insider_avg_cost") or 0
+    hi, lo = row.get("week52_high") or 0, row.get("week52_low") or 0
+    if price < MIN_SHARE_PRICE:
+        return "share price under $3"
+    if (row.get("market_cap") or 0) < MIN_MARKET_CAP:
+        return "market cap under $300M"
+    if not hi or not lo:
+        return "no 52-week range"
+    # A purchase in the last month has to sit inside the 52-week range. When it
+    # does not, the filing is in another currency or share unit (TSM, YSG).
+    if not lo * 0.98 <= cost <= hi * 1.02:
+        return "purchase price not comparable"
+    if min(price, cost) < hi * (1 - MAX_BELOW_HIGH):
+        return "more than 25% below its high"
+    if row["insider_count"] < 2 and row["value"] < MIN_SOLO_VALUE:
+        return "one buyer, under $100K"
+    return ""
+
+
 # ── Phase B: conviction scoring + nominees ────────────────────────────────────
 #
 # Replaces the three separate panels (cluster / csuite / big money) — which
@@ -375,11 +440,10 @@ def _roll_up_by_ticker(transactions, enrichment):
 
 # Recalibrated Aug 2026 alongside the evidence-based rewrite. The new model
 # distributes scores differently, and at the old cutoffs 41% of the board
-# qualified as Tier A, which makes the label meaningless. These land Tier A at
-# roughly the top 15% and Tier B in the middle, so the tiers stay informative.
+# qualified as Tier A, which makes the label meaningless. Anything under Tier B
+# is left off the board; the old Watch tier went when the screen came in.
 TIER_A_CUTOFF = 62
 TIER_B_CUTOFF = 40
-TIER_W_CUTOFF = 10
 
 
 # Role hierarchy. A CEO putting their own money in is the strongest single
@@ -598,50 +662,56 @@ def _build_story(row, signals):
     return f"{ticker}: " + ", ".join(parts) + "."
 
 
-def build_nominees(transactions, enrichment):
-    """Single ranked list of unique tickers with conviction tier (A/B/Watch),
-    plus a 'standouts' top-3 for the homepage callout, plus tier_counts for
-    sidebar badges."""
-    rows = _roll_up_by_ticker(transactions, enrichment)
+def build_nominees(transactions, enrichment, today=None):
+    """The board: companies that pass the screen, ranked by conviction score and
+    cut to MAX_NOMINEES. Returns (nominees, standouts, tier_counts, screen),
+    where `screen` holds the counts the page quotes."""
+    today = today or datetime.now()
+    companies = {t["ticker"] for t in transactions}
+    excluded, dropped, scored = [], Counter(), []
 
-    today = datetime.now()
-    scored = []
-    excluded = []
-    for r in rows:
-        # Quality gate before scoring, so blank-check vehicles and unquotable
-        # symbols cannot occupy a slot on the board. Logged rather than silently
-        # dropped, so a bad rule shows up in the run output.
-        enr = enrichment.get(r["ticker"], {})
+    for tk in sorted(companies):
+        enr = enrichment.get(tk, {})
         if enr.get("investable") is False:
-            excluded.append((r["ticker"], r.get("company", ""), enr.get("exclude_reason", "excluded")))
+            excluded.append((tk, enr.get("name", ""), enr.get("exclude_reason", "excluded")))
+    companies -= {tk for tk, _, _ in excluded}
+
+    buys = [t for t in qualifying_buys(transactions) if t["ticker"] in companies]
+    dropped["no qualifying purchase"] = len(companies - {t["ticker"] for t in buys})
+
+    for r in _roll_up_by_ticker(buys, enrichment):
+        reason = screen_out_reason(r)
+        if reason:
+            dropped[reason] += 1
             continue
         score, signals = _conviction_score(r, today=today)
-        if score < TIER_W_CUTOFF:
+        if score < TIER_B_CUTOFF:
+            dropped["score under 40"] += 1
             continue
-        if   score >= TIER_A_CUTOFF: tier = "A"
-        elif score >= TIER_B_CUTOFF: tier = "B"
-        else:                         tier = "W"
         r["conviction_score"] = score
-        r["tier"]              = tier
-        r["signals"]           = signals
-        r["story"]             = _build_story(r, signals)
+        r["tier"]             = "A" if score >= TIER_A_CUTOFF else "B"
+        r["signals"]          = signals
+        r["story"]            = _build_story(r, signals)
         scored.append(r)
 
     scored.sort(key=lambda x: x["conviction_score"], reverse=True)
+    nominees = scored[:MAX_NOMINEES]
 
     if excluded:
         print(f"[scan.py] Excluded {len(excluded)} non-investable names:")
         for tk, name, why in excluded[:12]:
             print(f"[scan.py]   {tk:<7} {name[:38]:<38} {why}")
+    print(f"[scan.py] Screen: {len(companies)} companies, {len(scored)} passed, {len(nominees)} shown")
+    for why, n in dropped.most_common():
+        print(f"[scan.py]   {n:>4}  {why}")
 
-    standouts = scored[:3]
     tier_counts = {
-        "A":     sum(1 for r in scored if r["tier"] == "A"),
-        "B":     sum(1 for r in scored if r["tier"] == "B"),
-        "W":     sum(1 for r in scored if r["tier"] == "W"),
-        "total": len(scored),
+        "A":     sum(1 for r in nominees if r["tier"] == "A"),
+        "B":     sum(1 for r in nominees if r["tier"] == "B"),
+        "total": len(nominees),
     }
-    return scored, standouts, tier_counts
+    screen = {"companies": len(companies), "passed": len(scored), "shown": len(nominees)}
+    return nominees, nominees[:3], tier_counts, screen
 
 
 # ── Main ───────────────────────────────────────────────────────────────────────
@@ -659,7 +729,16 @@ def run():
     print(f"[scan.py] Enriching {len(unique_tickers)} unique tickers via yfinance...")
     enrichment = enrich_tickers(unique_tickers)
 
-    nominees, standouts, tier_counts = build_nominees(transactions, enrichment)
+    # Every rule in the screen needs a price and a 52-week range. If the price
+    # source is refusing requests the board would come out thin or empty, so keep
+    # the last good file instead.
+    priced = sum(1 for e in enrichment.values() if e.get("current_price") and e.get("week52_high"))
+    if priced < MIN_PRICED_SHARE * len(unique_tickers):
+        print(f"[scan.py] Only {priced} of {len(unique_tickers)} tickers priced — "
+              "keeping the previous results.")
+        return
+
+    nominees, standouts, tier_counts, screen = build_nominees(transactions, enrichment)
     recent_feed = transactions[:40]
 
     # Date range from data
@@ -674,6 +753,7 @@ def run():
         "nominees":           nominees,
         "standouts":          standouts,
         "tier_counts":        tier_counts,
+        "screen":             screen,
         "recent_feed":        recent_feed,
     }
 
@@ -683,7 +763,7 @@ def run():
 
     elapsed = (datetime.now() - start).seconds
     print(f"[scan.py] Done in {elapsed}s — "
-          f"{tier_counts['total']} nominees ({tier_counts['A']}A / {tier_counts['B']}B / {tier_counts['W']}W), "
+          f"{tier_counts['total']} nominees ({tier_counts['A']}A / {tier_counts['B']}B), "
           f"{len(recent_feed)} feed items")
     print(f"[scan.py] Results written to {OUTPUT_FILE}")
 

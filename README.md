@@ -38,7 +38,7 @@ Every weekday, without anyone touching it, the platform pulls market data from s
 
 ![The Analyst dashboard](docs/screenshots/the-analyst.png)
 
-**Insider Buying** holds two boards. *Corporate* scores open-market executive purchases. *Politician* is built from the House Clerk's own Periodic Transaction Reports, parsed straight out of the filing PDFs.
+**Insider Buying** holds two boards. *Corporate* screens open-market executive purchases, scores what passes and shows the top 20. *Politician* is built from the House Clerk's own Periodic Transaction Reports, parsed straight out of the filing PDFs.
 
 ---
 
