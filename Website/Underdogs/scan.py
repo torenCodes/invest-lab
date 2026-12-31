@@ -260,19 +260,14 @@ def score_beaten_up(ticker_sym):
         elif drawdown >= 20: pts += 20
         elif drawdown >= 10: pts += 10
 
-        # YTD change — first close of current calendar year (25 pts)
-        this_year    = hist.index[-1].year
-        year_slice   = hist[hist.index.year == this_year]
-        if not year_slice.empty:
-            ytd_start = float(year_slice['Close'].iloc[0])
-            ytd_pct   = (current - ytd_start) / ytd_start * 100
-        else:
-            ytd_pct = 0.0
-        signals['ytd_pct'] = round(ytd_pct, 1)
-        if ytd_pct <= -20:   pts += 25
-        elif ytd_pct <= -10: pts += 15
-        elif ytd_pct <= -5:  pts += 8
-        elif ytd_pct <= 0:   pts += 3
+        # 12-month change (25 pts). Was year-to-date until Dec 31 2026, which
+        # reset to zero every January and wiped these points off every stock.
+        year_pct = (current - closes[0]) / closes[0] * 100
+        signals['change_1y_pct'] = round(year_pct, 1)
+        if year_pct <= -20:   pts += 25
+        elif year_pct <= -10: pts += 15
+        elif year_pct <= -5:  pts += 8
+        elif year_pct <= 0:   pts += 3
 
         # RSI 14-day (25 pts)
         rsi = calc_rsi(closes)
@@ -503,9 +498,9 @@ def run():
             dp = b_signals.get('drawdown_pct')
             if dp is not None:
                 beaten_signals.append(f'{dp}% off 52w high')
-            yp = b_signals.get('ytd_pct')
+            yp = b_signals.get('change_1y_pct')
             if yp is not None:
-                beaten_signals.append(f'YTD {yp:+.1f}%')
+                beaten_signals.append(f'12-month {yp:+.1f}%')
             rsi_val = b_signals.get('rsi')
             if rsi_val is not None:
                 beaten_signals.append(f'RSI {rsi_val}')
@@ -532,7 +527,7 @@ def run():
                 'recovery_signals': r_signals,
                 'rsi':              b_signals.get('rsi'),
                 'drawdown_pct':     b_signals.get('drawdown_pct'),
-                'ytd_pct':          b_signals.get('ytd_pct'),
+                'change_1y_pct':    b_signals.get('change_1y_pct'),
                 'high_52w':         b_signals.get('high_52w'),
                 'etf_count':        entry['etf_count'],
                 'total_weight':     entry['total_weight'],

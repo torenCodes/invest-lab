@@ -1261,7 +1261,10 @@ function renderDeepValueCards(items) {
           '</div>' +
           '<div class="card-price">' +
             '<div class="price-value">' + fmtPrice(s.price) + '</div>' +
-            '<div class="price-change ' + changeClass(s.ytd_pct) + '">' + fmtPct(s.ytd_pct) + ' YTD</div>' +
+            // Lists saved before Dec 31 2026 carry a year-to-date figure instead
+            (s.change_1y_pct != null
+              ? '<div class="price-change ' + changeClass(s.change_1y_pct) + '">' + fmtPct(s.change_1y_pct) + ' 1Y</div>'
+              : '<div class="price-change ' + changeClass(s.ytd_pct) + '">' + fmtPct(s.ytd_pct) + ' YTD</div>') +
           '</div>' +
         '</div>' +
       '</div>' +
@@ -1412,13 +1415,13 @@ var LEGEND_DEEPVALUE =
     '<div class="legend-grid">' +
       '<div class="legend-section" style="margin-top:0;padding-top:0;border-top:none">The Underdog Factor</div>' +
       '<div class="legend-item"><strong>Quality Score (0-100)</strong> &mdash; Fundamental business strength: gross margin, operating margin, ROE, revenue growth, free cash flow, debt levels, and ETF consensus.</div>' +
-      '<div class="legend-item"><strong>Beaten-Up Score (0-100)</strong> &mdash; How far the stock has fallen: 52-week drawdown, YTD loss, RSI oversold reading, and price below 200-day moving average.</div>' +
+      '<div class="legend-item"><strong>Beaten-Up Score (0-100)</strong> &mdash; How far the stock has fallen: 52-week drawdown, 12-month loss, RSI oversold reading, and price below 200-day moving average.</div>' +
       '<div class="legend-item"><strong>Recovery Bonus (0-30)</strong> &mdash; Catalysts suggesting a rebound: insider buying, recent earnings beats, and price stabilization.</div>' +
       '<div class="legend-item"><strong>Composite Score</strong> &mdash; Quality &times; 45% + Beaten-Up &times; 40% + Recovery Bonus. The best underdogs score high on both quality AND beaten-up.</div>' +
       '<div class="legend-section">Key Metrics</div>' +
       '<div class="legend-item"><strong>RSI (14d)</strong> &mdash; Relative Strength Index. Below 30 = oversold (potentially a buying opportunity). Above 70 = overbought.</div>' +
       '<div class="legend-item"><strong>52w Drawdown</strong> &mdash; How far the stock has dropped from its 52-week high. Larger drawdowns = more beaten-up.</div>' +
-      '<div class="legend-item"><strong>YTD</strong> &mdash; Year-to-date return. Shows how much the stock has gained or lost this calendar year.</div>' +
+      '<div class="legend-item"><strong>1Y</strong> &mdash; 12-month return. Shows how much the stock has gained or lost over the past year.</div>' +
       '<div class="legend-item"><strong>Gross Margin</strong> &mdash; Revenue minus cost of goods, as a %. High margins mean pricing power and profitability.</div>' +
       '<div class="legend-item"><strong>ROE</strong> &mdash; Return on Equity. How efficiently a company turns shareholder equity into profit. &gt;15% is strong.</div>' +
       '<div class="legend-section">Grades</div>' +
