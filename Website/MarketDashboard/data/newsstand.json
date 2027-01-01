@@ -1,15 +1,15 @@
 {
-  "scan_time": "2027-01-01T02:11:53.516918+00:00",
+  "scan_time": "2027-01-01T15:30:33.230393+00:00",
   "next_scan_info": "Weekdays at 10:30am, 1pm, 4pm ET",
   "trading_conditions": {
     "verdict": "Risk-Off",
-    "score": -2,
-    "headline": "Today's tape is working against the longer-term trend: SPY -0.90% and off its highs. Most of the inputs are negative, and together they show a market working against rising prices. Volume is under its 50-day norm, though that is ordinary for late December. It points to a slow tape rather than a warning sign.",
+    "score": -5,
+    "headline": "Today's tape is working against the longer-term trend: SPY -0.85% and off its highs, with only 1 of 11 sectors green. Most of the inputs are negative, and together they show a market working against rising prices. Volume is under its 50-day norm, though that is ordinary for late December. It points to a slow tape rather than a warning sign.",
     "signals": [
       {
         "label": "Today's tape",
         "sub": "Session move + breadth",
-        "value": "-0.90%",
+        "value": "-0.85%",
         "read": "Weak",
         "tone": "bad"
       },
@@ -23,9 +23,9 @@
       {
         "label": "5-day momentum",
         "sub": "SPY one-week change",
-        "value": "+0.1%",
-        "read": "Firm",
-        "tone": "good"
+        "value": "-1.5%",
+        "read": "Weak",
+        "tone": "bad"
       },
       {
         "label": "Participation",
@@ -49,22 +49,22 @@
         "tone": "neutral"
       }
     ],
-    "updated": "2027-01-01T02:11:56.244194+00:00",
+    "updated": "2027-01-01T15:30:35.494561+00:00",
     "session": {
-      "change_pct": -0.9,
-      "from_open_pct": -0.92,
-      "range_pos": 0.267,
-      "sectors_green": null,
-      "sectors_total": null,
+      "change_pct": -0.85,
+      "from_open_pct": -0.67,
+      "range_pos": 0.449,
+      "sectors_green": 1,
+      "sectors_total": 11,
       "live": false,
-      "detail": "-0.90% vs prior close \u00b7 mid-range (27% of range) \u00b7 last completed session"
+      "detail": "-0.85% vs prior close \u00b7 mid-range (45% of range) \u00b7 1/11 sectors green \u00b7 last completed session"
     },
     "participation": {
-      "ratio": 0.782,
+      "ratio": 0.783,
       "expected": null,
       "adjusted": null,
       "direction": "fading",
-      "drift_pct": -29.7,
+      "drift_pct": -29.5,
       "detail": "43M vs 55M avg"
     }
   }
