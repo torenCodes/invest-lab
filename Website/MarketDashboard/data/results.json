@@ -1,44 +1,13 @@
 {
-  "scan_time": "2027-01-01T15:15:39.416858+00:00",
+  "scan_time": "2027-01-01T16:28:18.691569+00:00",
   "next_scan_info": "Weekdays 9:35am, 11:30am & 1:30pm ET",
   "total_scanned": 63,
   "universe_source": "Yahoo screener (custom): gainers + most active",
   "social_sources": {
     "apewisdom": 100,
-    "stocktwits_trending": 14
+    "stocktwits_trending": 22
   },
   "day_trades": [
-    {
-      "ticker": "SLS",
-      "name": "Sellas Life Sciences Group Inc",
-      "sector": "Biotechnology",
-      "current_price": 10.26,
-      "change_pct": 7.66,
-      "high": 10.4899,
-      "low": 9.53,
-      "open": 9.56,
-      "prev_close": 9.53,
-      "score": 43,
-      "signals": [
-        "Top gainer (+7.7%)",
-        "Strong move (+7.7%)",
-        "Yahoo trending (#7)",
-        "Closing strong",
-        "Sector leader (Biotechnology)"
-      ],
-      "reddit_mentions": 0,
-      "market_cap": 2052739199.0,
-      "is_gainer": true,
-      "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/SLS.png",
-      "weburl": "https://www.sellaslifesciences.com",
-      "yahoo_trending_rank": 7,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": null
-      },
-      "score_normalized": 61
-    },
     {
       "ticker": "FCX",
       "name": "Freeport-McMoRan Inc",
@@ -49,11 +18,12 @@
       "low": 55.5,
       "open": 55.809999999999995,
       "prev_close": 50.03,
-      "score": 33,
+      "score": 41,
       "signals": [
         "Top gainer (+12.6%)",
         "High volume",
         "Strong move (+12.6%)",
+        "Unusual volume (Finviz)",
         "Sector leader (Metals & Mining)"
       ],
       "reddit_mentions": 0,
@@ -67,67 +37,7 @@
         "upcoming": null,
         "recent": null
       },
-      "score_normalized": 46
-    },
-    {
-      "ticker": "BFLY",
-      "name": "Butterfly Network, Inc.",
-      "sector": "Health Care",
-      "current_price": 5.12,
-      "change_pct": 6.0041,
-      "high": 5.12,
-      "low": 4.79,
-      "open": 4.88,
-      "prev_close": 4.83,
-      "score": 31,
-      "signals": [
-        "Top gainer (+6.0%)",
-        "Strong move (+6.0%)",
-        "Closing strong",
-        "Sector leader (Health Care)"
-      ],
-      "reddit_mentions": 0,
-      "market_cap": 1291841153.0,
-      "is_gainer": true,
-      "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950742369056.png",
-      "weburl": "https://www.butterflynetwork.com/",
-      "yahoo_trending_rank": null,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": null
-      },
-      "score_normalized": 44
-    },
-    {
-      "ticker": "BOT",
-      "name": "RoboStrategy Inc",
-      "sector": "N/A",
-      "current_price": 23.54,
-      "change_pct": 6.4677,
-      "high": 24.07,
-      "low": 21.9,
-      "open": 21.91,
-      "prev_close": 22.11,
-      "score": 31,
-      "signals": [
-        "Top gainer (+6.5%)",
-        "Strong move (+6.5%)",
-        "Closing strong",
-        "Sector leader (N/A)"
-      ],
-      "reddit_mentions": 0,
-      "market_cap": 579070000.0,
-      "is_gainer": true,
-      "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950967630306.png",
-      "weburl": "https://www.robostrategy.co",
-      "yahoo_trending_rank": null,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": null
-      },
-      "score_normalized": 44
+      "score_normalized": 58
     },
     {
       "ticker": "EDHL",
@@ -139,10 +49,11 @@
       "low": 8.17,
       "open": 8.2,
       "prev_close": 8.18,
-      "score": 31,
+      "score": 39,
       "signals": [
         "Top gainer (+6.4%)",
         "Strong move (+6.4%)",
+        "Unusual volume (Finviz)",
         "Closing strong",
         "Sector leader (Media)"
       ],
@@ -157,7 +68,7 @@
         "upcoming": null,
         "recent": null
       },
-      "score_normalized": 44
+      "score_normalized": 55
     },
     {
       "ticker": "HUN",
@@ -169,10 +80,11 @@
       "low": 7.66,
       "open": 7.71,
       "prev_close": 7.59,
-      "score": 31,
+      "score": 39,
       "signals": [
         "Top gainer (+6.7%)",
         "Strong move (+6.7%)",
+        "Unusual volume (Finviz)",
         "Closing strong",
         "Sector leader (Chemicals)"
       ],
@@ -187,14 +99,104 @@
         "upcoming": null,
         "recent": null
       },
-      "score_normalized": 44
+      "score_normalized": 55
+    },
+    {
+      "ticker": "IE",
+      "name": "Ivanhoe Electric Inc.",
+      "sector": "Metals & Mining",
+      "current_price": 6.17,
+      "change_pct": 16.8561,
+      "high": 6.4,
+      "low": 5.935,
+      "open": 6.109999999999999,
+      "prev_close": 5.28,
+      "score": 34,
+      "signals": [
+        "Top gainer (+16.9%)",
+        "Strong move (+16.9%)",
+        "Unusual volume (Finviz)",
+        "Closing strong"
+      ],
+      "reddit_mentions": 0,
+      "market_cap": 842828896.0,
+      "is_gainer": true,
+      "is_active": false,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950811766376.png",
+      "weburl": "https://ivanhoeelectric.com",
+      "yahoo_trending_rank": null,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": null
+      },
+      "score_normalized": 48
+    },
+    {
+      "ticker": "OLN",
+      "name": "Olin Corp",
+      "sector": "Chemicals",
+      "current_price": 14.72,
+      "change_pct": 6.0519,
+      "high": 14.8,
+      "low": 13.945,
+      "open": 14,
+      "prev_close": 13.88,
+      "score": 34,
+      "signals": [
+        "Top gainer (+6.1%)",
+        "Strong move (+6.1%)",
+        "Unusual volume (Finviz)",
+        "Closing strong"
+      ],
+      "reddit_mentions": 0,
+      "market_cap": 1582399541.0,
+      "is_gainer": true,
+      "is_active": false,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/OLN.png",
+      "weburl": "https://www.olin.com/",
+      "yahoo_trending_rank": null,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": null
+      },
+      "score_normalized": 48
+    },
+    {
+      "ticker": "TGB",
+      "name": "Trekor Metals Limited",
+      "sector": "Metals & Mining",
+      "current_price": 7.2,
+      "change_pct": 24.3523,
+      "high": 7.33,
+      "low": 6.84,
+      "open": 6.87,
+      "prev_close": 5.79,
+      "score": 34,
+      "signals": [
+        "Top gainer (+24.4%)",
+        "Strong move (+24.4%)",
+        "Unusual volume (Finviz)",
+        "Closing strong"
+      ],
+      "reddit_mentions": 0,
+      "market_cap": 3066244436.0,
+      "is_gainer": true,
+      "is_active": false,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/TKO.TO.png",
+      "weburl": "https://www.trekormetals.com",
+      "yahoo_trending_rank": null,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": null
+      },
+      "score_normalized": 48
     }
   ],
   "buzz_source": "news",
   "reddit_cards": [
     {
       "ticker": "NVDA",
-      "mentions": 11,
+      "mentions": 9,
       "name": "Nvidia Corp",
       "sector": "Semiconductors",
       "current_price": 134.88,
@@ -206,15 +208,15 @@
       "market_cap": 3280079956055.0,
       "score": 0,
       "signals": [
-        "News buzz (11 mentions)"
+        "News buzz (9 mentions)"
       ],
-      "reddit_mentions": 11,
+      "reddit_mentions": 9,
       "is_gainer": false,
       "is_active": false,
       "yahoo_trending_rank": null,
       "social": {
-        "trend_pct": -47,
-        "reddit": 81,
+        "trend_pct": -51,
+        "reddit": 69,
         "st_bull": 92,
         "st_msgs": 30,
         "sources": [
@@ -236,7 +238,7 @@
     },
     {
       "ticker": "AAPL",
-      "mentions": 8,
+      "mentions": 5,
       "name": "Apple Inc.",
       "sector": "Technology",
       "current_price": 337.37,
@@ -248,16 +250,16 @@
       "market_cap": 4940651273835.0,
       "score": 0,
       "signals": [
-        "News buzz (8 mentions)"
+        "News buzz (5 mentions)"
       ],
-      "reddit_mentions": 8,
+      "reddit_mentions": 5,
       "is_gainer": false,
       "is_active": false,
       "yahoo_trending_rank": null,
       "social": {
-        "trend_pct": -50,
+        "trend_pct": -47,
         "reddit": 8,
-        "st_bull": 80,
+        "st_bull": 88,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -271,29 +273,28 @@
       "score_normalized": 0
     },
     {
-      "ticker": "MSFT",
-      "mentions": 7,
-      "name": "Microsoft Corporation",
-      "sector": "Technology",
-      "current_price": 457.35,
-      "change_pct": -1.0429,
-      "high": 462.6,
-      "low": 452.97,
-      "open": 461.4,
-      "prev_close": 462.17,
-      "market_cap": 3432164335957.0,
+      "ticker": "BA",
+      "mentions": 4,
+      "name": "Boeing Co",
+      "sector": "Aerospace & Defense",
+      "current_price": 159.01,
+      "change_pct": -0.9839,
+      "high": 159.995,
+      "low": 157.77,
+      "open": 159.44,
+      "prev_close": 160.59,
+      "market_cap": 127259534757.0,
       "score": 0,
       "signals": [
-        "News buzz (7 mentions)"
+        "News buzz (4 mentions)"
       ],
-      "reddit_mentions": 7,
+      "reddit_mentions": 4,
       "is_gainer": false,
       "is_active": false,
       "yahoo_trending_rank": null,
       "social": {
-        "trend_pct": -18,
-        "reddit": 9,
-        "st_bull": 91,
+        "reddit": 4,
+        "st_bull": 25,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -318,11 +319,11 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 91,
+      "mentions": 76,
       "social": {
-        "trend_pct": -36,
-        "reddit": 91,
-        "st_bull": 54,
+        "trend_pct": -46,
+        "reddit": 76,
+        "st_bull": 58,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -353,10 +354,10 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 37,
+      "mentions": 34,
       "social": {
-        "trend_pct": 28,
-        "reddit": 37,
+        "trend_pct": 26,
+        "reddit": 34,
         "sources": [
           "Reddit"
         ]
@@ -381,7 +382,7 @@
       "is_active": false,
       "mentions": 33,
       "social": {
-        "trend_pct": -39,
+        "trend_pct": -35,
         "reddit": 33,
         "sources": [
           "Reddit"
@@ -1093,6 +1094,57 @@
   },
   "reddit_feed": [
     {
+      "id": "ff3cdc50c36e2bd60c91b48f057de213205e6e6a9f7be3a505c0f1a209329e9f",
+      "title": "Tesla's European Comeback Could Get Another Boost",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "TSLA"
+      ],
+      "hours_ago": 0.7,
+      "url": "https://www.fool.com/investing/2027/01/01/tesla-s-european-comeback-could-get-another-boost/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "id": "aa00c2f37a00cb7f8193839c3de95d30c47c6afc3365d772c8d6c200350d0e6d",
+      "title": "ROSEN, SKILLED TRIAL ATTORNEYS, Encourages Corteva, Inc. Investors to Secure Counsel Before Important Deadline in Securi",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "CTVA",
+        "BA",
+        "BApA",
+        "NOW"
+      ],
+      "hours_ago": 1.0,
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429011/673/en/rosen-skilled-trial-attorneys-encourages-corteva-inc-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-ctva.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "BA"
+      ]
+    },
+    {
+      "id": "f31294ba2856cef8babe850e9f2f2045de5556a061a5daf18651f5e9ac8e42a8",
+      "title": "ROSEN, A RANKED AND LEADING LAW FIRM, Encourages The Boeing Company Investors to Secure Counsel Before Important Deadlin",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "BA",
+        "BApA",
+        "CTVA",
+        "NOW"
+      ],
+      "hours_ago": 1.3,
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429010/673/en/rosen-a-ranked-and-leading-law-firm-encourages-the-boeing-company-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-lawsuit-ba.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "BA"
+      ]
+    },
+    {
       "id": "5d00ee53898d6c2128e14c844649e50011f470e1a5e27a401a3851040153f187",
       "title": "Sandisk or Micron: Here's the Stock I Think Is Better Protected If Memory Prices Fall",
       "subreddit": "The Motley Fool",
@@ -1101,11 +1153,27 @@
         "SNDK",
         "MU"
       ],
-      "hours_ago": 0.7,
+      "hours_ago": 2.0,
       "url": "https://www.fool.com/investing/2027/01/01/sandisk-or-micron-here-s-the-stock-i-think-is-better-protected-if-memory-prices-fall/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
         "MU"
+      ]
+    },
+    {
+      "id": "b901c9494e571332d56f8f333c0981c6be2ddfe8c2ea6c37673c08b6efbe5dc0",
+      "title": "If You'd Invested $10,000 in Boeing 10 Years Ago, Here's How Much You'd Have Today",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "BA",
+        "BApA"
+      ],
+      "hours_ago": 3.7,
+      "url": "https://www.fool.com/investing/2027/01/01/if-youd-invested-10000-in-boeing-10-years-ago-heres-how-much-youd-have-today/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "BA"
       ]
     },
     {
@@ -1120,13 +1188,12 @@
         "MSFT",
         "AMD"
       ],
-      "hours_ago": 2.7,
+      "hours_ago": 4.0,
       "url": "https://www.fool.com/investing/2027/01/01/meet-unstoppable-vanguard-etf-44-8-portfolio-parked-apple-nvidia-microsoft/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
         "AAPL",
-        "NVDA",
-        "MSFT"
+        "NVDA"
       ]
     },
     {
@@ -1141,7 +1208,7 @@
         "MRK",
         "VLO"
       ],
-      "hours_ago": 2.8,
+      "hours_ago": 4.0,
       "url": "https://www.fool.com/investing/breakfast-news/2027/01/01/breakfast-news/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1160,7 +1227,7 @@
         "GOOGM",
         "GOOGN"
       ],
-      "hours_ago": 3.5,
+      "hours_ago": 4.7,
       "url": "https://www.fool.com/investing/2027/01/01/alphabet-could-make-as-many-ai-chips-as-nvidia-next-year-heres-what-that-could-mean-for-nvidia-stock-in-2027/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1177,7 +1244,7 @@
         "NVDA",
         "FMC"
       ],
-      "hours_ago": 3.5,
+      "hours_ago": 4.7,
       "url": "https://www.globenewswire.com/news-release/2027/01/01/3428992/9788/en/intel-corporation-nasdaq-intc-investors-bronstein-gewirtz-grossman-files-class-action-lawsuit-lead-plaintiff-deadline-january-12-2027.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1192,7 +1259,7 @@
       "tickers": [
         "NVDA"
       ],
-      "hours_ago": 3.5,
+      "hours_ago": 4.7,
       "url": "https://www.globenewswire.com/news-release/2027/01/01/3428991/9788/en/shareholder-alert-bronstein-gewirtz-grossman-llc-announces-class-action-against-nvidia-corporation-nasdaq-nvda-investors-who-suffered-losses-are-encouraged-to-contact-the-firm.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1211,7 +1278,7 @@
         "GOOGN",
         "AAPL"
       ],
-      "hours_ago": 3.7,
+      "hours_ago": 5.0,
       "url": "https://www.fool.com/investing/2027/01/01/10-stock-market-predictions-for-2027/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1230,12 +1297,11 @@
         "NVDA",
         "GOOG"
       ],
-      "hours_ago": 4.0,
+      "hours_ago": 5.2,
       "url": "https://www.fool.com/investing/2027/01/01/investing-usd357-per-month-in-this-1-etf-could-give-you-a-usd100-000-portfolio-in-10-years-but-there-s-1-big-risk/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
         "AAPL",
-        "MSFT",
         "NVDA"
       ]
     },
@@ -1250,7 +1316,7 @@
         "SKHY",
         "KXIAY"
       ],
-      "hours_ago": 4.4,
+      "hours_ago": 5.6,
       "url": "https://www.fool.com/coverage/better-buy/2027/01/01/micron-vs-sandisk-which-stock-could-win-big-as-the-ai-memory-boom-faces-a-major-test-in-2027/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1265,7 +1331,7 @@
       "tickers": [
         "TSLA"
       ],
-      "hours_ago": 4.8,
+      "hours_ago": 6.0,
       "url": "https://www.fool.com/investing/2027/01/01/is-a-29990-cybercab-a-better-investment-than-29990-of-tesla-stock/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
@@ -1280,32 +1346,11 @@
       "tickers": [
         "MU"
       ],
-      "hours_ago": 4.8,
+      "hours_ago": 6.0,
       "url": "https://www.fool.com/investing/2027/01/01/a-major-research-firm-says-memory-prices-are-cooling-does-that-make-micron-a-sell/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
         "MU"
-      ]
-    },
-    {
-      "id": "b902209a5b8637986372e71229d6f1643f3a00a266a87ef3456e64e338abb227",
-      "title": "Is Fidelity Quality Factor ETF (FQAL) a Strong ETF Right Now?",
-      "subreddit": "Zacks Investment Research",
-      "ups": 0,
-      "tickers": [
-        "FQAL",
-        "AAPL",
-        "MSFT",
-        "NVDA",
-        "IVV"
-      ],
-      "hours_ago": 4.9,
-      "url": "https://www.zacks.com/stock/news/3053774/is-fidelity-quality-factor-etf-fqal-a-strong-etf-right-now?cid=CS-ZC-FT-smart_beta_etf-3053774",
-      "is_news": true,
-      "confirmed_tickers": [
-        "AAPL",
-        "MSFT",
-        "NVDA"
       ]
     }
   ]
