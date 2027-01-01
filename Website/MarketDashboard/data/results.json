@@ -1,44 +1,13 @@
 {
-  "scan_time": "2027-01-01T18:28:22.921101+00:00",
+  "scan_time": "2027-01-01T20:39:08.646677+00:00",
   "next_scan_info": "Weekdays 9:35am, 11:30am & 1:30pm ET",
   "total_scanned": 63,
   "universe_source": "Yahoo screener (custom): gainers + most active",
   "social_sources": {
     "apewisdom": 100,
-    "stocktwits_trending": 24
+    "stocktwits_trending": 25
   },
   "day_trades": [
-    {
-      "ticker": "SLS",
-      "name": "Sellas Life Sciences Group Inc",
-      "sector": "Biotechnology",
-      "current_price": 10.26,
-      "change_pct": 7.66,
-      "high": 10.4899,
-      "low": 9.53,
-      "open": 9.56,
-      "prev_close": 9.53,
-      "score": 43,
-      "signals": [
-        "Top gainer (+7.7%)",
-        "Strong move (+7.7%)",
-        "Yahoo trending (#7)",
-        "Closing strong",
-        "Sector leader (Biotechnology)"
-      ],
-      "reddit_mentions": 0,
-      "market_cap": 2052739199.0,
-      "is_gainer": true,
-      "is_active": false,
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/SLS.png",
-      "weburl": "https://www.sellaslifesciences.com",
-      "yahoo_trending_rank": 7,
-      "earnings_info": {
-        "upcoming": null,
-        "recent": null
-      },
-      "score_normalized": 61
-    },
     {
       "ticker": "FCX",
       "name": "Freeport-McMoRan Inc",
@@ -133,6 +102,36 @@
       "score_normalized": 55
     },
     {
+      "ticker": "AGLT",
+      "name": "Agility Robotics, Inc.",
+      "sector": "Machinery",
+      "current_price": 13.99,
+      "change_pct": 5.188,
+      "high": 14.26,
+      "low": 13.39,
+      "open": 13.495,
+      "prev_close": 13.3,
+      "score": 34,
+      "signals": [
+        "Top gainer (+5.2%)",
+        "Strong move (+5.2%)",
+        "Yahoo trending (#14)",
+        "Closing strong"
+      ],
+      "reddit_mentions": 0,
+      "market_cap": 3219795374.0,
+      "is_gainer": true,
+      "is_active": false,
+      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/960005177896.png",
+      "weburl": "https://www.agilityrobotics.com",
+      "yahoo_trending_rank": 14,
+      "earnings_info": {
+        "upcoming": null,
+        "recent": null
+      },
+      "score_normalized": 48
+    },
+    {
       "ticker": "IE",
       "name": "Ivanhoe Electric Inc.",
       "sector": "Metals & Mining",
@@ -196,6 +195,76 @@
   "buzz_source": "news",
   "reddit_cards": [
     {
+      "ticker": "SYK",
+      "mentions": 8,
+      "name": "Stryker Corporation",
+      "sector": "Health Care",
+      "current_price": 289.65,
+      "change_pct": -0.9473,
+      "high": 291,
+      "low": 287.94,
+      "open": 290.05,
+      "prev_close": 292.42,
+      "market_cap": 111321670116.0,
+      "score": 0,
+      "signals": [
+        "News buzz (8 mentions)"
+      ],
+      "reddit_mentions": 8,
+      "is_gainer": false,
+      "is_active": false,
+      "yahoo_trending_rank": null,
+      "social": {
+        "reddit": 8,
+        "st_bull": 100,
+        "st_msgs": 30,
+        "sources": [
+          "Reddit",
+          "StockTwits"
+        ]
+      },
+      "earnings_info": {
+        "upcoming": null,
+        "recent": null
+      },
+      "score_normalized": 0
+    },
+    {
+      "ticker": "FRHC",
+      "mentions": 7,
+      "name": "Freedom Holding Corp.",
+      "sector": "Financial Services",
+      "current_price": 180.9,
+      "change_pct": -2.3798,
+      "high": 187.015,
+      "low": 180.54,
+      "open": 184.17999999999998,
+      "prev_close": 185.31,
+      "market_cap": 11823666278.0,
+      "score": 0,
+      "signals": [
+        "News buzz (7 mentions)"
+      ],
+      "reddit_mentions": 7,
+      "is_gainer": false,
+      "is_active": false,
+      "yahoo_trending_rank": null,
+      "social": {
+        "reddit": 7,
+        "st_bull": 29,
+        "st_msgs": 30,
+        "sources": [
+          "Reddit",
+          "StockTwits"
+        ]
+      },
+      "earnings_info": {
+        "upcoming": null,
+        "recent": null
+      },
+      "score_normalized": 0
+    },
+    {
       "ticker": "FRVO",
       "mentions": 6,
       "name": "Fervo Energy Co",
@@ -231,29 +300,22 @@
       "score_normalized": 0
     },
     {
-      "ticker": "TSLA",
-      "mentions": 4,
-      "name": "Tesla Inc",
-      "sector": "Automobiles",
-      "current_price": 390.03,
-      "change_pct": 0.6425,
-      "high": 393.19,
-      "low": 383.6,
-      "open": 387.49,
-      "prev_close": 387.54,
-      "market_cap": 1531851891047.0,
+      "ticker": "NVDA",
+      "name": "Nvidia Corp",
+      "sector": "Semiconductors",
+      "current_price": 134.88,
+      "change_pct": -1.3097,
+      "market_cap": 3280079956055.0,
       "score": 0,
-      "signals": [
-        "News buzz (4 mentions)"
-      ],
-      "reddit_mentions": 4,
+      "signals": [],
+      "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "yahoo_trending_rank": null,
+      "mentions": 50,
       "social": {
-        "trend_pct": -67,
-        "reddit": 15,
-        "st_bull": 91,
+        "trend_pct": -58,
+        "reddit": 50,
+        "st_bull": 85,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -262,43 +324,13 @@
       },
       "earnings_info": {
         "upcoming": null,
-        "recent": null
-      },
-      "score_normalized": 0
-    },
-    {
-      "ticker": "GOOG",
-      "mentions": 3,
-      "name": "Alphabet Inc.",
-      "sector": "Media",
-      "current_price": 277.72,
-      "change_pct": -0.2407,
-      "high": 278.3,
-      "low": 274.64,
-      "open": 277.01,
-      "prev_close": 278.39,
-      "market_cap": 3457687500000.0,
-      "score": 0,
-      "signals": [
-        "News buzz (3 mentions)"
-      ],
-      "reddit_mentions": 3,
-      "is_gainer": false,
-      "is_active": false,
-      "yahoo_trending_rank": null,
-      "social": {
-        "trend_pct": -70,
-        "reddit": 10,
-        "st_bull": 43,
-        "st_msgs": 30,
-        "sources": [
-          "Reddit",
-          "StockTwits"
-        ]
-      },
-      "earnings_info": {
-        "upcoming": null,
-        "recent": null
+        "recent": {
+          "period": "2026-12-31",
+          "actual": 2.68,
+          "estimate": 2.53,
+          "beat": true,
+          "surprise_pct": 6.1
+        }
       },
       "score_normalized": 0
     },
@@ -314,15 +346,12 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 58,
+      "mentions": 31,
       "social": {
-        "trend_pct": -56,
-        "reddit": 58,
-        "st_bull": 60,
-        "st_msgs": 30,
+        "trend_pct": -76,
+        "reddit": 31,
         "sources": [
-          "Reddit",
-          "StockTwits"
+          "Reddit"
         ]
       },
       "earnings_info": {
@@ -333,38 +362,6 @@
           "estimate": 39.49,
           "beat": true,
           "surprise_pct": 1.1
-        }
-      },
-      "score_normalized": 0
-    },
-    {
-      "ticker": "NVDA",
-      "name": "Nvidia Corp",
-      "sector": "Semiconductors",
-      "current_price": 134.88,
-      "change_pct": -1.3097,
-      "market_cap": 3280079956055.0,
-      "score": 0,
-      "signals": [],
-      "reddit_mentions": 0,
-      "is_gainer": false,
-      "is_active": false,
-      "mentions": 53,
-      "social": {
-        "trend_pct": -62,
-        "reddit": 53,
-        "sources": [
-          "Reddit"
-        ]
-      },
-      "earnings_info": {
-        "upcoming": null,
-        "recent": {
-          "period": "2026-12-31",
-          "actual": 2.68,
-          "estimate": 2.53,
-          "beat": true,
-          "surprise_pct": 6.1
         }
       },
       "score_normalized": 0
@@ -381,10 +378,10 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 23,
+      "mentions": 17,
       "social": {
-        "trend_pct": -55,
-        "reddit": 23,
+        "trend_pct": -65,
+        "reddit": 17,
         "sources": [
           "Reddit"
         ]
@@ -1095,19 +1092,177 @@
   },
   "reddit_feed": [
     {
-      "id": "d453ee1617d4c0632e318f0ca676f90574472b0b5048369dc5def4f2ae3217d2",
-      "title": "Is SpaceX Stock a Buy Below $160?",
+      "id": "ed97891b6a32f32a65f27b648fe7620ab02e210e34769879d65c7ce50f772c7b",
+      "title": "2 Quantum Computing Stocks That Could Help Make You a Fortune",
       "subreddit": "The Motley Fool",
       "ups": 0,
       "tickers": [
-        "SPCX",
-        "TSLA"
+        "IONQ",
+        "QNT",
+        "NVDA"
       ],
-      "hours_ago": 0.5,
-      "url": "https://www.fool.com/investing/2027/01/01/is-spacex-stock-a-buy-below-160/?source=iedfolrf0000001",
+      "hours_ago": 1.2,
+      "url": "https://www.fool.com/investing/2027/01/01/2-quantum-computing-stocks-that-could-help-make-you-a-fortune/?source=iedfolrf0000001",
       "is_news": true,
       "confirmed_tickers": [
-        "TSLA"
+        "NVDA"
+      ]
+    },
+    {
+      "id": "b780e06604a9f0a40f081537fe24dd8e11d74c24352b8dbb57e0006053a2dbee",
+      "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "NVDA"
+      ],
+      "hours_ago": 1.7,
+      "url": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "c38f0298eb13ad7fbb8ac9dede3b5fd6895049a0bbc17c1fa611c212bf6e1e9a",
+      "title": "Kaplan Fox Notifies Stryker Corporation (NYSE: SYK) Investors of a Securities Class Action Deadline on February 22, 2027",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "SYK",
+        "FRHC",
+        "CAT"
+      ],
+      "hours_ago": 2.0,
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429030/1020/en/kaplan-fox-notifies-stryker-corporation-nyse-syk-investors-of-a-securities-class-action-deadline-on-february-22-2027.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "SYK",
+        "FRHC"
+      ]
+    },
+    {
+      "id": "13d6454db9397c9f1ac5fe58b519ba71a0928a2bb39a7bd7e1673ad250b2245b",
+      "title": "Kaplan Fox Reminds Investors of an Ongoing Investigation into Freedom Holding Corp. (NASDAQ: FRHC) for Possible Securiti",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "FRHC"
+      ],
+      "hours_ago": 2.0,
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429029/1020/en/kaplan-fox-reminds-investors-of-an-ongoing-investigation-into-freedom-holding-corp-nasdaq-frhc-for-possible-securities-law-violations.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "FRHC"
+      ]
+    },
+    {
+      "id": "3171c3b2f60bf9a8a627086de13ea7d3b65b6afb26f8a3e4438dc289b589fdd1",
+      "title": "The Best Growth Stocks to Buy in 2027 With $1,000",
+      "subreddit": "The Motley Fool",
+      "ups": 0,
+      "tickers": [
+        "NVDA",
+        "ANT",
+        "MU"
+      ],
+      "hours_ago": 2.2,
+      "url": "https://www.fool.com/investing/2027/01/01/the-best-growth-stocks-to-buy-in-2027-with-usd1-000/?source=iedfolrf0000001",
+      "is_news": true,
+      "confirmed_tickers": [
+        "NVDA",
+        "MU"
+      ]
+    },
+    {
+      "id": "bfaadd1b96baa1382c0d43ce471e8d4e0e58ce1482fe6d6733e0b41fc1ac0b4f",
+      "title": "Kaplan Fox Files a Federal Securities Class Action Against The Boeing Company (NYSE: BA) \u2013 Lead Plaintiff Deadline is Fe",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "BA",
+        "BApA",
+        "FRHC",
+        "SYK"
+      ],
+      "hours_ago": 2.2,
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429026/1020/en/kaplan-fox-files-a-federal-securities-class-action-against-the-boeing-company-nyse-ba-lead-plaintiff-deadline-is-february-2-2027.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "FRHC",
+        "SYK"
+      ]
+    },
+    {
+      "id": "64d253b06662a19e6ac722363000965ab855f35d1fd8055c1e49906b96bc8a4d",
+      "title": "Kaplan Fox Notifies Caterpillar Inc. (NYSE: CAT) Investors of a Securities Class Action Deadline on February 19, 2027",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "CAT",
+        "FRHC",
+        "SYK"
+      ],
+      "hours_ago": 2.2,
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429025/1020/en/kaplan-fox-notifies-caterpillar-inc-nyse-cat-investors-of-a-securities-class-action-deadline-on-february-19-2027.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "FRHC",
+        "SYK"
+      ]
+    },
+    {
+      "id": "fd90f899e932c9e374b36f7abe32fcef8a4385e696be599dbcbc6b46e4dc4847",
+      "title": "Kaplan Fox Notifies Investors of Trip.com Group Limited (NASDAQ: TCOM) of a Securities Fraud Class Action Deadline on Ja",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "TCOM",
+        "FRHC",
+        "SYK"
+      ],
+      "hours_ago": 2.3,
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429024/1020/en/kaplan-fox-notifies-investors-of-trip-com-group-limited-nasdaq-tcom-of-a-securities-fraud-class-action-deadline-on-january-25-2027.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "FRHC",
+        "SYK"
+      ]
+    },
+    {
+      "id": "060dc3108b0eacbc5f2b7da56281384a54172cf2308d3bd8d3ecb3ab0018f5b5",
+      "title": "Kaplan Fox Notifies Alignment Healthcare, Inc. (NASDAQ: ALHC) Investors of a Securities Class Action Deadline on Februar",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "ALHC",
+        "FRHC",
+        "SYK"
+      ],
+      "hours_ago": 2.3,
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429023/1020/en/kaplan-fox-notifies-alignment-healthcare-inc-nasdaq-alhc-investors-of-a-securities-class-action-deadline-on-february-19-2027.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "FRHC",
+        "SYK"
+      ]
+    },
+    {
+      "id": "383c2e909dd5bcdeaf0c7ae5bb9f9f35df23a6bc08d2a6c32d14d86d98eadc46",
+      "title": "Kaplan Fox Encourages Investors of Applied Aerospace & Defense, Inc. (NYSE: AADX) Who Suffered Losses to Contact the Fir",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "AADX",
+        "FRHC",
+        "SYK"
+      ],
+      "hours_ago": 2.4,
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429022/1020/en/kaplan-fox-encourages-investors-of-applied-aerospace-defense-inc-nyse-aadx-who-suffered-losses-to-contact-the-firm-before-february-22-2027.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "FRHC",
+        "SYK"
       ]
     },
     {
@@ -1120,11 +1275,12 @@
         "FRVO",
         "SYK"
       ],
-      "hours_ago": 0.6,
+      "hours_ago": 2.8,
       "url": "https://www.globenewswire.com/news-release/2027/01/01/3429018/1020/en/kaplan-fox-alerts-mntn-inc-nyse-mntn-investors-to-the-lead-plaintiff-deadline-on-january-19-2027.html",
       "is_news": true,
       "confirmed_tickers": [
-        "FRVO"
+        "FRVO",
+        "SYK"
       ]
     },
     {
@@ -1137,26 +1293,12 @@
         "MNTN",
         "SYK"
       ],
-      "hours_ago": 0.8,
+      "hours_ago": 3.0,
       "url": "https://www.globenewswire.com/news-release/2027/01/01/3429017/1020/en/kaplan-fox-alerts-fervo-energy-company-nasdaq-frvo-investors-to-the-lead-plaintiff-deadline-on-january-19-2027.html",
       "is_news": true,
       "confirmed_tickers": [
-        "FRVO"
-      ]
-    },
-    {
-      "id": "e66d9c71bb89a232c2cf49831eb913faba50d0b74ef7676e972a57f198012c16",
-      "title": "Tesla Is About to Do Something It Hasn't Done in 3 Years. Is the Stock a Buy?",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "TSLA"
-      ],
-      "hours_ago": 1.0,
-      "url": "https://www.fool.com/investing/2027/01/01/tesla-is-about-to-do-something-it-hasn-t-done-in-3-years-is-the-stock-a-buy/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "TSLA"
+        "FRVO",
+        "SYK"
       ]
     },
     {
@@ -1168,7 +1310,7 @@
         "CVRX",
         "FRVO"
       ],
-      "hours_ago": 1.4,
+      "hours_ago": 3.6,
       "url": "https://www.globenewswire.com/news-release/2027/01/01/3429016/673/en/cvrx-deadline-rosen-a-top-ranked-law-firm-encourages-cvrx-inc-investors-to-secure-counsel-before-important-january-8-deadline-in-securities-class-action-cvrx.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1183,7 +1325,7 @@
       "tickers": [
         "FRVO"
       ],
-      "hours_ago": 2.0,
+      "hours_ago": 4.2,
       "url": "https://www.globenewswire.com/news-release/2027/01/01/3429014/673/he/%D7%9E%D7%95%D7%A2%D7%93-%D7%90%D7%97%D7%A8%D7%95%D7%9F-%D7%91%D7%A2%D7%A0%D7%99%D7%99%D7%9F-fervo-%D7%9E%D7%A9%D7%A8%D7%93-%D7%A2%D7%95%D7%A8%D7%9B%D7%99-%D7%94%D7%93%D7%99%D7%9F-%D7%94%D7%9E%D7%95%D7%91%D7%99%D7%9C-%D7%A8%D7%95%D7%96%D7%9F-%D7%A7%D7%95%D7%A8%D7%90-%D7%9C%D7%9E%D7%A9%D7%A7%D7%99%D7%A2%D7%99%D7%9D-%D7%91%D7%97%D7%91%D7%A8%D7%AA-fervo-energy-%D7%9C%D7%94%D7%A1%D7%AA%D7%99%D7%99%D7%A2-%D7%91%D7%99%D7%99%D7%A2%D7%95%D7%A5-%D7%9E%D7%A9%D7%A4%D7%98%D7%99-%D7%9C%D7%A7%D7%A8%D7%90%D7%AA-%D7%9E%D7%95%D7%A2%D7%93-%D7%90%D7%97%D7%A8%D7%95%D7%9F-%D7%97%D7%A9%D7%95%D7%91-%D7%91%D7%9E%D7%A1%D7%92%D7%A8%D7%AA-%D7%AA%D7%91%D7%99%D7%A2%D7%94-%D7%99%D7%99%D7%A6%D7%95%D7%92%D7%99%D7%AA-%D7%91%D7%A0%D7%99%D7%99%D7%A8%D7%95%D7%AA-%D7%94%D7%A2%D7%A8%D7%9A-frvo.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1199,7 +1341,7 @@
         "FRVO",
         "RCAT"
       ],
-      "hours_ago": 2.0,
+      "hours_ago": 4.2,
       "url": "https://www.globenewswire.com/news-release/2027/01/01/3429015/673/en/fervo-deadline-rosen-a-top-ranked-law-firm-encourages-fervo-energy-company-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-frvo.html",
       "is_news": true,
       "confirmed_tickers": [
@@ -1215,99 +1357,11 @@
         "RCAT",
         "FRVO"
       ],
-      "hours_ago": 2.0,
+      "hours_ago": 4.2,
       "url": "https://www.globenewswire.com/news-release/2027/01/01/3429013/673/en/rosen-recognized-investor-counsel-encourages-red-cat-holdings-inc-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-rcat.html",
       "is_news": true,
       "confirmed_tickers": [
         "FRVO"
-      ]
-    },
-    {
-      "id": "c45424db634f02ec5b27d751c0488645cef7349bd53c8fdcb5114d66a28a1ff0",
-      "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock.",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "AVGO"
-      ],
-      "hours_ago": 2.2,
-      "url": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-communications-services-stock/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "GOOG"
-      ]
-    },
-    {
-      "id": "24f11de019815e5d8c2dfb4db3a279425bae12065800dfa67c154bcd81bc51be",
-      "title": "Britain's Warren Buffett, Chris Hohn, Holds Just 12 Stocks in The Children's Investment Fund. Here Are the Most Interest",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "GE"
-      ],
-      "hours_ago": 2.2,
-      "url": "https://www.fool.com/investing/2027/01/01/britains-warren-buffett-chris-hohn-holds-just-12-stocks-in-the-childrens-investment-fund-here-are-the-most-interesting-ones/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "GOOG"
-      ]
-    },
-    {
-      "id": "ff3cdc50c36e2bd60c91b48f057de213205e6e6a9f7be3a505c0f1a209329e9f",
-      "title": "Tesla's European Comeback Could Get Another Boost",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "TSLA"
-      ],
-      "hours_ago": 2.7,
-      "url": "https://www.fool.com/investing/2027/01/01/tesla-s-european-comeback-could-get-another-boost/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "TSLA"
-      ]
-    },
-    {
-      "id": "c194de36a87d6871c6c165b9b91181861c650883f6611d7b48cee65253b34072",
-      "title": "Why SentinelOne Stock Jumped This Week",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "BAC"
-      ],
-      "hours_ago": 3.3,
-      "url": "https://www.fool.com/coverage/market-movers/2027/01/01/why-sentinelone-stock-jumped-this-week/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "GOOG"
-      ]
-    },
-    {
-      "id": "5d00ee53898d6c2128e14c844649e50011f470e1a5e27a401a3851040153f187",
-      "title": "Sandisk or Micron: Here's the Stock I Think Is Better Protected If Memory Prices Fall",
-      "subreddit": "The Motley Fool",
-      "ups": 0,
-      "tickers": [
-        "SNDK",
-        "MU"
-      ],
-      "hours_ago": 4.0,
-      "url": "https://www.fool.com/investing/2027/01/01/sandisk-or-micron-here-s-the-stock-i-think-is-better-protected-if-memory-prices-fall/?source=iedfolrf0000001",
-      "is_news": true,
-      "confirmed_tickers": [
-        "MU"
       ]
     }
   ]
