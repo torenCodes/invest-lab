@@ -1,11 +1,11 @@
 {
-  "scan_time": "2027-01-01T21:44:28.906760+00:00",
+  "scan_time": "2027-01-01T22:48:58.589839+00:00",
   "next_scan_info": "Weekdays 9:35am, 11:30am & 1:30pm ET",
   "total_scanned": 63,
   "universe_source": "Yahoo screener (custom): gainers + most active",
   "social_sources": {
     "apewisdom": 100,
-    "stocktwits_trending": 20
+    "stocktwits_trending": 23
   },
   "day_trades": [
     {
@@ -23,7 +23,7 @@
         "Top gainer (+12.5%)",
         "High volume",
         "Strong move (+12.5%)",
-        "StockTwits trending (#20)",
+        "StockTwits trending (#15)",
         "Unusual volume (Finviz)",
         "Sector leader (Metals & Mining)"
       ],
@@ -193,32 +193,31 @@
       "score_normalized": 44
     }
   ],
-  "buzz_source": "trending",
+  "buzz_source": "news",
   "reddit_cards": [
     {
-      "ticker": "GOLD",
-      "mentions": 20,
-      "name": "Gold.com Inc",
-      "sector": "Distributors",
-      "current_price": 34.54,
-      "change_pct": 0.0869,
-      "high": 35.05,
-      "low": 34.34,
-      "open": 34.79,
-      "prev_close": 34.51,
-      "market_cap": 1006219987.0,
+      "ticker": "SYK",
+      "mentions": 8,
+      "name": "Stryker Corporation",
+      "sector": "Health Care",
+      "current_price": 289.61,
+      "change_pct": -0.9609,
+      "high": 291,
+      "low": 287.94,
+      "open": 290.04,
+      "prev_close": 292.42,
+      "market_cap": 111321670116.0,
       "score": 0,
       "signals": [
-        "Trending buzz (20 mentions)",
-        "Yahoo trending (#1)"
+        "News buzz (8 mentions)"
       ],
-      "reddit_mentions": 20,
+      "reddit_mentions": 8,
       "is_gainer": false,
       "is_active": false,
-      "yahoo_trending_rank": 1,
+      "yahoo_trending_rank": null,
       "social": {
-        "reddit": 20,
-        "st_bull": 50,
+        "reddit": 8,
+        "st_bull": 100,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -232,30 +231,28 @@
       "score_normalized": 0
     },
     {
-      "ticker": "KO",
-      "mentions": 18,
-      "name": "The Coca-Cola Company",
-      "sector": "Beverages",
-      "current_price": 93.24,
-      "change_pct": -0.9245,
-      "high": 94.1,
-      "low": 93.115,
-      "open": 94.05,
-      "prev_close": 94.11,
-      "market_cap": 404852032196.0,
+      "ticker": "FRHC",
+      "mentions": 7,
+      "name": "Freedom Holding Corp.",
+      "sector": "Financial Services",
+      "current_price": 180.87,
+      "change_pct": -2.396,
+      "high": 187.015,
+      "low": 180.54,
+      "open": 184.17,
+      "prev_close": 185.31,
+      "market_cap": 11823666278.0,
       "score": 0,
       "signals": [
-        "Trending buzz (18 mentions)",
-        "Yahoo trending (#3)"
+        "News buzz (7 mentions)"
       ],
-      "reddit_mentions": 18,
+      "reddit_mentions": 7,
       "is_gainer": false,
       "is_active": false,
-      "yahoo_trending_rank": 3,
+      "yahoo_trending_rank": null,
       "social": {
-        "trend_pct": 0,
-        "reddit": 18,
-        "st_bull": 89,
+        "reddit": 7,
+        "st_bull": 29,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -269,29 +266,28 @@
       "score_normalized": 0
     },
     {
-      "ticker": "QNT",
-      "mentions": 17,
-      "name": "Quantinuum Inc",
-      "sector": "Technology",
-      "current_price": 57.79,
-      "change_pct": -2.9392,
-      "high": 61.79,
-      "low": 56.74,
-      "open": 59.45,
-      "prev_close": 59.54,
-      "market_cap": 15826688129.0,
+      "ticker": "FRVO",
+      "mentions": 6,
+      "name": "Fervo Energy Co",
+      "sector": "Utilities",
+      "current_price": 16.39,
+      "change_pct": -0.6667,
+      "high": 16.85,
+      "low": 16.12,
+      "open": 16.43,
+      "prev_close": 16.5,
+      "market_cap": 4867843948.0,
       "score": 0,
       "signals": [
-        "Trending buzz (17 mentions)",
-        "Yahoo trending (#4)"
+        "News buzz (6 mentions)"
       ],
-      "reddit_mentions": 17,
+      "reddit_mentions": 6,
       "is_gainer": false,
       "is_active": false,
-      "yahoo_trending_rank": 4,
+      "yahoo_trending_rank": null,
       "social": {
-        "reddit": 17,
-        "st_bull": 83,
+        "reddit": 6,
+        "st_bull": 100,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -316,11 +312,11 @@
       "reddit_mentions": 0,
       "is_gainer": false,
       "is_active": false,
-      "mentions": 40,
+      "mentions": 35,
       "social": {
-        "trend_pct": -64,
-        "reddit": 40,
-        "st_bull": 59,
+        "trend_pct": -69,
+        "reddit": 35,
+        "st_bull": 71,
         "st_msgs": 30,
         "sources": [
           "Reddit",
@@ -385,7 +381,7 @@
       "is_active": false,
       "mentions": 16,
       "social": {
-        "trend_pct": -65,
+        "trend_pct": -64,
         "reddit": 16,
         "sources": [
           "Reddit"
@@ -1097,184 +1093,245 @@
   },
   "reddit_feed": [
     {
-      "id": "144982167",
-      "title": "Leaving PepsiCo? Its Stock Fell Nearly 19% Since February",
-      "subreddit": "Yahoo",
+      "id": "ed97891b6a32f32a65f27b648fe7620ab02e210e34769879d65c7ce50f772c7b",
+      "title": "2 Quantum Computing Stocks That Could Help Make You a Fortune",
+      "subreddit": "The Motley Fool",
       "ups": 0,
       "tickers": [
-        "KO"
+        "IONQ",
+        "QNT",
+        "NVDA"
       ],
+      "hours_ago": 3.3,
+      "url": "https://www.fool.com/investing/2027/01/01/2-quantum-computing-stocks-that-could-help-make-you-a-fortune/?source=iedfolrf0000001",
+      "is_news": true,
       "confirmed_tickers": [
-        "KO"
-      ],
-      "hours_ago": 9.2,
-      "url": "https://finnhub.io/api/news?id=57b32119e08a734650c354050be2ab35aeecf50894889ce9ea2b8b56ebca13ea",
-      "is_news": true
+        "NVDA"
+      ]
     },
     {
-      "id": "144983387",
-      "title": "Sugar Water Beat AI Again as Coca-Cola Is Now Worth More Than Oracle",
-      "subreddit": "Yahoo",
+      "id": "b780e06604a9f0a40f081537fe24dd8e11d74c24352b8dbb57e0006053a2dbee",
+      "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+      "subreddit": "The Motley Fool",
       "ups": 0,
       "tickers": [
-        "KO"
+        "NVDA"
       ],
+      "hours_ago": 3.9,
+      "url": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/?source=iedfolrf0000001",
+      "is_news": true,
       "confirmed_tickers": [
-        "KO"
-      ],
-      "hours_ago": 9.5,
-      "url": "https://finnhub.io/api/news?id=9e200d6474219b050703b3903ad3e681d6aa7c965235d2c4284d08ee82e31902",
-      "is_news": true
+        "NVDA"
+      ]
     },
     {
-      "id": "144980790",
-      "title": "\u2018I Talked When I Should Have Walked,\u2019 Warren Buffett Wrote After Holding Coca-Cola Through Its Last Run Like This. The S",
-      "subreddit": "Yahoo",
+      "id": "c38f0298eb13ad7fbb8ac9dede3b5fd6895049a0bbc17c1fa611c212bf6e1e9a",
+      "title": "Kaplan Fox Notifies Stryker Corporation (NYSE: SYK) Investors of a Securities Class Action Deadline on February 22, 2027",
+      "subreddit": "GlobeNewswire Inc.",
       "ups": 0,
       "tickers": [
-        "KO"
+        "SYK",
+        "FRHC",
+        "CAT"
       ],
+      "hours_ago": 4.2,
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429030/1020/en/kaplan-fox-notifies-stryker-corporation-nyse-syk-investors-of-a-securities-class-action-deadline-on-february-22-2027.html",
+      "is_news": true,
       "confirmed_tickers": [
-        "KO"
-      ],
-      "hours_ago": 11.1,
-      "url": "https://finnhub.io/api/news?id=b2bd74bb051f3210fdca989d519dfad57bee7cdcd6a19828c9f6c37573d363a7",
-      "is_news": true
+        "SYK",
+        "FRHC"
+      ]
     },
     {
-      "id": "144977841",
-      "title": "ETY: Very Attractive Price, But Substantial Tech Exposure Poses Risks In 2027",
-      "subreddit": "SeekingAlpha",
+      "id": "13d6454db9397c9f1ac5fe58b519ba71a0928a2bb39a7bd7e1673ad250b2245b",
+      "title": "Kaplan Fox Reminds Investors of an Ongoing Investigation into Freedom Holding Corp. (NASDAQ: FRHC) for Possible Securiti",
+      "subreddit": "GlobeNewswire Inc.",
       "ups": 0,
       "tickers": [
-        "KO"
+        "FRHC"
       ],
+      "hours_ago": 4.2,
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429029/1020/en/kaplan-fox-reminds-investors-of-an-ongoing-investigation-into-freedom-holding-corp-nasdaq-frhc-for-possible-securities-law-violations.html",
+      "is_news": true,
       "confirmed_tickers": [
-        "KO"
-      ],
-      "hours_ago": 22.0,
-      "url": "https://finnhub.io/api/news?id=682af7a9bc3e110785a2e0f7dcfc890dcdf0a692d6523fc1e8616bdb9f2b0917",
-      "is_news": true
+        "FRHC"
+      ]
     },
     {
-      "id": "144974200",
-      "title": "What Are the Dogs of the Dow for 2027?",
-      "subreddit": "Yahoo",
+      "id": "3171c3b2f60bf9a8a627086de13ea7d3b65b6afb26f8a3e4438dc289b589fdd1",
+      "title": "The Best Growth Stocks to Buy in 2027 With $1,000",
+      "subreddit": "The Motley Fool",
       "ups": 0,
       "tickers": [
-        "KO"
+        "NVDA",
+        "ANT",
+        "MU"
       ],
+      "hours_ago": 4.3,
+      "url": "https://www.fool.com/investing/2027/01/01/the-best-growth-stocks-to-buy-in-2027-with-usd1-000/?source=iedfolrf0000001",
+      "is_news": true,
       "confirmed_tickers": [
-        "KO"
-      ],
-      "hours_ago": 24.1,
-      "url": "https://finnhub.io/api/news?id=986443b3bad51780da3020b10efd9bfeca03d734716596277ecb7a68131080b3",
-      "is_news": true
+        "NVDA",
+        "MU"
+      ]
     },
     {
-      "id": "144981753",
-      "title": "Quantum Stocks Bounce Back After Selloff: 2 Top Picks for 2027",
-      "subreddit": "Yahoo",
+      "id": "bfaadd1b96baa1382c0d43ce471e8d4e0e58ce1482fe6d6733e0b41fc1ac0b4f",
+      "title": "Kaplan Fox Files a Federal Securities Class Action Against The Boeing Company (NYSE: BA) \u2013 Lead Plaintiff Deadline is Fe",
+      "subreddit": "GlobeNewswire Inc.",
       "ups": 0,
       "tickers": [
-        "QNT"
+        "BA",
+        "BApA",
+        "FRHC",
+        "SYK"
       ],
+      "hours_ago": 4.3,
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429026/1020/en/kaplan-fox-files-a-federal-securities-class-action-against-the-boeing-company-nyse-ba-lead-plaintiff-deadline-is-february-2-2027.html",
+      "is_news": true,
       "confirmed_tickers": [
-        "QNT"
-      ],
-      "hours_ago": 26.8,
-      "url": "https://finnhub.io/api/news?id=f97d2033f5d079f1ff82ed0f6dd14ba605b192bbf9c806fb4b3057f8bf872ca4",
-      "is_news": true
+        "FRHC",
+        "SYK"
+      ]
     },
     {
-      "id": "144981751",
-      "title": "Quantinuum (QNT) Is Getting Attention, But What Is Behind It?",
-      "subreddit": "Yahoo",
+      "id": "64d253b06662a19e6ac722363000965ab855f35d1fd8055c1e49906b96bc8a4d",
+      "title": "Kaplan Fox Notifies Caterpillar Inc. (NYSE: CAT) Investors of a Securities Class Action Deadline on February 19, 2027",
+      "subreddit": "GlobeNewswire Inc.",
       "ups": 0,
       "tickers": [
-        "QNT"
+        "CAT",
+        "FRHC",
+        "SYK"
       ],
+      "hours_ago": 4.3,
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429025/1020/en/kaplan-fox-notifies-caterpillar-inc-nyse-cat-investors-of-a-securities-class-action-deadline-on-february-19-2027.html",
+      "is_news": true,
       "confirmed_tickers": [
-        "QNT"
-      ],
-      "hours_ago": 35.6,
-      "url": "https://finnhub.io/api/news?id=70ce266e338a6b7a5e1bfe1206645d6a213934ab14c9636251e0a82e600a3a8b",
-      "is_news": true
+        "FRHC",
+        "SYK"
+      ]
     },
     {
-      "id": "144981752",
-      "title": "Quantinuum (QNT) Stock May Trade At A Premium After Raised Outlook",
-      "subreddit": "Yahoo",
+      "id": "fd90f899e932c9e374b36f7abe32fcef8a4385e696be599dbcbc6b46e4dc4847",
+      "title": "Kaplan Fox Notifies Investors of Trip.com Group Limited (NASDAQ: TCOM) of a Securities Fraud Class Action Deadline on Ja",
+      "subreddit": "GlobeNewswire Inc.",
       "ups": 0,
       "tickers": [
-        "QNT"
+        "TCOM",
+        "FRHC",
+        "SYK"
       ],
+      "hours_ago": 4.5,
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429024/1020/en/kaplan-fox-notifies-investors-of-trip-com-group-limited-nasdaq-tcom-of-a-securities-fraud-class-action-deadline-on-january-25-2027.html",
+      "is_news": true,
       "confirmed_tickers": [
-        "QNT"
-      ],
-      "hours_ago": 40.6,
-      "url": "https://finnhub.io/api/news?id=8530e7d7cf36a1771c8f65bf79ea9df6806ffb6f5066d8f2fd660dce8101f8e5",
-      "is_news": true
+        "FRHC",
+        "SYK"
+      ]
     },
     {
-      "id": "144964094",
-      "title": "Quantinuum to Participate in the Rosenblatt 2nd Annual Quantum Computing Series",
-      "subreddit": "Yahoo",
+      "id": "060dc3108b0eacbc5f2b7da56281384a54172cf2308d3bd8d3ecb3ab0018f5b5",
+      "title": "Kaplan Fox Notifies Alignment Healthcare, Inc. (NASDAQ: ALHC) Investors of a Securities Class Action Deadline on Februar",
+      "subreddit": "GlobeNewswire Inc.",
       "ups": 0,
       "tickers": [
-        "QNT"
+        "ALHC",
+        "FRHC",
+        "SYK"
       ],
+      "hours_ago": 4.5,
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429023/1020/en/kaplan-fox-notifies-alignment-healthcare-inc-nasdaq-alhc-investors-of-a-securities-class-action-deadline-on-february-19-2027.html",
+      "is_news": true,
       "confirmed_tickers": [
-        "QNT"
-      ],
-      "hours_ago": 48.7,
-      "url": "https://finnhub.io/api/news?id=c64fe427d0eda8723f913d81a57a19dff5235063411fe564aa37256e585e58da",
-      "is_news": true
+        "FRHC",
+        "SYK"
+      ]
     },
     {
-      "id": "144946778",
-      "title": "Agnico Eagle's Calmer Year Still Spans $110 To $268",
-      "subreddit": "Yahoo",
+      "id": "383c2e909dd5bcdeaf0c7ae5bb9f9f35df23a6bc08d2a6c32d14d86d98eadc46",
+      "title": "Kaplan Fox Encourages Investors of Applied Aerospace & Defense, Inc. (NYSE: AADX) Who Suffered Losses to Contact the Fir",
+      "subreddit": "GlobeNewswire Inc.",
       "ups": 0,
       "tickers": [
-        "GOLD"
+        "AADX",
+        "FRHC",
+        "SYK"
       ],
+      "hours_ago": 4.6,
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429022/1020/en/kaplan-fox-encourages-investors-of-applied-aerospace-defense-inc-nyse-aadx-who-suffered-losses-to-contact-the-firm-before-february-22-2027.html",
+      "is_news": true,
       "confirmed_tickers": [
-        "GOLD"
-      ],
-      "hours_ago": 69.9,
-      "url": "https://finnhub.io/api/news?id=24b9b9f397d7b94f7c585d1a620b09efcd8d33c56e0b0c87400fac4b6add129e",
-      "is_news": true
+        "FRHC",
+        "SYK"
+      ]
     },
     {
-      "id": "144947257",
-      "title": "Gold.com (GOLD) Declines More Than Market: Some Information for Investors",
-      "subreddit": "Yahoo",
+      "id": "0fd93deb44a2987bbf4b6ff802af58dad52519998f4284e6593a29fb8e489c9a",
+      "title": "Kaplan Fox Alerts MNTN, Inc. (NYSE: MNTN) Investors to the Lead Plaintiff Deadline on January 19, 2027",
+      "subreddit": "GlobeNewswire Inc.",
       "ups": 0,
       "tickers": [
-        "GOLD"
+        "MNTN",
+        "FRVO",
+        "SYK"
       ],
+      "hours_ago": 5.0,
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429018/1020/en/kaplan-fox-alerts-mntn-inc-nyse-mntn-investors-to-the-lead-plaintiff-deadline-on-january-19-2027.html",
+      "is_news": true,
       "confirmed_tickers": [
-        "GOLD"
-      ],
-      "hours_ago": 71.9,
-      "url": "https://finnhub.io/api/news?id=cf515c4481deee93c5f21bf2f1013c8e851c3435dc25953794f2e695944e83fa",
-      "is_news": true
+        "FRVO",
+        "SYK"
+      ]
     },
     {
-      "id": "144942581",
-      "title": "IonQ to join S&P MidCap 400, lifting quantum stocks",
-      "subreddit": "Yahoo",
+      "id": "dd4310d85b75382351e34a5cebf2a793076e7520f4d3b6f0585f91e50964b38c",
+      "title": "Kaplan Fox Alerts Fervo Energy Company (NASDAQ: FRVO) Investors to the Lead Plaintiff Deadline on January 19, 2027",
+      "subreddit": "GlobeNewswire Inc.",
       "ups": 0,
       "tickers": [
-        "QNT"
+        "FRVO",
+        "MNTN",
+        "SYK"
       ],
+      "hours_ago": 5.2,
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429017/1020/en/kaplan-fox-alerts-fervo-energy-company-nasdaq-frvo-investors-to-the-lead-plaintiff-deadline-on-january-19-2027.html",
+      "is_news": true,
       "confirmed_tickers": [
-        "QNT"
+        "FRVO",
+        "SYK"
+      ]
+    },
+    {
+      "id": "04f9d8221774d4fee448f3efeea845281f84e2e4698016ed26d9ab8ea096fdbc",
+      "title": "CVRX DEADLINE: ROSEN, A TOP-RANKED LAW FIRM, Encourages CVRx, Inc. Investors to Secure Counsel Before Important January ",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "CVRX",
+        "FRVO"
       ],
-      "hours_ago": 77.8,
-      "url": "https://finnhub.io/api/news?id=ffdebffb17519a07059293e237067ca6fc6b8b67ed9958c85173aae21d2057d0",
-      "is_news": true
+      "hours_ago": 5.7,
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429016/673/en/cvrx-deadline-rosen-a-top-ranked-law-firm-encourages-cvrx-inc-investors-to-secure-counsel-before-important-january-8-deadline-in-securities-class-action-cvrx.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "FRVO"
+      ]
+    },
+    {
+      "id": "ca0f8edb43ded21d847047186c2a43d70d57fcb70c36b023bb36d26a6c893fa9",
+      "title": "\u05de\u05d5\u05e2\u05d3 \u05d0\u05d7\u05e8\u05d5\u05df \u05d1\u05e2\u05e0\u05d9\u05d9\u05df FERVO: \u05de\u05e9\u05e8\u05d3 \u05e2\u05d5\u05e8\u05db\u05d9 \u05d4\u05d3\u05d9\u05df \u05d4\u05de\u05d5\u05d1\u05d9\u05dc \u05e8\u05d5\u05d6\u05df \u05e7\u05d5\u05e8\u05d0 \u05dc\u05de\u05e9\u05e7\u05d9\u05e2\u05d9\u05dd \u05d1\u05d7\u05d1\u05e8\u05ea Fervo Energy \u05dc\u05d4\u05e1\u05ea\u05d9\u05d9\u05e2 \u05d1\u05d9\u05d9\u05e2\u05d5\u05e5 \u05de\u05e9\u05e4\u05d8\u05d9 \u05dc\u05e7\u05e8\u05d0\u05ea \u05de\u05d5\u05e2\u05d3 \u05d0\u05d7",
+      "subreddit": "GlobeNewswire Inc.",
+      "ups": 0,
+      "tickers": [
+        "FRVO"
+      ],
+      "hours_ago": 6.4,
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429014/673/he/%D7%9E%D7%95%D7%A2%D7%93-%D7%90%D7%97%D7%A8%D7%95%D7%9F-%D7%91%D7%A2%D7%A0%D7%99%D7%99%D7%9F-fervo-%D7%9E%D7%A9%D7%A8%D7%93-%D7%A2%D7%95%D7%A8%D7%9B%D7%99-%D7%94%D7%93%D7%99%D7%9F-%D7%94%D7%9E%D7%95%D7%91%D7%99%D7%9C-%D7%A8%D7%95%D7%96%D7%9F-%D7%A7%D7%95%D7%A8%D7%90-%D7%9C%D7%9E%D7%A9%D7%A7%D7%99%D7%A2%D7%99%D7%9D-%D7%91%D7%97%D7%91%D7%A8%D7%AA-fervo-energy-%D7%9C%D7%94%D7%A1%D7%AA%D7%99%D7%99%D7%A2-%D7%91%D7%99%D7%99%D7%A2%D7%95%D7%A5-%D7%9E%D7%A9%D7%A4%D7%98%D7%99-%D7%9C%D7%A7%D7%A8%D7%90%D7%AA-%D7%9E%D7%95%D7%A2%D7%93-%D7%90%D7%97%D7%A8%D7%95%D7%9F-%D7%97%D7%A9%D7%95%D7%91-%D7%91%D7%9E%D7%A1%D7%92%D7%A8%D7%AA-%D7%AA%D7%91%D7%99%D7%A2%D7%94-%D7%99%D7%99%D7%A6%D7%95%D7%92%D7%99%D7%AA-%D7%91%D7%A0%D7%99%D7%99%D7%A8%D7%95%D7%AA-%D7%94%D7%A2%D7%A8%D7%9A-frvo.html",
+      "is_news": true,
+      "confirmed_tickers": [
+        "FRVO"
+      ]
     }
   ]
 }
